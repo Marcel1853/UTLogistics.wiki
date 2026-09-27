@@ -1,0 +1,95 @@
+🇬🇧 [English version](UTL-Manager-and-alerts)
+
+# UTL-Manager und Warnungen
+
+## Den Manager öffnen
+
+- **Lok-Knopf** in der Shortcut-Leiste,
+- oder **Strg + Umschalt + U**,
+- oder **Strg + Alt + U** (unter Linux fängt IBus Strg + Umschalt + U manchmal ab).
+
+> [!TIP]
+> Die Tasten lassen sich unter Einstellungen → Steuerung ändern.
+
+## Die Reiter
+
+| Reiter | Was er zeigt |
+|---|---|
+| **Depots** | alle Depots mit freien/gesamten Zügen; je Zug die Zusammensetzung (z. B. `<LCCL>` = Lok, zwei Wagen, Lok), den Zustand und die Ladung |
+| **Stationen** | je Station Rolle, Angebot (grün) / Bedarf (rot), Unterwegs (blau = kommt, gelb = wird abgeholt) und Anzahl Züge |
+| **Netzwerke** | alle Netzwerke der Karte mit Stationszahl, freien Zügen und laufenden Lieferungen; rechts die Partner des gewählten Netzes (hinzufügen, lösen) und die Stationen des Sterns |
+| **Inventar** | alles, was im Netz angeboten, angefordert und unterwegs ist; ein Klick auf eine Ware zeigt die Stationen und Züge dazu |
+| **Verlauf** | die letzten 100 Lieferungen mit Laufzeit; abgebrochene stehen rot mit Grund |
+| **Alarme** | die letzten 100 Warnungen zum Nachlesen, gleiche zusammengefasst („×3“); „Zeigen“ springt zur Stelle – auch für Warnungen, die du als Factorio-Alarm ausgeschaltet hast |
+| **Einstellungen** | die Lade-Werte (Inaktivität, Verknüpfung, Nachladen); Admins sehen darunter alle Kartenwerte, siehe [Einstellungen](Einstellungen) |
+
+**Bedienung:**
+
+- Die **Lupe** sucht nach Stationsnamen.
+- Ein Klick auf einen **Stationsnamen** zeigt die Station auf der Karte.
+- Ein Klick auf einen **Zug** verfolgt ihn.
+- Das Netzwerk steht in eckigen Klammern hinter dem Stationsnamen, sobald es nicht `default` ist.
+
+### Zustände eines Zugs
+
+| Anzeige | Bedeutung |
+|---|---|
+| Wartet im Depot | frei, wartet auf einen Auftrag |
+| Fährt zu: … / Lädt bei: … | unterwegs zum Anbieter bzw. lädt dort |
+| Liefert an: … / Entlädt bei: … | unterwegs zum Abnehmer bzw. entlädt dort |
+| Fährt tanken | auf dem Weg zur Tankstelle |
+| Fährt zum Cleanup (Restladung) | hat noch Ladung |
+| Fährt zu passendem Depot | Depot passte nicht (Länge, fehlende Rolle) |
+| Fährt zurück ins Depot | Auftrag erledigt |
+| Handsteuerung | du fährst selbst |
+| Kein Weg! | die Pfadsuche findet keine Strecke |
+
+### Mehrere Planeten (nur Space Age)
+
+Eine Auswahl neben der Lupe legt fest, was angezeigt wird:
+
+- **Automatisch** (Standard): der Planet, auf dem du bist oder den du dir ansiehst – leer, solange
+  dort keine UTL-Station steht,
+- **Alle Planeten**,
+- oder ein bestimmter Planet (auch Planeten anderer Mods).
+
+Gleichnamige Depots auf verschiedenen Planeten bleiben getrennt, das Inventar zählt nur den gewählten
+Planeten. Ohne Space Age ist die Auswahl ausgeblendet.
+
+### Teams
+
+Mit mehreren Teams sieht jedes Team im Manager nur sich selbst, siehe
+[Teams und Oberflächen](Teams-und-Oberflächen).
+
+## Warnungen
+
+UTL meldet Probleme als normale Factorio-Warnungen (rechts unten; anklicken zeigt die Stelle). Es gibt
+drei Gruppen:
+
+| Gruppe | Wann |
+|---|---|
+| **Kein passender Zug** | Anfragen warten seit **5 Minuten** (Map-Einstellung) auf einen Zug. Fehlen freie Züge, gibt es **eine Sammelwarnung je Netzwerk** („37 Anfragen warten …“); passt kein freier Zug (Länge oder Laderaum), warnt die einzelne Station. Solange ein Zug mit der Ware unterwegs ist, gilt die Anfrage als bedient. |
+| **Restladung und Fehlmenge** | Zug mit Restladung im Depot, beim Abnehmer nicht leer geworden, beim Anbieter weniger geladen als bestellt. |
+| **Zugprobleme** | Lieferzug findet keinen Weg, kein freies Depot gefunden, Tanken fehlgeschlagen, Lieferung abgebrochen. |
+
+- Jede Gruppe lässt sich **pro Spieler** abschalten: **Einstellungen → Mod-Einstellungen → Spieler**.
+- Dieselbe Warnung kommt höchstens alle 10 Sekunden.
+- Im Reiter **Alarme** des Managers bleiben die letzten 100 zum Nachlesen, auch ausgeschaltete.
+
+### Was die Warnungen bedeuten
+
+| Warnung | Was tun |
+|---|---|
+| „Netzwerk „…“: … Anfragen warten seit über … Minuten auf einen freien Zug“ | mehr Züge ins Depot dieses Netzes stellen, oder Depot im richtigen Netzwerk? |
+| „… von … nach … – freie Züge im Netzwerk „…“ passen nicht“ | Zuglänge an Anbieter/Abnehmer prüfen, oder Güter- statt Flüssigkeitszug nötig |
+| „… hat bei … nur … von … geladen“ | Anbieter hatte weniger in der Kiste, als angeboten war (Inaktivität lief ab) |
+| „… ist bei … nicht leer geworden“ | Zielkiste voll; der Zug fährt zum Cleanup |
+| „… findet keinen Weg nach …“ | Gleise, Signale, Fahrtrichtung der Haltestelle prüfen |
+| „… konnte nicht volltanken“ | Tankstelle leer? |
+| „… hat Restladung …, aber kein passendes Cleanup“ | ein Cleanup für diese Ware bauen oder freimachen |
+
+## Der Befehl /utl-status
+
+`/utl-status` in der Konsole zeigt die Version, den Takt, Stationen, Züge im Depot und laufende
+Lieferungen – schnell, um zu sehen, ob UTL arbeitet. „schläft (keine Arbeit)“ heißt: Es gibt noch
+keine Stationen und keine Lieferungen.

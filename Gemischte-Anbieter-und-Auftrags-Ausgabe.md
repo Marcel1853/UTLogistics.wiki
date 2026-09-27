@@ -1,0 +1,89 @@
+🇬🇧 [English version](Mixed-providers-and-job-output)
+
+# Gemischte Anbieter und Auftrags-Ausgabe
+
+> [!NOTE]
+> Braucht die Forschung **„UTL: Ladesteuerung“** (oder die Map-Einstellung „UTL-Funktionen brauchen
+> Forschung“ = aus).
+
+Ein Anbieter darf mehrere Waren anbieten – auch aus **einer** Kiste. Damit ein Zug trotzdem nur das
+mitnimmt, was sein Auftrag verlangt, gibt es zwei Werkzeuge, die zusammenspielen:
+
+1. **Wagenfilter** – ohne Kabel, wirkt sofort.
+2. **Auftrags-Ausgabe** – der laufende Auftrag als Schaltsignal, für eigene Schaltungen.
+
+## 1. Wagenfilter („Nur den Auftrag laden“)
+
+<img src="images/utl-filter-load.png" width="40" height="40" alt="">
+
+Während einer Lieferung stellt UTL die Slots der Güterwagen auf die Waren des Auftrags und sperrt
+den Rest. Ein gewöhnlicher Greifarm an einer gemischten Kiste lädt dann nur das Bestellte – alles
+andere passt schlicht nicht hinein.
+
+- Standard: **an**. Abschaltbar je Station (Reiter „Werte“, Häkchen **„Nur den Auftrag laden“**)
+  oder für die ganze Karte (Map-Einstellung „Nur den Auftrag laden (Wagenfilter)“).
+- Wagen, an denen **du** selbst Filter gesetzt hast, fasst UTL nie an.
+- Nach der Lieferung gibt UTL die Slots wieder frei.
+- Für **Flüssigkeiten** wirkt das nicht – dafür gibt es die Auftrags-Ausgabe.
+
+**Beispiel:** Eine Kiste mit Eisenplatten, Kupferplatten und Zahnrädern, ein Greifarm zum Wagen. Ein
+Auftrag über 1000 Kupfer → der Wagen nimmt nur Kupfer an, der Greifarm lädt nur Kupfer.
+
+> [!TIP]
+> **Hinweis zur Greifarm-Hand:** Ein Greifarm, der schon eine Ware in der Hand hält, die der Wagen
+> nicht annimmt, wartet mit ihr. Bei stark wechselnden Aufträgen ist deshalb **je Ware eine Kiste
+> mit eigenem Greifarm** am sichersten, den die Auftrags-Ausgabe freigibt (siehe unten). So ist es
+> auch im Szenario „UTL-Beispiele“ gebaut.
+
+## 2. Die Auftrags-Ausgabe
+
+<img src="images/utl-station-output.png" width="40" height="40" alt="">
+
+Neben jeder Haltestelle steht eine kleine **Auftrags-Ausgabe**. UTL setzt und entfernt sie zusammen
+mit der Station; sie ist nicht baubar und nicht abbaubar. Dort liegen die laufenden Aufträge dieser
+Station als Signale an:
+
+| | Signal | Wann | Wert |
+|---|---|---|---|
+| | Ware (Item oder Flüssigkeit) | beim **Anbieter**, solange Lieferungen offen sind | **positiv**: so viel soll hier geladen werden |
+| | Ware (Item oder Flüssigkeit) | beim **Abnehmer**, solange Lieferungen unterwegs sind | **negativ**: so viel kommt hier an |
+| <img src="images/utl-train-id.png" width="24" height="24" alt=""> | UTL: Zug-Nummer | solange ein Lieferzug am Bahnsteig steht | die Nummer des Zugs |
+| <img src="images/utl-train-length.png" width="24" height="24" alt=""> | UTL: Zuglänge (Teile) | dito | Loks + Wagen |
+| <img src="images/utl-train-locos.png" width="24" height="24" alt=""> | UTL: Loks im Zug | dito | Anzahl Loks |
+| <img src="images/utl-train-wagons.png" width="24" height="24" alt=""> | UTL: Wagen im Zug | dito | Anzahl Wagen |
+
+Die Ausgabe lässt sich je Station (Reiter „Werte“, „Auftrags-Ausgabe“) oder für die ganze Karte
+(Map-Einstellung „Auftrags-Ausgabe an der Haltestelle“) abschalten; dann verschwindet sie.
+
+> [!CAUTION]
+> Die Ausgabe **nicht** an den Eingang der Station kabeln – der Auftrag liefe sonst als
+> Bestand zurück in die Station.
+
+### Beispiel: je Ware ein Greifarm
+
+Drei Kisten (Eisen, Kupfer, Zahnräder) mit je einem Greifarm zum Wagen. Die Auftrags-Ausgabe per
+**rotem** Kabel an alle drei Greifarme (das grüne trägt schon den Kisteninhalt zur Station). Jeder
+Greifarm bekommt die Bedingung „*seine Ware* > 0“. Dann läuft immer nur der Greifarm, dessen Ware
+gerade bestellt ist.
+
+### Beispiel: Pumpen bei Flüssigkeiten
+
+Ein Anbieter mit zwei Tanks (Wasser und Rohöl) und je einer Pumpe zum Wagen. Die Auftrags-Ausgabe an
+beide Pumpen, Bedingung „Wasser > 0“ bzw. „Rohöl > 0“. So fließt nur die bestellte Flüssigkeit in
+den Wagen. Beim Abnehmer entsprechend „Wasser < 0“ – dort ist der Wert negativ.
+
+Eine Lieferung bringt bei Flüssigkeiten immer nur **eine** Sorte. Übrig gebliebene Flüssigkeit
+ablassen bleibt deine Sache (Pumpe in einen Abfluss, siehe Cleanup).
+
+### Beispiel: Anzeige am Bahnhof
+
+Die Ausgabe an ein Anzeigefeld hängen und „Zug-Nummer > 0“ anzeigen lassen – so sieht man, welcher
+Zug gerade am Bahnsteig steht. Oder die Zuglänge nutzen, um bei kurzen Zügen nur einen Teil der
+Greifarme laufen zu lassen.
+
+## Gesperrte Slots
+
+<img src="images/utl-locked-slots.png" width="40" height="40" alt="">
+
+Mit **„Gesperrte Slots pro Wagen“** (Reiter „Werte“, beim Anbieter) bleiben beim Beladen so viele
+Slots je Wagen leer. UTL rechnet den Laderaum eines Zugs entsprechend kleiner.

@@ -1,0 +1,106 @@
+🇬🇧 [English version](Scenarios-and-tips)
+
+# Szenarien und Tipps
+
+## Szenarien
+
+Zu finden unter **Neues Spiel → Szenarien**. In allen Szenarien ist alles erforscht und der
+Cheat-Modus an – zum Anschauen und Ausprobieren. Neben den Bahnhöfen stehen **Anzeigefelder** mit
+kurzen Erklärungen in deiner Spielsprache.
+
+Die Szenarien sind Übungs- und Prüfkarten, keine Spielinhalte. Werden es zu viele, fliegen ältere
+wieder heraus – behalten wird, was eine Funktion zeigt oder prüft.
+
+### UTL-Beispiele (gemischter Anbieter)
+
+Ein kleines Übungsnetz auf einem Rundkurs mit Ausbuchtungen, zwei Züge:
+
+- Ein **Mischlager** hat Eisenplatten, Kupferplatten und Zahnräder in drei Kisten mit drei
+  Greifarmen; die **Auftrags-Ausgabe** gibt immer nur den Greifarm frei, dessen Ware bestellt ist.
+- Eine **Werkstatt** braucht Eisen **und** Kupfer und bekommt beides in **einer** Fahrt.
+- Ein **Tanklager** mit zwei Tanks; Öl und Wasser haben eigene Abnehmer, und die Pumpen schaltet die
+  Auftrags-Ausgabe.
+- Dazu zwei Depots, Tankstelle und Cleanup.
+
+### UTL-Netzverbund (2 × 2 City Blocks)
+
+Vier Netze, jedes in seinem Teil der Karte:
+
+- `Eisen` (Mitte) ist das **Zentrum** eines Sterns mit Depot (4 Züge), Tankstelle und Cleanup.
+- `Kupfer` ist Partner und hat **keine eigenen Züge** – die Eisen-Züge fahren seine Aufträge.
+- `Kohle` ist Partner mit eigenem Depot (2 Züge); diese helfen Eisen, aber **nie** Kupfer, denn
+  Partner helfen sich nicht untereinander.
+- `Stein` ist mit niemandem verbunden.
+
+Im UTL-Manager, Reiter **Netzwerke**, eine Verbindung lösen oder `Stein` dazunehmen und im **Verlauf**
+zusehen, wer wohin fährt.
+
+### UTL-Teams (vier Teams, je 2 × 2 City Blocks)
+
+Vier Teams – Standard, Rot, Blau und Grün – mit je einem eigenen Raster. Die Raster stehen getrennt,
+kein Gleis führt hinüber. Alle benutzen **dieselben Stationsnamen** und denselben Netznamen `Eisen` –
+genau die Lage, in der Züge zum falschen Team fahren könnten. Mit `/utl-team rot` (auch `blau`,
+`gruen` oder `standard`) wechselst du das Team, auch allein. Im UTL-Manager sieht jedes Team nur sich
+selbst.
+
+### UTL-Nachladen (zum Anschauen)
+
+Zeigt, was **Nachladen** bringt: Ein Zug fährt los, um 1000 Eisen zu holen – unterwegs steigt der
+Bedarf auf 3000. Mit Nachladen kommt die zusätzliche Menge auf die Ladeliste desselben Zugs, ohne
+braucht der Rest eine zweite Fahrt. Die Runden wechseln sich ab (per Knopf auch „immer an“ oder
+„immer aus“). Ein Fenster erklärt jeden Schritt, eine Kamera folgt dem Zug, über dem Zug steht seine
+Ladeliste und über dem Abnehmer sein Bedarf; ein Zähler vergleicht die Fahrten.
+
+### UTL-Planeten-Test (Space Age)
+
+Das Netz aus „UTL-Netzverbund“ auf Nauvis, Vulcanus und Gleba, überall mit gleichen Namen – zum
+Ausprobieren der **Planeten-Auswahl** im UTL-Manager. Braucht Space Age; ohne Space Age baut es
+nichts und sagt Bescheid.
+
+### UTL-Lasttest (384 Züge)
+
+Ein fertiges City-Block-Gitter (12 × 12, 4 Gleise je Korridor, Kreuzungen mit Kettensignalen):
+
+- 5 Depots mit je 72 Zügen, dazu „Depot Flüssig“ mit 24 Flüssigkeitszügen,
+- 496 Bahnhöfe mit Platz für je 3 Züge, Anbieter und Abnehmer gemischt, Rohöl und Petroleumgas mit
+  Pumpen und Tanks,
+- 16 Tankstellen und 6 Cleanups gleichmäßig verteilt,
+- jede vierte Station ist eine normale Haltestelle mit **UTL-Stations-Combinator**.
+
+> [!NOTE]
+> **Beim ersten Start dauert es einen Moment:** Das Szenario baut gut 48 000 Gleisstücke, 3 840 Signale,
+> 880 Haltestellen und 384 Züge per Script. Je nach Rechner stockt das Spiel einige Sekunden bis etwa
+> eine Minute – das passiert nur einmal. Keine weiteren Mods nötig.
+
+## Tipps & Tricks im Spiel
+
+Im Menü **Tipps & Tricks** gibt es eine eigene Kategorie **Unified Train Logistics** mit 15 Einträgen.
+Jeder hat eine laufende Beispielszene, teils mit geöffnetem UTL-Fenster:
+
+| Eintrag | Szene |
+|---|---|
+| Unified Train Logistics | UTL-Haltestellen mit Anbieter, Abnehmer und Depot, echter Lieferbetrieb |
+| UTL-Haltestelle | dazu das Stationsfenster am Abnehmer |
+| UTL-Stations-Combinator | dieselbe Strecke mit normalen Haltestellen und Combinatoren, Kabel sichtbar |
+| Rollen | alle Rollen nebeneinander |
+| Anforderungen | Zielbestand, zwei Waren in einem Zug |
+| Werte und Netzwerk | der Reiter „Werte“ am Anbieter |
+| Netzwerke | zwei getrennte Netze nebeneinander mit Kamerafahrt |
+| Netze verbinden | zwei Netze im Stationsfenster verbinden |
+| Depots | ein Zug an einer gleichnamigen Haltestelle ohne Depot-Rolle zieht ins echte Depot um |
+| Tanken | ein knapper Zug fährt erst tanken, dann liefern |
+| Cleanup | ein Zug mit Restladung wird erst am Cleanup geleert |
+| Einstellungen kopieren und Blaupausen | Shift-Klick überträgt die Einstellungen |
+| Manager und Warnungen | der Manager Reiter für Reiter |
+| Manager: Netzwerke | eine neue Verbindung im Manager |
+| Manager: Inventar | ein Klick auf eine Ware zeigt Stationen und Züge |
+
+## Tipps für das eigene Netz
+
+- **Bahnhöfe auf Nebengleise** legen, damit wartende Züge die Strecke nicht blockieren.
+- **Warteplätze** vor stark genutzten Bahnhöfen und **„max. Züge“** passend setzen.
+- Vor jedem Abzweig ein **Kettensignal**, hinter jeder Einmündung Platz für einen ganzen Zug.
+- **Depots gebündelt** in einem Abstellbahnhof, alle mit Rolle Depot und gleichem Namen.
+- **Gleich lange Züge** machen vieles einfacher; sonst Zuglängen an Stationen und Depots setzen.
+- **Zielbestände** so wählen, dass ein Zug gut voll wird – und über die Stack-Schwellen
+  Kleinstfahrten vermeiden.

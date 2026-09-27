@@ -1,0 +1,39 @@
+🇬🇧 [English version](Teams-and-surfaces)
+
+# Teams und Oberflächen
+
+Beides ist enthalten, und UTL trennt beides sauber.
+
+## Teams (Forces)
+
+Jedes Team arbeitet für sich:
+
+- Züge, Depots, Tankstellen und Cleanups nehmen **nur Stationen des eigenen Teams**.
+- Netzverbindungen gelten **je Team** – ein Stern von Team Rot hat mit Team Blau nichts zu tun.
+- Der UTL-Manager zeigt nur das **eigene Team**.
+- Zwei Teams dürfen **dieselben Netz- und Stationsnamen** benutzen, ohne sich zu stören. Das ist
+  wichtig, weil Fahrpläne im Spiel nur Namen kennen, keine Teams.
+- Ein Zug, der an einem Depot eines anderen Teams landet, gilt dort nicht als frei; er zieht zu einem
+  Depot seines eigenen Teams um.
+- Jedes Team kann eigene Lade-Werte haben, verwaltet von Team-Leitern, siehe
+  [Einstellungen](Einstellungen#mit-teams).
+
+> [!NOTE]
+> Die Team-Trennung ist mit Tests und dem Szenario „UTL-Teams“ geprüft, aber noch nicht in einem
+> echten Mehrspieler-Spiel erprobt. Rückmeldungen sind willkommen.
+
+**Ausprobieren:** Szenario „UTL-Teams (vier Teams)“ – vier Teams mit gleichen Stationsnamen,
+Wechsel mit `/utl-team rot` (nur im Szenario), siehe [Szenarien und Tipps](Szenarien-und-Tipps).
+
+## Oberflächen (Space Age)
+
+Jede Oberfläche arbeitet für sich. Zusammengebracht wird nur, was auf **derselben** Oberfläche steht:
+
+- Nauvis und Vulcanus brauchen jeweils **eigene Depots und eigene Züge**.
+- Netzverbindungen gelten je Oberfläche, auch wenn die Netze gleich heißen.
+- Tankstellen und Cleanups auf einer anderen Oberfläche zählen nicht.
+- Im UTL-Manager wählst du den Planeten neben der Lupe, siehe
+  [UTL-Manager und Warnungen](UTL-Manager-und-Warnungen#mehrere-planeten-nur-space-age).
+
+> [!IMPORTANT]
+> Lieferungen **zwischen** Oberflächen wird es nicht geben: Züge können den Planeten nicht wechseln.

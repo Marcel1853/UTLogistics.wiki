@@ -1,0 +1,86 @@
+🇩🇪 [Deutsche Version](Gemischte-Anbieter-und-Auftrags-Ausgabe)
+
+# Mixed providers and job output
+
+> [!NOTE]
+> Needs the research **“UTL: Loading control”** (or the map setting “UTL features need research” =
+> off).
+
+A provider may offer several goods – even from **one** chest. So that a train still only takes what
+its job asks for, there are two tools that work together:
+
+1. **Wagon filters** – no wiring, works right away.
+2. **Job output** – the running job as circuit signals, for your own circuits.
+
+## 1. Wagon filters (“Load only the current job”)
+
+<img src="images/utl-filter-load.png" width="40" height="40" alt="">
+
+While a delivery runs, UTL sets the cargo wagon slots to the goods of that job and locks the rest. A
+plain inserter at a mixed chest then loads only what was ordered – everything else simply does not
+fit.
+
+- Default: **on**. Can be switched off per station (“Values” tab, checkbox **“Load only the current
+  job”**) or for the whole map (map setting “Load only the current job (wagon filters)”).
+- Wagons where **you** set filters yourself are never touched.
+- After the delivery UTL frees the slots again.
+- It does not work for **fluids** – that is what the job output is for.
+
+**Example:** one chest with iron plates, copper plates and gears, one inserter to the wagon. A job for
+1000 copper → the wagon only accepts copper, the inserter only loads copper.
+
+> [!TIP]
+> **About the inserter's hand:** an inserter already holding a good that the wagon does not accept
+> waits with it. With frequently changing jobs, **one chest per good with its own inserter**, enabled
+> by the job output (see below), is the safest build. The scenario “UTL examples” is built that way.
+
+## 2. The job output
+
+<img src="images/utl-station-output.png" width="40" height="40" alt="">
+
+Next to every train stop sits a small **job output**. UTL places and removes it together with the
+station; it cannot be built or mined. It carries the running jobs of this station as signals:
+
+| | Signal | When | Value |
+|---|---|---|---|
+| | Good (item or fluid) | at the **provider**, while deliveries are open | **positive**: this much is to be loaded here |
+| | Good (item or fluid) | at the **requester**, while deliveries are on their way | **negative**: this much is arriving here |
+| <img src="images/utl-train-id.png" width="24" height="24" alt=""> | UTL: Train number | while a delivery train stands at the stop | the train's number |
+| <img src="images/utl-train-length.png" width="24" height="24" alt=""> | UTL: Train length (carriages) | same | locomotives + wagons |
+| <img src="images/utl-train-locos.png" width="24" height="24" alt=""> | UTL: Locomotives in the train | same | number of locomotives |
+| <img src="images/utl-train-wagons.png" width="24" height="24" alt=""> | UTL: Wagons in the train | same | number of wagons |
+
+The output can be switched off per station (“Values” tab, “Job output”) or for the whole map (map
+setting “Job output at the train stop”); it then disappears.
+
+> [!CAUTION]
+> Do **not** wire the output to the station's input – the job would then feed back into the station
+> as stock.
+
+### Example: one inserter per good
+
+Three chests (iron, copper, gears), each with an inserter to the wagon. Wire the job output with a
+**red** wire to all three inserters (the green one already carries the chest contents to the
+station). Each inserter gets the condition “*its good* > 0”. Then only the inserter whose good is
+currently ordered runs.
+
+### Example: pumps for fluids
+
+A provider with two tanks (water and crude oil), each with a pump to the wagon. Connect the job output
+to both pumps, condition “water > 0” and “crude oil > 0”. That way only the ordered fluid flows into
+the wagon. At the requester use “water < 0” – the value is negative there.
+
+A delivery always brings only **one** kind of fluid. Draining leftover fluid is up to you (pump into
+a drain, see cleanup).
+
+### Example: display at the station
+
+Connect the output to a display panel and show “train number > 0” – so you can see which train is at
+the platform. Or use the train length to run only some of the inserters for short trains.
+
+## Locked slots
+
+<img src="images/utl-locked-slots.png" width="40" height="40" alt="">
+
+With **“Locked slots per wagon”** (“Values” tab, at the provider), this many slots per wagon stay empty
+when loading. UTL counts the train's capacity as smaller accordingly.
