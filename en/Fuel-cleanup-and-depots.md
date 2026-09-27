@@ -76,7 +76,7 @@ name:
 - switches **All items** and **All fluids** (default: both on),
 - or one by one: up to **10 items** and **5 fluids** in the slots.
 
-<img src="images/utl-cleanup-all-items.png" width="24" height="24" alt=""> <img src="images/utl-cleanup-all-fluids.png" width="24" height="24" alt=""> are the icons for “All items” and “All fluids”.
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-cleanup-all-items.png" width="24" height="24" alt=""> <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-cleanup-all-fluids.png" width="24" height="24" alt=""> are the icons for “All items” and “All fluids”.
 
 UTL plans a **route** from this:
 

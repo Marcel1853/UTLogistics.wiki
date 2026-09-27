@@ -20,7 +20,7 @@ Your first automatic train in five steps. After that, have a look at
 
 ## 1. Build a depot
 
-<img src="images/utl-train-stop.png" width="48" height="48" alt="">
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-train-stop.png" width="48" height="48" alt="">
 
 Place a **UTL train stop** on a track where trains can wait. Open it and pick the role **Depot** in
 the UTL panel to the left of the train stop window. The name does not matter, for example “Depot”.

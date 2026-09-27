@@ -78,7 +78,7 @@ den Namen der Haltestelle:
 - Schalter **Alle Items** und **Alle Flüssigkeiten** (Standard: beide an),
 - oder einzeln: bis zu **10 Items** und **5 Flüssigkeiten** in den Slots.
 
-<img src="images/utl-cleanup-all-items.png" width="24" height="24" alt=""> <img src="images/utl-cleanup-all-fluids.png" width="24" height="24" alt=""> sind die Symbole für „Alle Items“ und „Alle Flüssigkeiten“.
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-cleanup-all-items.png" width="24" height="24" alt=""> <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-cleanup-all-fluids.png" width="24" height="24" alt=""> sind die Symbole für „Alle Items“ und „Alle Flüssigkeiten“.
 
 UTL plant daraus eine **Route**:
 

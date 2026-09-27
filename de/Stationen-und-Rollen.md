@@ -6,7 +6,7 @@
 
 UTL kennt zwei Bauteile, die dasselbe können. Welches du nimmst, ist Geschmackssache.
 
-| | <img src="images/utl-train-stop.png" width="32" height="32" alt=""><br>UTL-Haltestelle | <img src="images/utl-station-combinator.png" width="32" height="32" alt=""><br>UTL-Stations-Combinator |
+| | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-train-stop.png" width="32" height="32" alt=""><br>UTL-Haltestelle | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-station-combinator.png" width="32" height="32" alt=""><br>UTL-Stations-Combinator |
 |---|---|---|
 | Aufbau | ersetzt die normale Haltestelle; lässt sich direkt über eine bestehende bauen | steht neben einer **normalen** Haltestelle |
 | Kabel | Kisten und Tanks an die **Haltestelle** | Kisten und Tanks an den **Eingang**, der **Ausgang** (rot oder grün) an die Haltestelle |
@@ -71,18 +71,18 @@ zurück.
 
 | | Wert | Wirkung |
 |---|---|---|
-| <img src="images/utl-min-train-length.png" width="24" height="24" alt=""> <img src="images/utl-max-train-length.png" width="24" height="24" alt=""> | Min./max. Zuglänge | Nur Züge mit so vielen Teilen (Loks mitgezählt). 0 = egal. Gilt für Anbieter, Abnehmer, Tankstelle, Cleanup **und Depot**. |
-| <img src="images/utl-max-trains.png" width="24" height="24" alt=""> | Max. Züge | Höchstens so viele Züge gleichzeitig auf dem Weg zu dieser Station. 0 = unbegrenzt. Das Zuglimit der Haltestelle (Vanilla) gilt zusätzlich. |
-| <img src="images/utl-station-output.png" width="24" height="24" alt=""> | Auftrags-Ausgabe | Die kleine Ausgabe neben der Haltestelle an/aus (siehe [Auftrags-Ausgabe](Gemischte-Anbieter-und-Auftrags-Ausgabe)). |
-| <img src="images/utl-provide-threshold.png" width="24" height="24" alt=""> | Angebots-Schwelle | Erst ab dieser Menge wird eine Ware angeboten. |
-| <img src="images/utl-provide-stack-threshold.png" width="24" height="24" alt=""> | Angebots-Stack-Schwelle | Schwelle in Stapeln (nur Items). Gilt, wenn sie höher ist als die Angebots-Schwelle. 0 = aus. |
-| <img src="images/utl-provide-priority.png" width="24" height="24" alt=""> | Angebots-Priorität | Anbieter mit höherer Priorität werden zuerst genommen. |
-| <img src="images/utl-locked-slots.png" width="24" height="24" alt=""> | Gesperrte Slots pro Wagen | So viele Slots je Güterwagen bleiben beim Beladen leer. |
-| <img src="images/utl-filter-load.png" width="24" height="24" alt=""> | Nur den Auftrag laden | Wagenfilter während einer Lieferung (siehe [Gemischte Anbieter](Gemischte-Anbieter-und-Auftrags-Ausgabe)). |
-| <img src="images/utl-request-threshold.png" width="24" height="24" alt=""> | Bedarfs-Schwelle | Erst ab diesem Bedarf fährt ein Zug. |
-| <img src="images/utl-request-stack-threshold.png" width="24" height="24" alt=""> | Bedarfs-Stack-Schwelle | Wie oben, in Stapeln. |
-| <img src="images/utl-request-priority.png" width="24" height="24" alt=""> | Bedarfs-Priorität | Abnehmer mit höherer Priorität werden zuerst beliefert. |
-| <img src="images/utl-depot-priority.png" width="24" height="24" alt=""> | Depot-Priorität | für spätere Versionen vorgesehen |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-min-train-length.png" width="24" height="24" alt=""> <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-max-train-length.png" width="24" height="24" alt=""> | Min./max. Zuglänge | Nur Züge mit so vielen Teilen (Loks mitgezählt). 0 = egal. Gilt für Anbieter, Abnehmer, Tankstelle, Cleanup **und Depot**. |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-max-trains.png" width="24" height="24" alt=""> | Max. Züge | Höchstens so viele Züge gleichzeitig auf dem Weg zu dieser Station. 0 = unbegrenzt. Das Zuglimit der Haltestelle (Vanilla) gilt zusätzlich. |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-station-output.png" width="24" height="24" alt=""> | Auftrags-Ausgabe | Die kleine Ausgabe neben der Haltestelle an/aus (siehe [Auftrags-Ausgabe](Gemischte-Anbieter-und-Auftrags-Ausgabe)). |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-provide-threshold.png" width="24" height="24" alt=""> | Angebots-Schwelle | Erst ab dieser Menge wird eine Ware angeboten. |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-provide-stack-threshold.png" width="24" height="24" alt=""> | Angebots-Stack-Schwelle | Schwelle in Stapeln (nur Items). Gilt, wenn sie höher ist als die Angebots-Schwelle. 0 = aus. |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-provide-priority.png" width="24" height="24" alt=""> | Angebots-Priorität | Anbieter mit höherer Priorität werden zuerst genommen. |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-locked-slots.png" width="24" height="24" alt=""> | Gesperrte Slots pro Wagen | So viele Slots je Güterwagen bleiben beim Beladen leer. |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-filter-load.png" width="24" height="24" alt=""> | Nur den Auftrag laden | Wagenfilter während einer Lieferung (siehe [Gemischte Anbieter](Gemischte-Anbieter-und-Auftrags-Ausgabe)). |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-request-threshold.png" width="24" height="24" alt=""> | Bedarfs-Schwelle | Erst ab diesem Bedarf fährt ein Zug. |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-request-stack-threshold.png" width="24" height="24" alt=""> | Bedarfs-Stack-Schwelle | Wie oben, in Stapeln. |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-request-priority.png" width="24" height="24" alt=""> | Bedarfs-Priorität | Abnehmer mit höherer Priorität werden zuerst beliefert. |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-depot-priority.png" width="24" height="24" alt=""> | Depot-Priorität | für spätere Versionen vorgesehen |
 
 Die Standardwerte der Schwellen für neue Stationen kommen aus den Map-Einstellungen (1000). Die Symbole
 sind dieselben wie im Stationsfenster.

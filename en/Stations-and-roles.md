@@ -6,7 +6,7 @@
 
 UTL has two building blocks that do the same thing. Which one you use is a matter of taste.
 
-| | <img src="images/utl-train-stop.png" width="32" height="32" alt=""><br>UTL train stop | <img src="images/utl-station-combinator.png" width="32" height="32" alt=""><br>UTL station combinator |
+| | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-train-stop.png" width="32" height="32" alt=""><br>UTL train stop | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-station-combinator.png" width="32" height="32" alt=""><br>UTL station combinator |
 |---|---|---|
 | Setup | replaces the normal train stop; can be built directly over an existing one | stands next to a **normal** train stop |
 | Wires | chests and tanks to the **stop** | chests and tanks to the **input**, the **output** (red or green) to the stop |
@@ -70,18 +70,18 @@ Which values appear depends on the role. The grey ⟲ button resets a value to i
 
 | | Value | Effect |
 |---|---|---|
-| <img src="images/utl-min-train-length.png" width="24" height="24" alt=""> <img src="images/utl-max-train-length.png" width="24" height="24" alt=""> | Min./max. train length | Only trains with this many carriages (locomotives included). 0 = any. Applies to provider, requester, fuel station, cleanup **and depot**. |
-| <img src="images/utl-max-trains.png" width="24" height="24" alt=""> | Max. trains | At most this many trains heading to this station at once. 0 = unlimited. The stop's train limit (vanilla) applies as well. |
-| <img src="images/utl-station-output.png" width="24" height="24" alt=""> | Job output | The small output next to the stop on/off (see [job output](Mixed-providers-and-job-output)). |
-| <img src="images/utl-provide-threshold.png" width="24" height="24" alt=""> | Provide threshold | A good is only offered from this amount. |
-| <img src="images/utl-provide-stack-threshold.png" width="24" height="24" alt=""> | Provide stack threshold | Threshold in stacks (items only). Applies when it is higher than the provide threshold. 0 = off. |
-| <img src="images/utl-provide-priority.png" width="24" height="24" alt=""> | Provide priority | Providers with higher priority are used first. |
-| <img src="images/utl-locked-slots.png" width="24" height="24" alt=""> | Locked slots per wagon | This many slots per cargo wagon stay empty when loading. |
-| <img src="images/utl-filter-load.png" width="24" height="24" alt=""> | Load only the current job | Wagon filters during a delivery (see [mixed providers](Mixed-providers-and-job-output)). |
-| <img src="images/utl-request-threshold.png" width="24" height="24" alt=""> | Request threshold | A train is only sent from this demand. |
-| <img src="images/utl-request-stack-threshold.png" width="24" height="24" alt=""> | Request stack threshold | As above, in stacks. |
-| <img src="images/utl-request-priority.png" width="24" height="24" alt=""> | Request priority | Requesters with higher priority are served first. |
-| <img src="images/utl-depot-priority.png" width="24" height="24" alt=""> | Depot priority | reserved for later versions |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-min-train-length.png" width="24" height="24" alt=""> <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-max-train-length.png" width="24" height="24" alt=""> | Min./max. train length | Only trains with this many carriages (locomotives included). 0 = any. Applies to provider, requester, fuel station, cleanup **and depot**. |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-max-trains.png" width="24" height="24" alt=""> | Max. trains | At most this many trains heading to this station at once. 0 = unlimited. The stop's train limit (vanilla) applies as well. |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-station-output.png" width="24" height="24" alt=""> | Job output | The small output next to the stop on/off (see [job output](Mixed-providers-and-job-output)). |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-provide-threshold.png" width="24" height="24" alt=""> | Provide threshold | A good is only offered from this amount. |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-provide-stack-threshold.png" width="24" height="24" alt=""> | Provide stack threshold | Threshold in stacks (items only). Applies when it is higher than the provide threshold. 0 = off. |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-provide-priority.png" width="24" height="24" alt=""> | Provide priority | Providers with higher priority are used first. |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-locked-slots.png" width="24" height="24" alt=""> | Locked slots per wagon | This many slots per cargo wagon stay empty when loading. |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-filter-load.png" width="24" height="24" alt=""> | Load only the current job | Wagon filters during a delivery (see [mixed providers](Mixed-providers-and-job-output)). |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-request-threshold.png" width="24" height="24" alt=""> | Request threshold | A train is only sent from this demand. |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-request-stack-threshold.png" width="24" height="24" alt=""> | Request stack threshold | As above, in stacks. |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-request-priority.png" width="24" height="24" alt=""> | Request priority | Requesters with higher priority are served first. |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-depot-priority.png" width="24" height="24" alt=""> | Depot priority | reserved for later versions |
 
 The default thresholds for new stations come from the map settings (1000). The icons are the same as
 in the station window.

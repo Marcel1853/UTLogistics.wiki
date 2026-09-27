@@ -14,7 +14,7 @@ its job asks for, there are two tools that work together:
 
 ## 1. Wagon filters (“Load only the current job”)
 
-<img src="images/utl-filter-load.png" width="40" height="40" alt="">
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-filter-load.png" width="40" height="40" alt="">
 
 While a delivery runs, UTL sets the cargo wagon slots to the goods of that job and locks the rest. A
 plain inserter at a mixed chest then loads only what was ordered – everything else simply does not
@@ -36,7 +36,7 @@ fit.
 
 ## 2. The job output
 
-<img src="images/utl-station-output.png" width="40" height="40" alt="">
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-station-output.png" width="40" height="40" alt="">
 
 Next to every train stop sits a small **job output**. UTL places and removes it together with the
 station; it cannot be built or mined. It carries the running jobs of this station as signals:
@@ -45,10 +45,10 @@ station; it cannot be built or mined. It carries the running jobs of this statio
 |---|---|---|---|
 | | Good (item or fluid) | at the **provider**, while deliveries are open | **positive**: this much is to be loaded here |
 | | Good (item or fluid) | at the **requester**, while deliveries are on their way | **negative**: this much is arriving here |
-| <img src="images/utl-train-id.png" width="24" height="24" alt=""> | UTL: Train number | while a delivery train stands at the stop | the train's number |
-| <img src="images/utl-train-length.png" width="24" height="24" alt=""> | UTL: Train length (carriages) | same | locomotives + wagons |
-| <img src="images/utl-train-locos.png" width="24" height="24" alt=""> | UTL: Locomotives in the train | same | number of locomotives |
-| <img src="images/utl-train-wagons.png" width="24" height="24" alt=""> | UTL: Wagons in the train | same | number of wagons |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-train-id.png" width="24" height="24" alt=""> | UTL: Train number | while a delivery train stands at the stop | the train's number |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-train-length.png" width="24" height="24" alt=""> | UTL: Train length (carriages) | same | locomotives + wagons |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-train-locos.png" width="24" height="24" alt=""> | UTL: Locomotives in the train | same | number of locomotives |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-train-wagons.png" width="24" height="24" alt=""> | UTL: Wagons in the train | same | number of wagons |
 
 The output can be switched off per station (“Values” tab, “Job output”) or for the whole map (map
 setting “Job output at the train stop”); it then disappears.
@@ -80,7 +80,7 @@ the platform. Or use the train length to run only some of the inserters for shor
 
 ## Locked slots
 
-<img src="images/utl-locked-slots.png" width="40" height="40" alt="">
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-locked-slots.png" width="40" height="40" alt="">
 
 With **“Locked slots per wagon”** (“Values” tab, at the provider), this many slots per wagon stay empty
 when loading. UTL counts the train's capacity as smaller accordingly.

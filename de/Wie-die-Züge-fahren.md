@@ -93,7 +93,7 @@ der Zug lädt*. Zum Anschauen: Szenario „UTL-Nachladen“.
 
 ## Zuglimit und „max. Züge“
 
-<img src="images/utl-max-trains.png" width="40" height="40" alt="">
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-max-trains.png" width="40" height="40" alt="">
 
 - Das **Zuglimit** der Haltestelle (Vanilla) wird beachtet.
 - **„Max. Züge“** im Reiter „Werte“ begrenzt zusätzlich, wie viele Züge gleichzeitig zu dieser

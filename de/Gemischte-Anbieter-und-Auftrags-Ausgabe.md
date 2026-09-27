@@ -14,7 +14,7 @@ mitnimmt, was sein Auftrag verlangt, gibt es zwei Werkzeuge, die zusammenspielen
 
 ## 1. Wagenfilter („Nur den Auftrag laden“)
 
-<img src="images/utl-filter-load.png" width="40" height="40" alt="">
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-filter-load.png" width="40" height="40" alt="">
 
 Während einer Lieferung stellt UTL die Slots der Güterwagen auf die Waren des Auftrags und sperrt
 den Rest. Ein gewöhnlicher Greifarm an einer gemischten Kiste lädt dann nur das Bestellte – alles
@@ -37,7 +37,7 @@ Auftrag über 1000 Kupfer → der Wagen nimmt nur Kupfer an, der Greifarm lädt 
 
 ## 2. Die Auftrags-Ausgabe
 
-<img src="images/utl-station-output.png" width="40" height="40" alt="">
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-station-output.png" width="40" height="40" alt="">
 
 Neben jeder Haltestelle steht eine kleine **Auftrags-Ausgabe**. UTL setzt und entfernt sie zusammen
 mit der Station; sie ist nicht baubar und nicht abbaubar. Dort liegen die laufenden Aufträge dieser
@@ -47,10 +47,10 @@ Station als Signale an:
 |---|---|---|---|
 | | Ware (Item oder Flüssigkeit) | beim **Anbieter**, solange Lieferungen offen sind | **positiv**: so viel soll hier geladen werden |
 | | Ware (Item oder Flüssigkeit) | beim **Abnehmer**, solange Lieferungen unterwegs sind | **negativ**: so viel kommt hier an |
-| <img src="images/utl-train-id.png" width="24" height="24" alt=""> | UTL: Zug-Nummer | solange ein Lieferzug am Bahnsteig steht | die Nummer des Zugs |
-| <img src="images/utl-train-length.png" width="24" height="24" alt=""> | UTL: Zuglänge (Teile) | dito | Loks + Wagen |
-| <img src="images/utl-train-locos.png" width="24" height="24" alt=""> | UTL: Loks im Zug | dito | Anzahl Loks |
-| <img src="images/utl-train-wagons.png" width="24" height="24" alt=""> | UTL: Wagen im Zug | dito | Anzahl Wagen |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-train-id.png" width="24" height="24" alt=""> | UTL: Zug-Nummer | solange ein Lieferzug am Bahnsteig steht | die Nummer des Zugs |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-train-length.png" width="24" height="24" alt=""> | UTL: Zuglänge (Teile) | dito | Loks + Wagen |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-train-locos.png" width="24" height="24" alt=""> | UTL: Loks im Zug | dito | Anzahl Loks |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-train-wagons.png" width="24" height="24" alt=""> | UTL: Wagen im Zug | dito | Anzahl Wagen |
 
 Die Ausgabe lässt sich je Station (Reiter „Werte“, „Auftrags-Ausgabe“) oder für die ganze Karte
 (Map-Einstellung „Auftrags-Ausgabe an der Haltestelle“) abschalten; dann verschwindet sie.
@@ -83,7 +83,7 @@ Greifarme laufen zu lassen.
 
 ## Gesperrte Slots
 
-<img src="images/utl-locked-slots.png" width="40" height="40" alt="">
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-locked-slots.png" width="40" height="40" alt="">
 
 Mit **„Gesperrte Slots pro Wagen“** (Reiter „Werte“, beim Anbieter) bleiben beim Beladen so viele
 Slots je Wagen leer. UTL rechnet den Laderaum eines Zugs entsprechend kleiner.

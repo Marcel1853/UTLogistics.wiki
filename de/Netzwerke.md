@@ -1,6 +1,6 @@
 🇬🇧 [English version](Networks)
 
-# <img src="images/utl-network.png" width="40" height="40" alt=""> Netzwerke
+# <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-network.png" width="40" height="40" alt=""> Netzwerke
 
 ## Ein Name je Station
 

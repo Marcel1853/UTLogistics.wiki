@@ -92,7 +92,7 @@ scenario “UTL top up”.
 
 ## Train limit and “max. trains”
 
-<img src="images/utl-max-trains.png" width="40" height="40" alt="">
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-max-trains.png" width="40" height="40" alt="">
 
 - The stop's **train limit** (vanilla) is respected.
 - **“Max. trains”** in the “Values” tab additionally limits how many trains may be heading to this

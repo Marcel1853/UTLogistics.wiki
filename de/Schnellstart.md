@@ -20,7 +20,7 @@ In fünf Schritten zum ersten automatischen Zug. Danach lohnt ein Blick auf
 
 ## 1. Depot bauen
 
-<img src="images/utl-train-stop.png" width="48" height="48" alt="">
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-train-stop.png" width="48" height="48" alt="">
 
 Setze eine **UTL-Haltestelle** an ein Gleis, auf dem Züge warten können. Anklicken, im UTL-Fenster
 links neben dem Haltestellenfenster die Rolle **Depot** wählen. Der Name ist egal, zum Beispiel
