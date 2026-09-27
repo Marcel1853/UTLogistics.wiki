@@ -4,6 +4,8 @@
 
 ## Two station types, same logic
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/combinator-fenster.jpg" width="700" alt="Window of the UTL station combinator">
+
 UTL has two building blocks that do the same thing. Which one you use is a matter of taste.
 
 | | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-train-stop.png" width="32" height="32" alt=""><br>UTL train stop | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-station-combinator.png" width="32" height="32" alt=""><br>UTL station combinator |
@@ -65,6 +67,8 @@ example 32000). A train is only sent once the demand reaches the **request thres
 > train is currently bringing.
 
 ## Values (“Values” tab)
+
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/station-werte.jpg" alt="Values tab of a provider">
 
 Which values appear depends on the role. The grey ⟲ button resets a value to its default.
 

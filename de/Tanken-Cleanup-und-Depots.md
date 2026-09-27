@@ -4,6 +4,9 @@
 
 ## Depots
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/welt-abstellbahnhof.jpg" width="760" alt="Abstellbahnhof mit Depots">
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/depot-station.jpg" alt="Stationsfenster eines Depots">
+
 Freie Züge warten **leer** an Haltestellen mit der Rolle **Depot**.
 
 > [!IMPORTANT]
@@ -35,6 +38,8 @@ Beispiel: Ein Abstellbahnhof „Depot“ mit Gleisen für kurze Züge (max. Zugl
 (min. Zuglänge 4). Alle Züge haben „Depot“ im Fahrplan und sortieren sich selbst ein.
 
 ## Tankstelle
+
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/welt-tankstelle.jpg" width="760" alt="Tankstelle">
 
 Liegt **eine** Lok eines Zugs unter **40 %** (Map-Einstellung „Tanken unter (%)“; 0 = aus), fährt
 der Zug zur nächsten passenden **Tankstelle**:
@@ -71,6 +76,8 @@ Auftrag oder zurück ins Depot). Das passiert, wenn
 Ein Zug mit Ladung bekommt keinen neuen Auftrag, bevor er leer ist.
 
 ### Was ein Cleanup annimmt
+
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/cleanup-werte.jpg" alt="Cleanup-Abschnitt im Reiter Werte">
 
 Das stellst du im Fenster ein (Reiter „Werte“, Abschnitt **„Cleanup: was hier hin darf“**), nicht über
 den Namen der Haltestelle:

@@ -4,6 +4,8 @@
 
 ## Zwei Bauarten, gleiche Funktion
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/combinator-fenster.jpg" width="700" alt="Fenster des UTL-Stations-Combinators">
+
 UTL kennt zwei Bauteile, die dasselbe können. Welches du nimmst, ist Geschmackssache.
 
 | | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-train-stop.png" width="32" height="32" alt=""><br>UTL-Haltestelle | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-station-combinator.png" width="32" height="32" alt=""><br>UTL-Stations-Combinator |
@@ -65,6 +67,8 @@ bringt alles. Willst du, dass mehrere Züge gleichzeitig fahren, stell einen hö
 > bringt, zählt UTL mit.
 
 ## Werte (Reiter „Werte“)
+
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/station-werte.jpg" alt="Reiter Werte eines Anbieters">
 
 Welche Werte erscheinen, hängt von der Rolle ab. Der graue ⟲-Knopf setzt einen Wert auf den Standard
 zurück.

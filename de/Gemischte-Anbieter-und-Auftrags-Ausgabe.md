@@ -61,6 +61,8 @@ Die Ausgabe lässt sich je Station (Reiter „Werte“, „Auftrags-Ausgabe“) 
 
 ### Beispiel: je Ware ein Greifarm
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/welt-mischlager.jpg" width="760" alt="Mischlager: drei Kisten, drei Greifarme an der Auftrags-Ausgabe">
+
 Drei Kisten (Eisen, Kupfer, Zahnräder) mit je einem Greifarm zum Wagen. Die Auftrags-Ausgabe per
 **rotem** Kabel an alle drei Greifarme (das grüne trägt schon den Kisteninhalt zur Station). Jeder
 Greifarm bekommt die Bedingung „*seine Ware* > 0“. Dann läuft immer nur der Greifarm, dessen Ware

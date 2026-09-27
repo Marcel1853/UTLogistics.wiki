@@ -59,6 +59,8 @@ setting “Job output at the train stop”); it then disappears.
 
 ### Example: one inserter per good
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/welt-mischlager.jpg" width="760" alt="Mixed storage: three chests, three inserters at the job output">
+
 Three chests (iron, copper, gears), each with an inserter to the wagon. Wire the job output with a
 **red** wire to all three inserters (the green one already carries the chest contents to the
 station). Each inserter gets the condition “*its good* > 0”. Then only the inserter whose good is

@@ -42,6 +42,8 @@ stops** and vanish again after departure.
 
 ## 3. Build a provider
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/station-anbieter.jpg" alt="Station window of a provider">
+
 - Place a UTL train stop and tick the role **Provider**.
 - Connect a chest with the goods **to the stop** with a **red or green wire**.
 - Add inserters from the chest to the wagon – they load the train when it is there.
@@ -50,6 +52,8 @@ Whatever lies in the chest is offered as soon as the amount reaches the **provid
 (default 1000, adjustable in the “Values” tab).
 
 ## 4. Build a requester
+
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/station-abnehmer.jpg" alt="Requester with a request">
 
 - Place a UTL train stop and tick the role **Requester**.
 - In the window under **Requests**, click a slot, pick the good and enter the amount, for example

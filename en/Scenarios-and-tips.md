@@ -13,6 +13,8 @@ again – only what demonstrates or checks a feature is kept.
 
 ### UTL examples (mixed provider)
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/welt-mischlager.jpg" width="700" alt="UTL examples: mixed storage">
+
 A small practice network on a ring with sidings, two trains:
 
 - A **mixed storage** keeps iron plates, copper plates and gears in three chests with three
@@ -23,6 +25,8 @@ A small practice network on a ring with sidings, two trains:
 - Plus two depots, a fuel station and a cleanup.
 
 ### UTL network links (2 × 2 city blocks)
+
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/szenario-netzverbund.jpg" width="700" alt="UTL network links">
 
 Four networks, each in its own part of the map:
 
@@ -38,12 +42,16 @@ where.
 
 ### UTL teams (four teams, 2 × 2 city blocks each)
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/szenario-teams.jpg" width="700" alt="UTL teams">
+
 Four teams – Standard, Rot, Blau and Grün (red, blue, green) – each with its own grid. The grids stand
 apart, no track connects them. All use **the same station names** and the same network name `Eisen` –
 exactly the situation where trains could serve the wrong team. Switch teams with `/utl-team rot` (also
 `blau`, `gruen` or `standard`), single player too. In the UTL Manager each team only sees itself.
 
 ### UTL top up (to watch)
+
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/szenario-nachladen.jpg" width="700" alt="UTL top up with its explanation window">
 
 Shows what **topping up** does: a train sets off to fetch 1000 iron – on its way the demand rises to
 3000. With topping up, the extra amount goes onto the load list of the same train; without it, the
@@ -53,11 +61,15 @@ demand above the requester; a counter compares the trips.
 
 ### UTL planet test (Space Age)
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/vulcanus.jpg" width="700" alt="UTL planet test on Vulcanus">
+
 The network from “UTL network links” on Nauvis, Vulcanus and Gleba, with the same names everywhere –
 for trying out the **planet selection** in the UTL Manager. Needs Space Age; without it the scenario
 builds nothing and says so.
 
 ### UTL load test (384 trains)
+
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/szenario-lasttest.jpg" width="700" alt="UTL load test">
 
 A ready-made city-block grid (12 × 12, 4 tracks per corridor, chain-signalled crossings):
 

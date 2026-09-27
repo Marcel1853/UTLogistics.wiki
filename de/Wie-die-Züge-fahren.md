@@ -36,6 +36,8 @@ offenen Anfragen dauert es daher ein paar Sekunden, bis alle Züge unterwegs sin
 
 ## Mehrere Waren und Flüssigkeiten
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/welt-werkstatt.jpg" width="760" alt="Abnehmer, der zwei Waren in einer Fahrt bekommt">
+
 - **Mehrere Waren in einem Zug:** Hat derselbe Anbieter weitere Waren, die derselbe Abnehmer
   braucht, lädt der Zug sie mit, solange Platz ist.
 - **Flüssigkeiten:** Züge mit Flüssigkeitswagen liefern Flüssigkeiten, **eine Sorte je
@@ -102,6 +104,8 @@ der Zug lädt*. Zum Anschauen: Szenario „UTL-Nachladen“.
   der Ziel-Haltestelle.
 
 ## Wann eine Lieferung abgebrochen wird
+
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/manager-verlauf.jpg" width="760" alt="Manager, Reiter Verlauf">
 
 | Grund | Was passiert |
 |---|---|

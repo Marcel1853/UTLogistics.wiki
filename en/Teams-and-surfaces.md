@@ -6,6 +6,8 @@ Both are included, and UTL keeps both apart properly.
 
 ## Teams (forces)
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/admin-fenster.jpg" width="760" alt="Window /utl-admin: pick a team, set leaders and values">
+
 Every team is handled on its own:
 
 - Trains, depots, fuel stations and cleanups only take **stations of their own team**.
@@ -26,6 +28,8 @@ Every team is handled on its own:
 `/utl-team rot` (scenario only), see [Scenarios and tips](Scenarios-and-tips).
 
 ## Surfaces (Space Age)
+
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/vulcanus.jpg" width="760" alt="The same network on Vulcanus">
 
 Every surface is handled on its own. Only what stands on the **same** surface is matched:
 

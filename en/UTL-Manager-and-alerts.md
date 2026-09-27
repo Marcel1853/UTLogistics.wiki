@@ -13,6 +13,10 @@
 
 ## The tabs
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/manager-depots.jpg" width="760" alt="Manager, Depots tab">
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/manager-stationen.jpg" width="760" alt="Manager, Stations tab">
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/manager-inventar.jpg" width="760" alt="Manager, Inventory tab with a good selected">
+
 | Tab | What it shows |
 |---|---|
 | **Depots** | every depot with free/total trains; per train its composition (e.g. `<LCCL>` = locomotive, two wagons, locomotive), its state and its cargo |
@@ -45,6 +49,8 @@
 | No path! | the pathfinder finds no route |
 
 ### Several planets (Space Age only)
+
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/manager-vulcanus.jpg" width="760" alt="Manager on Vulcanus: shows only this planet">
 
 A drop-down next to the magnifier picks what is shown:
 

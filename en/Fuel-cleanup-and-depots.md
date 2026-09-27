@@ -4,6 +4,9 @@
 
 ## Depots
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/welt-abstellbahnhof.jpg" width="760" alt="Train yard with depots">
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/depot-station.jpg" alt="Station window of a depot">
+
 Free trains wait **empty** at stops with the **Depot** role.
 
 > [!IMPORTANT]
@@ -32,6 +35,8 @@ Example: a train yard “Depot” with tracks for short trains (max. train lengt
 train length 4). All trains have “Depot” in their schedule and sort themselves in.
 
 ## Fuel station
+
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/welt-tankstelle.jpg" width="760" alt="Fuel station">
 
 If **any** locomotive of a train is below **40 %** (map setting “Refuel below (%)”; 0 = off), the train
 goes to the nearest matching **fuel station**:
@@ -69,6 +74,8 @@ job or back to the depot). This happens when
 A train with cargo gets no new job before it is empty.
 
 ### What a cleanup accepts
+
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/cleanup-werte.jpg" alt="Cleanup section in the Values tab">
 
 You set this in the window (“Values” tab, section **“Cleanup: what may come here”**), not via the stop
 name:

@@ -13,6 +13,8 @@ wieder heraus – behalten wird, was eine Funktion zeigt oder prüft.
 
 ### UTL-Beispiele (gemischter Anbieter)
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/welt-mischlager.jpg" width="700" alt="UTL-Beispiele: Mischlager">
+
 Ein kleines Übungsnetz auf einem Rundkurs mit Ausbuchtungen, zwei Züge:
 
 - Ein **Mischlager** hat Eisenplatten, Kupferplatten und Zahnräder in drei Kisten mit drei
@@ -23,6 +25,8 @@ Ein kleines Übungsnetz auf einem Rundkurs mit Ausbuchtungen, zwei Züge:
 - Dazu zwei Depots, Tankstelle und Cleanup.
 
 ### UTL-Netzverbund (2 × 2 City Blocks)
+
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/szenario-netzverbund.jpg" width="700" alt="UTL-Netzverbund">
 
 Vier Netze, jedes in seinem Teil der Karte:
 
@@ -37,6 +41,8 @@ zusehen, wer wohin fährt.
 
 ### UTL-Teams (vier Teams, je 2 × 2 City Blocks)
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/szenario-teams.jpg" width="700" alt="UTL-Teams">
+
 Vier Teams – Standard, Rot, Blau und Grün – mit je einem eigenen Raster. Die Raster stehen getrennt,
 kein Gleis führt hinüber. Alle benutzen **dieselben Stationsnamen** und denselben Netznamen `Eisen` –
 genau die Lage, in der Züge zum falschen Team fahren könnten. Mit `/utl-team rot` (auch `blau`,
@@ -44,6 +50,8 @@ genau die Lage, in der Züge zum falschen Team fahren könnten. Mit `/utl-team r
 selbst.
 
 ### UTL-Nachladen (zum Anschauen)
+
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/szenario-nachladen.jpg" width="700" alt="UTL-Nachladen mit Erklärfenster">
 
 Zeigt, was **Nachladen** bringt: Ein Zug fährt los, um 1000 Eisen zu holen – unterwegs steigt der
 Bedarf auf 3000. Mit Nachladen kommt die zusätzliche Menge auf die Ladeliste desselben Zugs, ohne
@@ -53,11 +61,15 @@ Ladeliste und über dem Abnehmer sein Bedarf; ein Zähler vergleicht die Fahrten
 
 ### UTL-Planeten-Test (Space Age)
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/vulcanus.jpg" width="700" alt="UTL-Planeten-Test auf Vulcanus">
+
 Das Netz aus „UTL-Netzverbund“ auf Nauvis, Vulcanus und Gleba, überall mit gleichen Namen – zum
 Ausprobieren der **Planeten-Auswahl** im UTL-Manager. Braucht Space Age; ohne Space Age baut es
 nichts und sagt Bescheid.
 
 ### UTL-Lasttest (384 Züge)
+
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/szenario-lasttest.jpg" width="700" alt="UTL-Lasttest">
 
 Ein fertiges City-Block-Gitter (12 × 12, 4 Gleise je Korridor, Kreuzungen mit Kettensignalen):
 

@@ -35,6 +35,8 @@ until all trains are on their way.
 
 ## Several goods and fluids
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/welt-werkstatt.jpg" width="760" alt="Requester that gets two goods in one trip">
+
 - **Several goods in one train:** if the same provider has more goods the same requester needs, the
   train loads them as well while there is room.
 - **Fluids:** trains with fluid wagons deliver fluids, **one kind per delivery**. Cargo trains get no
@@ -101,6 +103,8 @@ scenario “UTL top up”.
   the target stop.
 
 ## When a delivery is cancelled
+
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/manager-verlauf.jpg" width="760" alt="Manager, History tab">
 
 | Reason | What happens |
 |---|---|

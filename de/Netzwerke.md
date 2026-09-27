@@ -79,6 +79,9 @@ diese Züge ebenfalls.
 
 ### Wo man es einstellt
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/netz-verbunden-mit.jpg" alt="Stationsfenster: Netz Kupfer, verbunden mit Eisen (Zentrum)">
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/manager-netzwerke.jpg" width="760" alt="Manager, Reiter Netzwerke">
+
 Beide Wege machen dasselbe. Eine Verbindung gilt immer für das **ganze Netz** auf dieser Oberfläche,
 nicht nur für die eine Station.
 

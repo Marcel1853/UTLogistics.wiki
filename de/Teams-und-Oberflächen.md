@@ -6,6 +6,8 @@ Beides ist enthalten, und UTL trennt beides sauber.
 
 ## Teams (Forces)
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/admin-fenster.jpg" width="760" alt="Fenster /utl-admin: Team wählen, Leiter und Werte setzen">
+
 Jedes Team arbeitet für sich:
 
 - Züge, Depots, Tankstellen und Cleanups nehmen **nur Stationen des eigenen Teams**.
@@ -26,6 +28,8 @@ Jedes Team arbeitet für sich:
 Wechsel mit `/utl-team rot` (nur im Szenario), siehe [Szenarien und Tipps](Szenarien-und-Tipps).
 
 ## Oberflächen (Space Age)
+
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/vulcanus.jpg" width="760" alt="Dasselbe Netz auf Vulcanus">
 
 Jede Oberfläche arbeitet für sich. Zusammengebracht wird nur, was auf **derselben** Oberfläche steht:
 

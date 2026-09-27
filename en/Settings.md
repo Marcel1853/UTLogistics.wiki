@@ -52,6 +52,9 @@ automatically.
 
 ## Loading values in the UTL Manager
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/manager-einstellungen.jpg" width="760" alt="Manager, Settings tab">
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/manager-einstellungen-unten.jpg" width="760" alt="Settings tab scrolled down: all map values (admins only)">
+
 The three **loading values** (loading inactivity, unloading inactivity, cargo and/or inactivity) and
 topping up can also be changed in the **UTL Manager, “Settings” tab** – without leaving the game.
 Below them, **admins** also see all other map values (“Map / server”); other players do not see that
@@ -65,6 +68,8 @@ it in the settings menu again makes the menu win.
 
 ### With teams
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/manager-einstellungen-team.jpg" width="760" alt="Settings tab with teams: own team and team leader">
+
 As soon as players are on several forces (or in an own one), **each team has its own values**.
 
 - Whoever joins a team first is its **team leader**.
@@ -77,6 +82,8 @@ As soon as players are on several forces (or in an own one), **each team has its
 - Without an own value the map value applies.
 
 ### For admins: /utl-admin
+
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/admin-fenster.jpg" width="760" alt="Window /utl-admin with team rot">
 
 The command **`/utl-admin`** opens a window in which an admin can pick any team and change its
 leaders and values – for when a team is stuck.

@@ -77,6 +77,9 @@ then run all copper jobs as well. The fuel station and cleanup of `Iron` apply t
 
 ### Where to set it up
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/netz-verbunden-mit.jpg" alt="Station window: network Kupfer, linked with Eisen (centre)">
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/manager-netzwerke.jpg" width="760" alt="Manager, Networks tab">
+
 Both ways do the same. A link always applies to the **whole network** on that surface, not just to
 the one station.
 

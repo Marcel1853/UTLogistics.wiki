@@ -13,6 +13,10 @@
 
 ## Die Reiter
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/manager-depots.jpg" width="760" alt="Manager, Reiter Depots">
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/manager-stationen.jpg" width="760" alt="Manager, Reiter Stationen">
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/manager-inventar.jpg" width="760" alt="Manager, Reiter Inventar mit angeklickter Ware">
+
 | Reiter | Was er zeigt |
 |---|---|
 | **Depots** | alle Depots mit freien/gesamten Zügen; je Zug die Zusammensetzung (z. B. `<LCCL>` = Lok, zwei Wagen, Lok), den Zustand und die Ladung |
@@ -45,6 +49,8 @@
 | Kein Weg! | die Pfadsuche findet keine Strecke |
 
 ### Mehrere Planeten (nur Space Age)
+
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/manager-vulcanus.jpg" width="760" alt="Manager auf Vulcanus: zeigt nur diesen Planeten">
 
 Eine Auswahl neben der Lupe legt fest, was angezeigt wird:
 

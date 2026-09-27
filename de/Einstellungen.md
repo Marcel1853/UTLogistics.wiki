@@ -51,6 +51,9 @@ UTL-Forschungen automatisch.
 
 ## Lade-Werte im UTL-Manager
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/manager-einstellungen.jpg" width="760" alt="Manager, Reiter Einstellungen">
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/manager-einstellungen-unten.jpg" width="760" alt="Reiter Einstellungen, nach unten gescrollt: alle Kartenwerte (nur Admins)">
+
 Die drei **Lade-Werte** (Inaktivität beim Laden, Inaktivität beim Entladen, Fracht und/oder
 Inaktivität) und das Nachladen lassen sich auch im **UTL-Manager, Reiter „Einstellungen“** ändern –
 ohne das Spiel zu verlassen. Darunter sehen **Admins** auch alle übrigen Kartenwerte („Karte /
@@ -64,6 +67,8 @@ Ein dort geänderter Wert gilt statt des Werts aus den Mod-Einstellungen (der Re
 
 ### Mit Teams
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/manager-einstellungen-team.jpg" width="760" alt="Reiter Einstellungen mit Teams: eigenes Team und Team-Leiter">
+
 Sobald Spieler auf mehreren Forces sind (oder in einer eigenen), hat **jedes Team eigene Werte**.
 
 - Wer als Erster ins Team kommt, ist **Team-Leiter**.
@@ -76,6 +81,8 @@ Sobald Spieler auf mehreren Forces sind (oder in einer eigenen), hat **jedes Tea
 - Ohne eigenen Wert gilt der Kartenwert.
 
 ### Für Admins: /utl-admin
+
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/admin-fenster.jpg" width="760" alt="Fenster /utl-admin mit Team rot">
 
 Der Befehl **`/utl-admin`** öffnet ein Fenster, in dem ein Admin jedes Team wählen und dessen Leiter
 und Werte ändern kann – falls ein Team mal hängt.

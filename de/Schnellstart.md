@@ -43,6 +43,8 @@ eingefügt und verschwinden nach der Abfahrt wieder.
 
 ## 3. Anbieter bauen
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/station-anbieter.jpg" alt="Stationsfenster eines Anbieters">
+
 - UTL-Haltestelle setzen, Rolle **Anbieter** anhaken.
 - Eine Kiste mit der Ware per **rotem oder grünem Kabel an die Haltestelle** anschließen.
 - Greifarme von der Kiste in den Wagen stellen – sie beladen den Zug, wenn er da ist.
@@ -51,6 +53,8 @@ Was in der Kiste liegt, bietet die Station an, sobald die Menge die **Angebots-S
 (Standard 1000, einstellbar im Reiter „Werte“).
 
 ## 4. Abnehmer bauen
+
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/station-abnehmer.jpg" alt="Abnehmer mit Anforderung">
 
 - UTL-Haltestelle setzen, Rolle **Abnehmer** anhaken.
 - Im Fenster unter **Anforderungen** einen Slot anklicken, die Ware wählen und die Menge eintragen,
