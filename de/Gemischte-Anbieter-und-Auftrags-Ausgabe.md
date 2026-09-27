@@ -73,7 +73,7 @@ beide Pumpen, Bedingung „Wasser > 0“ bzw. „Rohöl > 0“. So fließt nur d
 den Wagen. Beim Abnehmer entsprechend „Wasser < 0“ – dort ist der Wert negativ.
 
 Eine Lieferung bringt bei Flüssigkeiten immer nur **eine** Sorte. Übrig gebliebene Flüssigkeit
-ablassen bleibt deine Sache (Pumpe in einen Abfluss, siehe Cleanup).
+bringt der Zug zu einem Cleanup für diese Flüssigkeit, siehe [Cleanup](Tanken-Cleanup-und-Depots).
 
 ### Beispiel: Anzeige am Bahnhof
 

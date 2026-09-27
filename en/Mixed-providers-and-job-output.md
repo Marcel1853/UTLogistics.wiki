@@ -70,8 +70,8 @@ A provider with two tanks (water and crude oil), each with a pump to the wagon. 
 to both pumps, condition “water > 0” and “crude oil > 0”. That way only the ordered fluid flows into
 the wagon. At the requester use “water < 0” – the value is negative there.
 
-A delivery always brings only **one** kind of fluid. Draining leftover fluid is up to you (pump into
-a drain, see cleanup).
+A delivery always brings only **one** kind of fluid. Leftover fluid goes to a cleanup for
+that fluid, see [cleanup](Fuel-cleanup-and-depots).
 
 ### Example: display at the station
 

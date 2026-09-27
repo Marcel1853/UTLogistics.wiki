@@ -89,11 +89,18 @@ UTL plant daraus eine **Route**:
 - An jeder Station wartet er, bis die Waren **dieser** Station weg sind – höchstens 30 s ohne
   Bewegung, falls die Kiste voll ist. Der Rest bleibt für die nächste Station im Zug.
 
-**Flüssigkeiten** leerst du mit Pumpen am Wagen.
+Was im Cleanup landet, bleibt in seinen Kisten – du verwendest es selbst weiter (von Hand oder mit
+Greifarmen in die Fabrik). Löschen kann man im
+normalen Spiel nichts; plane also genug Kisten ein.
+
+**Flüssigkeiten** leerst du mit Pumpen am Wagen in einen Lagertank.
 
 > [!CAUTION]
-> „Alle Flüssigkeiten“ nur mit einem Abfluss, der alles vernichtet – verschiedene Flüssigkeiten
-> mischen sich sonst im Rohr.
+> Ein Tank und seine Rohre fassen immer nur **eine** Flüssigkeit. Ein Cleanup mit „Alle Flüssigkeiten“
+> kann deshalb nur die Sorte aufnehmen, die schon im Tank ist – bei jeder anderen fließt nichts, und
+> der Zug fährt nach 30 s mit dem Rest weiter. Besser: **je Flüssigkeit
+> ein eigenes Cleanup**, das nur diese Flüssigkeit annimmt (Slot im Abschnitt „Cleanup: was hier hin
+> darf“), mit eigenem Lagertank.
 
 ### Wenn kein Cleanup passt
 
@@ -106,6 +113,7 @@ warnt UTL ebenfalls.
 
 - **Depots** gebündelt in einem Abstellbahnhof, alle mit Rolle Depot und gleichem Namen.
 - **Eine Tankstelle** auf dem Weg aus dem Abstellbahnhof, mit Greifarmen an jeder Lok.
-- **Ein Allzweck-Cleanup** („Alle Items“ an) mit großer Kiste oder Abfluss; für Flüssigkeiten ein
-  eigenes mit Pumpe in einen Abfluss.
+- **Ein Allzweck-Cleanup** („Alle Items“ an) mit mehreren großen Kisten; den Inhalt ab und zu
+  selbst weiterverwenden.
+- **Je Flüssigkeit ein Cleanup** mit Pumpe und Lagertank, falls Flüssigkeitszüge fahren.
 - Bahnhöfe auf Nebengleise legen, Warteplätze davor und „max. Züge“ passend setzen.

@@ -87,11 +87,17 @@ UTL plans a **route** from this:
 - At each station it waits until the goods of **that** station are gone – at most 30 s without
   movement, in case the chest is full. The rest stays in the train for the next station.
 
-Empty **fluids** with pumps at the wagon.
+Whatever ends up in a cleanup stays in its chests – you use it yourself (by hand or with inserters into
+your factory). The normal game cannot delete anything,
+so plan enough chests.
+
+Empty **fluids** with pumps at the wagon into a storage tank.
 
 > [!CAUTION]
-> Use “All fluids” only with a drain that destroys everything – different fluids mix in pipes
-> otherwise.
+> A tank and its pipes always hold only **one** fluid. A cleanup with “All fluids” can therefore take
+> only the kind that is already in the tank – with any other, nothing flows, and the train leaves
+> with the rest after 30 s. Better: **one cleanup per fluid** that accepts only that
+> fluid (slot in the section “Cleanup: what may come here”), with its own storage tank.
 
 ### When no cleanup fits
 
@@ -103,6 +109,7 @@ train still has cargo in the depot after the cleanup (chest full?), UTL warns as
 
 - **Depots** bundled in a train yard, all with the Depot role and the same name.
 - **One fuel station** on the way out of the train yard, with inserters at every locomotive.
-- **One all-purpose cleanup** (“All items” on) with a large chest or a drain; for fluids a separate one
-  with a pump into a drain.
+- **One all-purpose cleanup** (“All items” on) with several large chests; use its contents yourself
+  from time to time.
+- **One cleanup per fluid** with a pump and a storage tank, if fluid trains run.
 - Put stations on sidings, add waiting bays in front of them and set “max. trains” accordingly.
