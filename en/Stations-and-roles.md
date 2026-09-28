@@ -22,7 +22,7 @@ stop, chests to the input – done. As long as the output is not connected to a 
 ## Roles
 
 Every station has exactly one kind: **station** (provider and/or requester), **depot**, **fuel
-station** or **cleanup**.
+station**, **cleanup** or **storage**.
 
 | Role | Meaning |
 |---|---|
@@ -32,6 +32,7 @@ station** or **cleanup**.
 | **Depot** | Free trains wait here for jobs. |
 | **Fuel station** | Trains low on fuel come here; inserters fill the locomotives. |
 | **Cleanup** | Trains with leftover cargo are emptied here. |
+| **Storage** | Takes in and gives out: minimum and maximum stock per good – see [Storage](Storage). |
 
 Depot, fuel station and cleanup exclude each other and provider/requester. The three special roles
 are explained under [Fuel, cleanup and depots](Fuel-cleanup-and-depots).
@@ -75,7 +76,7 @@ Which values appear depends on the role. The grey ⟲ button resets a value to i
 | | Value | Effect |
 |---|---|---|
 | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-min-train-length.png" width="24" height="24" alt=""> <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-max-train-length.png" width="24" height="24" alt=""> | Min./max. train length | Only trains with this many carriages (locomotives included). 0 = any. Applies to provider, requester, fuel station, cleanup **and depot**. |
-| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-max-trains.png" width="24" height="24" alt=""> | Max. trains | At most this many trains heading to this station at once. 0 = unlimited. The stop's train limit (vanilla) applies as well. |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-max-trains.png" width="24" height="24" alt=""> | Max. trains | At most this many trains here or on their way at once – at providers, requesters, storages, fuel stations, cleanups and depots. 0 = unlimited (depot: one train). The stop's train limit (vanilla) applies as well; use either one or both. |
 | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-station-output.png" width="24" height="24" alt=""> | Job output | The small output next to the stop on/off (see [job output](Mixed-providers-and-job-output)). |
 | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-provide-threshold.png" width="24" height="24" alt=""> | Provide threshold | A good is only offered from this amount. |
 | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-provide-stack-threshold.png" width="24" height="24" alt=""> | Provide stack threshold | Threshold in stacks (items only). Applies when it is higher than the provide threshold. 0 = off. |

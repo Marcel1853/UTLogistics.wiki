@@ -32,7 +32,7 @@ Good keys in `provide`, `request` and `manifest` have the form `"type|name|quali
 
 | Function | Effect |
 |---|---|
-| `configure_station(unit, changes)` | apply settings, e.g. `{ mode = "station", provide = true, request = false, request_priority = 5 }`. Only known keys with a matching type. `mode`: `"station"`, `"depot"`, `"fuel"`, `"cleanup"`. |
+| `configure_station(unit, changes)` | apply settings, e.g. `{ mode = "station", provide = true, request = false, request_priority = 5 }`. Only known keys with a matching type. `mode`: `"station"`, `"depot"`, `"fuel"`, `"cleanup"`, `"storage"`. Nested tables are merged one level deep, e.g. `{ cleanup = { offer = "first" } }` keeps the goods list; storage: `{ mode = "storage", storage = { limits = { { signal = { type = "item", name = "iron-plate" }, min = 1000, max = 4000 } }, accept_leftover = true } }`. Cleanup `offer`: `false`, `"reserve"`, `"normal"`, `"first"`. |
 | `set_request(unit, slot, signal, count)` | set a request slot, e.g. `set_request(unit, 1, { type = "item", name = "iron-plate" }, 400)`; `signal = nil` clears the slot. |
 | `copy_settings(from_unit, to_unit)` | copy all settings, like shift-click |
 | `tag_blueprint(blueprint, mapping, surface)` | write UTL settings into a blueprint created by script |
@@ -61,6 +61,8 @@ remote.call("utl", "set_request", stop.unit_number, 1, { type = "item", name = "
 
 > [!IMPORTANT]
 > Build stations by script with **`raise_built = true`**, otherwise UTL does not learn about them.
+> A **station combinator** is assigned to its stop through the wire on its output – so create it
+> without `raise_built`, connect the wire, then call `script.raise_script_built({ entity = combinator })`.
 
 > [!NOTE]
 > The interface grows with new versions. The source is on

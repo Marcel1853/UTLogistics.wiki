@@ -116,6 +116,23 @@ Warnung „… hat Restladung …, aber kein passendes Cleanup ist frei oder err
 alle 10 Sekunden erneut. Steht ein Zug nach dem Cleanup noch mit Ladung im Depot (Kiste voll?),
 warnt UTL ebenfalls.
 
+### Cleanup gibt zurück
+
+Was im Cleanup landet, muss dort nicht bleiben (neu in 0.0.8). Mit dem Häkchen **„Inhalt wieder
+anbieten“** bietet eine Cleanup-Station ihren Kisteninhalt dem Netz an, wie ein Anbieter – die Kisten
+müssen an Haltestelle bzw. Combinator hängen. Die Stufe wählst du:
+
+| Stufe | Bedeutung |
+|---|---|
+| **Nur als Reserve** (Standard) | normale Anbieter gehen vor |
+| **Wie ein Anbieter** | Priorität, Menge und Weg entscheiden |
+| **Zuerst leeren** | dieser Cleanup wird vor allen normalen Anbietern abgeholt |
+
+Was bei einem Abnehmer übrig blieb, bringt UTL diesem Abnehmer 5 Minuten lang nicht zurück – so
+fährt nichts im Kreis. Der Cleanup muss an derselben Haltestelle laden und entladen – aufbauen wie
+ein [Lager](Lager#greifarme-in-beide-richtungen). Die Map-Einstellung **„Cleanup darf Inhalt wieder
+anbieten“** (an) schaltet es auf der ganzen Karte ab.
+
 ## Empfohlener Aufbau
 
 - **Depots** gebündelt in einem Abstellbahnhof, alle mit Rolle Depot und gleichem Namen.

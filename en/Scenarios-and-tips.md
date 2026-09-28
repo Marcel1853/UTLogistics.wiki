@@ -59,6 +59,19 @@ rest needs a second trip. The rounds alternate (a button also allows “always o
 window explains every step, a camera follows the train, the load list floats above the train and the
 demand above the requester; a counter compares the trips.
 
+### UTL storage (to watch)
+
+New in 0.0.8. A ring with two trains shows the new features side by side, and a window explains each
+part (a button switches to the next one, a camera follows the train involved):
+
+- a **storage** with loading and unloading inserters switched by the job output,
+- taking in and giving out at the **same station**,
+- a **cleanup that gives back**,
+- four small example lines below the ring: two storages, a storage taking leftovers, the three
+  cleanup levels side by side, a storage with two goods in one trip.
+
+See [Storage](Storage) and [cleanup gives back](Fuel-cleanup-and-depots#cleanup-gives-back).
+
 ### UTL planet test (Space Age)
 
 <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/vulcanus.jpg" width="700" alt="UTL planet test on Vulcanus">
@@ -76,22 +89,30 @@ A ready-made city-block grid (12 × 12, 4 tracks per corridor, chain-signalled c
 - 5 depots of 72 trains, plus “Depot Flüssig” with 24 fluid trains,
 - 496 stations with room for 3 trains each, providers and requesters mixed, crude oil and petroleum
   gas with pumps and tanks,
-- 16 fuel stations and 6 cleanups spread evenly,
-- every fourth station is a normal stop with a **UTL station combinator**.
+- 16 fuel stations, 9 cleanups (they offer their contents again) and 8 storages, each spread evenly
+  over the map,
+- three networks by column – West, Mitte, Ost – with Mitte linked to both; topping up is on,
+- two requesters per good stay full for a while: steel chests with a drain switched by an SR latch
+  (a decider combinator with feedback), so they only request again when nearly empty,
+- some requesters only take trains of **one length** (2, 3, 4 or 5 parts, see the name) and have
+  just as many wagon bays,
+- signals: a chain signal into every junction, a rail signal out, blocks long enough for a
+  locomotive with 4 wagons,
+- every fourth station is a normal stop with a **UTL station combinator**,
+- map tags (M) mark storages, cleanups, SR latch requesters and stations with a fixed train length.
 
-> [!NOTE]
-> **The first start takes a moment:** the scenario builds about 48,000 rail pieces, 3,840 signals,
-> 880 stops and 384 trains by script. Depending on your machine the game freezes for a few seconds up
-> to a minute – this happens only once. No other mods needed.
+The track network is part of the map, so the start only places stations and trains – a few seconds.
+No other mods needed.
 
 ## In-game tips & tricks
 
-The **Tips & tricks** menu has its own **Unified Train Logistics** category with 15 entries. Each has
+The **Tips & tricks** menu has its own **Unified Train Logistics** category with 18 entries. Each has
 a running example scene, some with an open UTL window:
 
 | Entry | Scene |
 |---|---|
 | Unified Train Logistics | UTL stops with provider, requester and depot, real deliveries |
+| New in UTL | the most important news of the current version (the chat line after an update links here) |
 | UTL train stop | plus the station window at the requester |
 | UTL station combinator | the same line with normal stops and combinators, wires visible |
 | Roles | all roles side by side |
@@ -102,6 +123,8 @@ a running example scene, some with an open UTL window:
 | Depots | a train at a stop with a depot's name but no depot role moves to the real depot |
 | Refueling | a low train refuels first, then delivers |
 | Cleanup (leftover cargo) | a train with leftover cargo is emptied at the cleanup first |
+| Cleanup gives back | a train drops iron and copper at the cleanup; a delivery picks up only the copper again |
+| Storage (advanced) | a storage (minimum 200, maximum 600) supplies the requester next to it; the other one gets its goods from the nearer provider |
 | Copying settings and blueprints | shift-click copies the settings |
 | Manager and alerts | the manager tab by tab |
 | Manager: Networks | a new link in the manager |

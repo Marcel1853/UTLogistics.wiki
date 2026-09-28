@@ -112,6 +112,23 @@ If there is no matching free cleanup for a good, the train stays in the depot an
 “… has leftover …, but no fitting cleanup is free or reachable”. UTL retries every 10 seconds. If a
 train still has cargo in the depot after the cleanup (chest full?), UTL warns as well.
 
+### Cleanup gives back
+
+What ends up in a cleanup does not have to stay there (new in 0.0.8). Tick **“Offer contents
+again”** at a cleanup station and it offers its chest contents to the network, like a provider – the
+chests must be wired to the stop or combinator. Pick how:
+
+| Level | Meaning |
+|---|---|
+| **Only as a fallback** (default) | normal providers go first |
+| **Like any provider** | priority, amount and distance decide |
+| **Empty first** | this cleanup is picked up before any normal provider |
+
+Goods left over at a requester are not brought back to that same requester for 5 minutes, so nothing
+goes round in circles. The cleanup has to load and unload at the same stop – build it like a
+[storage](Storage#inserters-in-both-directions). The map setting **“Cleanup may offer its contents
+again”** (on) switches it off on the whole map.
+
 ## Recommended setup
 
 - **Depots** bundled in a train yard, all with the Depot role and the same name.

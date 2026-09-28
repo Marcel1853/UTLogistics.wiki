@@ -18,7 +18,7 @@ you (“Per player”), one at game start (“Startup”).
 | Next job right away | on | After unloading (or after a fuel station/cleanup) a train takes a matching delivery right away instead of returning to the depot first. |
 | Load only the current job (wagon filters) | on | Wagon filters during a delivery, see [mixed providers](Mixed-providers-and-job-output). Can be switched off per station. |
 | Job output at the train stop | on | The small output next to every stop. Off: it disappears. |
-| UTL features need research | on | Loading control and network links only after research. Off: everything available right away, up to 3 partners per network. |
+| UTL features need research | on | Loading control, network links and storage only after research. Off: everything available right away, up to 3 partners per network. |
 | Refuel below (%) | 40 | If a locomotive is below this, the train goes to a fuel station. 0 = off. |
 | “No train” alert after (minutes) | 5 | How long a request may stay unserved before an alert. 0 = immediately. |
 | Default supply threshold | 1000 | Initial value for new stations. |
@@ -27,6 +27,8 @@ you (“Per player”), one at game start (“Startup”).
 | Unloading inactivity (s) | 30 | The same at the requester. |
 | Cargo and/or inactivity | or | “or”: also leave once nothing has happened for that long – with what is on board. “and”: only leave when full or empty **and** nothing has happened for that long. |
 | Top up while loading | off | see [How trains run](How-trains-run#topping-up-off-by-default) |
+| Cleanup may offer its contents again | on | Allows the checkbox “Offer contents again” at cleanups, see [cleanup gives back](Fuel-cleanup-and-depots#cleanup-gives-back). Off: no cleanup offers anything. |
+| Allow storage stations | on | Allows the role [Storage](Storage). Off: storages neither offer nor request anything. |
 | Drop team leaders after … days offline | 3 | A leader who has not been online this long loses the rights. 0 = never. |
 | Debug log | off | Additional messages in `factorio-current.log`. Only for troubleshooting. |
 
@@ -43,6 +45,7 @@ automatically.
 | Alert: no suitable train | on | Alert when a station needs something and a provider has it, but there is no free or no fitting train. |
 | Alert: leftover and missing cargo | on | Train with leftover cargo in the depot, not empty at the requester, loaded less at the provider. |
 | Alert: train problems | on | No path, no free depot, refueling failed, delivery cancelled. |
+| Update notes in chat | on | After a UTL update, one short chat line about what is new, with a link to the tips & tricks page “New in UTL”. |
 
 ## Startup
 

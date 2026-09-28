@@ -18,7 +18,7 @@ die ganze Karte („Karte“), einige nur für dich („Spieler“), eine beim S
 | Direkt der nächste Auftrag | an | Ein Zug übernimmt nach dem Entladen (oder nach Tankstelle/Cleanup) gleich eine passende Lieferung, statt erst ins Depot zu fahren. |
 | Nur den Auftrag laden (Wagenfilter) | an | Wagenfilter während einer Lieferung, siehe [Gemischte Anbieter](Gemischte-Anbieter-und-Auftrags-Ausgabe). Je Station abschaltbar. |
 | Auftrags-Ausgabe an der Haltestelle | an | Der kleine Ausgang neben jeder Haltestelle. Aus: Er verschwindet. |
-| UTL-Funktionen brauchen Forschung | an | Ladesteuerung und Netzverbund erst nach der Forschung. Aus: alles sofort frei, bis zu 3 Partner je Netz. |
+| UTL-Funktionen brauchen Forschung | an | Ladesteuerung, Netzverbund und Lager erst nach der Forschung. Aus: alles sofort frei, bis zu 3 Partner je Netz. |
 | Tanken unter (%) | 40 | Liegt eine Lok darunter, fährt der Zug zur Tankstelle. 0 = aus. |
 | Warnung „kein Zug“ nach (Minuten) | 5 | So lange darf eine Anfrage unbedient sein, bevor gewarnt wird. 0 = sofort. |
 | Standard-Angebots-Schwelle | 1000 | Startwert für neue Stationen. |
@@ -27,6 +27,8 @@ die ganze Karte („Karte“), einige nur für dich („Spieler“), eine beim S
 | Inaktivität beim Entladen (s) | 30 | Dasselbe beim Abnehmer. |
 | Fracht und/oder Inaktivität | oder | „oder“: auch fahren, wenn so lange nichts passiert ist – mit dem, was drin ist. „und“: erst fahren, wenn voll bzw. leer **und** so lange nichts passiert ist. |
 | Nachladen, während der Zug lädt | aus | siehe [Wie die Züge fahren](Wie-die-Züge-fahren#nachladen-standard-aus) |
+| Cleanup darf Inhalt wieder anbieten | an | Erlaubt das Häkchen „Inhalt wieder anbieten“ an Cleanups, siehe [Cleanup gibt zurück](Tanken-Cleanup-und-Depots#cleanup-gibt-zurück). Aus: kein Cleanup bietet etwas an. |
+| Lager-Stationen erlauben | an | Erlaubt die Rolle [Lager](Lager). Aus: Lager bieten nichts an und fordern nichts an. |
 | Team-Leiter abgeben nach … Tagen offline | 3 | Ein Leiter, der so lange nicht online war, verliert die Rechte. 0 = nie. |
 | Debug-Protokoll | aus | Zusätzliche Meldungen in `factorio-current.log`. Nur zur Fehlersuche. |
 
@@ -42,6 +44,7 @@ UTL-Forschungen automatisch.
 | Warnung: kein passender Zug | an | Warnung, wenn eine Station etwas braucht, ein Anbieter es hat, aber kein freier oder passender Zug da ist. |
 | Warnung: Restladung und Fehlmenge | an | Zug mit Restladung im Depot, beim Abnehmer nicht leer, beim Anbieter weniger geladen. |
 | Warnung: Zugprobleme | an | Kein Weg, kein freies Depot, Tanken fehlgeschlagen, Lieferung abgebrochen. |
+| Update-Hinweise im Chat | an | Nach einem Update von UTL eine kurze Chat-Zeile, was neu ist, mit Link auf die Tipps-&-Tricks-Seite „Neu in UTL“. |
 
 ## Start
 

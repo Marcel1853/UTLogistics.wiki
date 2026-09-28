@@ -22,7 +22,7 @@ ist, zeigt sein Fenster „Keine Haltestelle: Ausgang mit einer normalen Haltest
 ## Rollen
 
 Jede Station hat genau eine Art: **Station** (Anbieter und/oder Abnehmer), **Depot**,
-**Tankstelle** oder **Cleanup**.
+**Tankstelle**, **Cleanup** oder **Lager**.
 
 | Rolle | Bedeutung |
 |---|---|
@@ -32,6 +32,7 @@ Jede Station hat genau eine Art: **Station** (Anbieter und/oder Abnehmer), **Dep
 | **Depot** | Hier warten freie Züge auf Aufträge. |
 | **Tankstelle** | Züge mit wenig Treibstoff fahren hierher; Greifarme füllen die Loks. |
 | **Cleanup** | Züge mit Restladung werden hier geleert. |
+| **Lager** | Nimmt an und gibt ab: Mindest- und Höchstbestand je Ware – siehe [Lager](Lager). |
 
 Depot, Tankstelle und Cleanup schließen sich gegenseitig und Anbieter/Abnehmer aus. Details zu den
 drei Sonderrollen stehen unter [Tanken, Cleanup und Depots](Tanken-Cleanup-und-Depots).
@@ -76,7 +77,7 @@ zurück.
 | | Wert | Wirkung |
 |---|---|---|
 | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-min-train-length.png" width="24" height="24" alt=""> <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-max-train-length.png" width="24" height="24" alt=""> | Min./max. Zuglänge | Nur Züge mit so vielen Teilen (Loks mitgezählt). 0 = egal. Gilt für Anbieter, Abnehmer, Tankstelle, Cleanup **und Depot**. |
-| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-max-trains.png" width="24" height="24" alt=""> | Max. Züge | Höchstens so viele Züge gleichzeitig auf dem Weg zu dieser Station. 0 = unbegrenzt. Das Zuglimit der Haltestelle (Vanilla) gilt zusätzlich. |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-max-trains.png" width="24" height="24" alt=""> | Max. Züge | Höchstens so viele Züge gleichzeitig hier oder auf dem Weg hierher – bei Anbieter, Abnehmer, Lager, Tankstelle, Cleanup und Depot. 0 = unbegrenzt (Depot: ein Zug). Das Zuglimit der Haltestelle (Vanilla) gilt zusätzlich; eins von beiden oder beide, wie du magst. |
 | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-station-output.png" width="24" height="24" alt=""> | Auftrags-Ausgabe | Die kleine Ausgabe neben der Haltestelle an/aus (siehe [Auftrags-Ausgabe](Gemischte-Anbieter-und-Auftrags-Ausgabe)). |
 | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-provide-threshold.png" width="24" height="24" alt=""> | Angebots-Schwelle | Erst ab dieser Menge wird eine Ware angeboten. |
 | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-provide-stack-threshold.png" width="24" height="24" alt=""> | Angebots-Stack-Schwelle | Schwelle in Stapeln (nur Items). Gilt, wenn sie höher ist als die Angebots-Schwelle. 0 = aus. |

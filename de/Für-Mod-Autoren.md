@@ -32,7 +32,7 @@ Waren-Schlüssel in `provide`, `request` und `manifest` haben die Form
 
 | Funktion | Wirkung |
 |---|---|
-| `configure_station(unit, changes)` | Einstellungen übernehmen, z. B. `{ mode = "station", provide = true, request = false, request_priority = 5 }`. Nur bekannte Schlüssel mit passendem Typ. `mode`: `"station"`, `"depot"`, `"fuel"`, `"cleanup"`. |
+| `configure_station(unit, changes)` | Einstellungen übernehmen, z. B. `{ mode = "station", provide = true, request = false, request_priority = 5 }`. Nur bekannte Schlüssel mit passendem Typ. `mode`: `"station"`, `"depot"`, `"fuel"`, `"cleanup"`, `"storage"`. Verschachtelte Tabellen werden eine Ebene tief zusammengeführt, z. B. behält `{ cleanup = { offer = "first" } }` die Warenliste; Lager: `{ mode = "storage", storage = { limits = { { signal = { type = "item", name = "iron-plate" }, min = 1000, max = 4000 } }, accept_leftover = true } }`. Cleanup-`offer`: `false`, `"reserve"`, `"normal"`, `"first"`. |
 | `set_request(unit, slot, signal, count)` | Anforderungs-Slot setzen, z. B. `set_request(unit, 1, { type = "item", name = "iron-plate" }, 400)`; `signal = nil` leert den Slot. |
 | `copy_settings(from_unit, to_unit)` | alle Einstellungen kopieren, wie Shift-Klick |
 | `tag_blueprint(blueprint, mapping, surface)` | UTL-Einstellungen in eine per Script erstellte Blaupause schreiben |
@@ -61,7 +61,8 @@ remote.call("utl", "set_request", stop.unit_number, 1, { type = "item", name = "
 
 > [!IMPORTANT]
 > Per Script gebaute Stationen mit **`raise_built = true`** setzen, sonst erfährt UTL nichts von
-> ihnen.
+> ihnen. Einen **Stations-Combinator** ordnet UTL über das Kabel an seinem Ausgang der Haltestelle
+> zu – also ohne `raise_built` setzen, verkabeln, dann `script.raise_script_built({ entity = combinator })`.
 
 > [!NOTE]
 > Die Schnittstelle wächst mit den Versionen. Der Quelltext steht auf [GitHub](https://github.com/Marcel1853/UTLogistics) in `scripts/api/remote.lua`.

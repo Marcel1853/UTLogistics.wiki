@@ -51,6 +51,11 @@ Station als Signale an:
 | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-train-length.png" width="24" height="24" alt=""> | UTL: Zuglänge (Teile) | dito | Loks + Wagen |
 | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-train-locos.png" width="24" height="24" alt=""> | UTL: Loks im Zug | dito | Anzahl Loks |
 | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-train-wagons.png" width="24" height="24" alt=""> | UTL: Wagen im Zug | dito | Anzahl Wagen |
+| | UTL: Zug lädt hier | dito, beim Anbieter | 1 |
+| | UTL: Zug entlädt hier | dito, beim Abnehmer | 1 |
+
+Die letzten beiden (neu in 0.0.8) schalten Greifarme, die an derselben Haltestelle laden **und**
+entladen – zum Beispiel an einem [Lager](Lager#greifarme-in-beide-richtungen).
 
 Die Ausgabe lässt sich je Station (Reiter „Werte“, „Auftrags-Ausgabe“) oder für die ganze Karte
 (Map-Einstellung „Auftrags-Ausgabe an der Haltestelle“) abschalten; dann verschwindet sie.

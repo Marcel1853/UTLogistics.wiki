@@ -14,6 +14,7 @@ und Übersichtsfenster in einem Mod, gebaut für hohe UPS.
 | [Mixed providers and job output](Mixed-providers-and-job-output) | [Gemischte Anbieter und Auftrags-Ausgabe](Gemischte-Anbieter-und-Auftrags-Ausgabe) |
 | [How trains run](How-trains-run) | [Wie die Züge fahren](Wie-die-Züge-fahren) |
 | [Fuel, cleanup and depots](Fuel-cleanup-and-depots) | [Tanken, Cleanup und Depots](Tanken-Cleanup-und-Depots) |
+| [Storage](Storage) | [Lager](Lager) |
 | [UTL Manager and alerts](UTL-Manager-and-alerts) | [UTL-Manager und Warnungen](UTL-Manager-und-Warnungen) |
 | [Settings](Settings) | [Einstellungen](Einstellungen) |
 | [Teams and surfaces](Teams-and-surfaces) | [Teams und Oberflächen](Teams-und-Oberflächen) |
@@ -25,4 +26,32 @@ und Übersichtsfenster in einem Mod, gebaut für hohe UPS.
 **Source / Quelltext:** [github.com/Marcel1853/UTLogistics](https://github.com/Marcel1853/UTLogistics) ·
 **Bugs / Fehler melden:** [discussion](https://mods.factorio.com/mod/UTLogistics/discussion)
 
-This wiki describes version **0.0.7**. · Dieses Wiki beschreibt Version **0.0.7**.
+### How UTL is made · Wie UTL entsteht
+
+After several attempts of his own that never quite worked out – and a YouTuber,
+**fiftyshadesofgames**, who was a bit frustrated with the other train dispatchers 😄 –
+Marcel started over with Claude Code. UTL is written with the help of AI (Claude by Anthropic) –
+code and most texts, this wiki included.
+Marcel decides what UTL should do and tests every release himself in the game (more than 60 bugs
+and findings reported so far, with about 35 screenshots), next to the automated
+tests (self test with 126 checks, tips & tricks scenes, load test with 384 trains, update test; the tools
+are in [`tools/`](https://github.com/Marcel1853/UTLogistics/tree/main/tools)). Up to 27 September 2026 the
+self test ran about 270 times, the load test about 90 times, plus more than 300 other headless runs. His
+PC: AMD Ryzen 3 2200G, 14 GB usable RAM, no graphics card, Linux Mint. Ideas and bug reports from
+other players make UTL better – please post them in the
+[discussion](https://mods.factorio.com/mod/UTLogistics/discussion).
+
+Nach mehreren eigenen Versuchen, die nie ganz geklappt haben – und einem YouTuber,
+**fiftyshadesofgames**, der ein bisschen frustriert von den anderen Zug-Dispatchern war 😄 – hat
+Marcel mit Claude Code neu angefangen. UTL entsteht mit Hilfe von KI (Claude von Anthropic) – Code
+und die meisten Texte, auch dieses Wiki.
+Marcel legt fest, was UTL können soll, und testet jede Version selbst im Spiel (bisher über 60
+gemeldete Fehler und Befunde, mit rund 35 Screenshots), zusätzlich zu den
+automatischen Tests (Selbsttest mit 126 Prüfungen, Szenen aus Tipps & Tricks, Lasttest mit 384
+Zügen, Update-Test; die Werkzeuge liegen in [`tools/`](https://github.com/Marcel1853/UTLogistics/tree/main/tools)). Bis zum 27.
+September 2026 lief der Selbsttest rund 270-mal, der Lasttest rund 90-mal, dazu über 300 weitere
+headless-Läufe. Sein PC: AMD Ryzen 3 2200G, 14 GB nutzbarer Arbeitsspeicher, keine
+Grafikkarte, Linux Mint. Ideen und Fehlerberichte anderer Spieler machen UTL besser – bitte in der
+[Diskussion](https://mods.factorio.com/mod/UTLogistics/discussion) melden.
+
+This wiki describes version **0.0.8**. · Dieses Wiki beschreibt Version **0.0.8**.

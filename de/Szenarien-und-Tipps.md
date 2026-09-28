@@ -59,6 +59,19 @@ braucht der Rest eine zweite Fahrt. Die Runden wechseln sich ab (per Knopf auch 
 „immer aus“). Ein Fenster erklärt jeden Schritt, eine Kamera folgt dem Zug, über dem Zug steht seine
 Ladeliste und über dem Abnehmer sein Bedarf; ein Zähler vergleicht die Fahrten.
 
+### UTL-Lager (zum Anschauen)
+
+Neu in 0.0.8. Ein Rundkurs mit zwei Zügen zeigt die Neuerungen nebeneinander, ein Fenster erklärt
+jeden Teil (ein Knopf wechselt zum nächsten, eine Kamera folgt dem beteiligten Zug):
+
+- ein **Lager** mit Lade- und Entlade-Greifarmen an der Auftrags-Ausgabe,
+- Annehmen und Abgeben am **selben Bahnhof**,
+- ein **Cleanup, der zurückgibt**,
+- vier kleine Beispiel-Strecken unter dem Rundkurs: zwei Lager, Lager nimmt Restladung, die drei
+  Cleanup-Stufen im Vergleich, Lager mit zwei Waren in einer Fahrt.
+
+Siehe [Lager](Lager) und [Cleanup gibt zurück](Tanken-Cleanup-und-Depots#cleanup-gibt-zurück).
+
 ### UTL-Planeten-Test (Space Age)
 
 <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/vulcanus.jpg" width="700" alt="UTL-Planeten-Test auf Vulcanus">
@@ -76,22 +89,30 @@ Ein fertiges City-Block-Gitter (12 × 12, 4 Gleise je Korridor, Kreuzungen mit K
 - 5 Depots mit je 72 Zügen, dazu „Depot Flüssig“ mit 24 Flüssigkeitszügen,
 - 496 Bahnhöfe mit Platz für je 3 Züge, Anbieter und Abnehmer gemischt, Rohöl und Petroleumgas mit
   Pumpen und Tanks,
-- 16 Tankstellen und 6 Cleanups gleichmäßig verteilt,
-- jede vierte Station ist eine normale Haltestelle mit **UTL-Stations-Combinator**.
+- 16 Tankstellen, 9 Cleanups (sie bieten ihren Inhalt wieder an) und 8 Lager, jeweils gleichmäßig
+  über die Karte verteilt,
+- drei Netze nach Spalten – West, Mitte, Ost –, Mitte ist mit beiden verbunden; Nachladen ist an,
+- je Ware zwei Abnehmer, die eine Weile voll bleiben: Stahlkisten mit Abfluss über ein SR-Latch (ein
+  Entscheider mit Rückkopplung), sie fordern erst fast leer wieder an,
+- einzelne Abnehmer nehmen nur Züge **einer Länge** (2, 3, 4 oder 5 Teile, steht im Namen) und haben
+  nur so viele Wagenplätze,
+- Signale: in jeden Knoten ein Kettensignal, hinaus ein normales, Blöcke lang genug für eine Lok mit
+  4 Wagen,
+- jede vierte Station ist eine normale Haltestelle mit **UTL-Stations-Combinator**,
+- Karten-Markierungen (M) zeigen Lager, Cleanups, SR-Latch-Abnehmer und Bahnhöfe mit fester Zuglänge.
 
-> [!NOTE]
-> **Beim ersten Start dauert es einen Moment:** Das Szenario baut gut 48 000 Gleisstücke, 3 840 Signale,
-> 880 Haltestellen und 384 Züge per Script. Je nach Rechner stockt das Spiel einige Sekunden bis etwa
-> eine Minute – das passiert nur einmal. Keine weiteren Mods nötig.
+Das Gleisnetz ist Teil der Karte, der Start setzt nur noch Bahnhöfe und Züge – wenige Sekunden.
+Keine weiteren Mods nötig.
 
 ## Tipps & Tricks im Spiel
 
-Im Menü **Tipps & Tricks** gibt es eine eigene Kategorie **Unified Train Logistics** mit 15 Einträgen.
+Im Menü **Tipps & Tricks** gibt es eine eigene Kategorie **Unified Train Logistics** mit 18 Einträgen.
 Jeder hat eine laufende Beispielszene, teils mit geöffnetem UTL-Fenster:
 
 | Eintrag | Szene |
 |---|---|
 | Unified Train Logistics | UTL-Haltestellen mit Anbieter, Abnehmer und Depot, echter Lieferbetrieb |
+| Neu in UTL | das Wichtigste der aktuellen Version (die Chat-Zeile nach einem Update führt hierher) |
 | UTL-Haltestelle | dazu das Stationsfenster am Abnehmer |
 | UTL-Stations-Combinator | dieselbe Strecke mit normalen Haltestellen und Combinatoren, Kabel sichtbar |
 | Rollen | alle Rollen nebeneinander |
@@ -102,6 +123,8 @@ Jeder hat eine laufende Beispielszene, teils mit geöffnetem UTL-Fenster:
 | Depots | ein Zug an einer gleichnamigen Haltestelle ohne Depot-Rolle zieht ins echte Depot um |
 | Tanken | ein knapper Zug fährt erst tanken, dann liefern |
 | Cleanup | ein Zug mit Restladung wird erst am Cleanup geleert |
+| Cleanup gibt zurück | ein Zug lädt Eisen und Kupfer am Cleanup ab; eine Lieferung holt nur das Kupfer wieder ab |
+| Lager (für Fortgeschrittene) | ein Lager (Mindest 200, Höchst 600) beliefert den Abnehmer daneben; den anderen beliefert der nähere Anbieter |
 | Einstellungen kopieren und Blaupausen | Shift-Klick überträgt die Einstellungen |
 | Manager und Warnungen | der Manager Reiter für Reiter |
 | Manager: Netzwerke | eine neue Verbindung im Manager |

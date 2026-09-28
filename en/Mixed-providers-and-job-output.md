@@ -49,6 +49,11 @@ station; it cannot be built or mined. It carries the running jobs of this statio
 | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-train-length.png" width="24" height="24" alt=""> | UTL: Train length (carriages) | same | locomotives + wagons |
 | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-train-locos.png" width="24" height="24" alt=""> | UTL: Locomotives in the train | same | number of locomotives |
 | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-train-wagons.png" width="24" height="24" alt=""> | UTL: Wagons in the train | same | number of wagons |
+| | UTL: train loading here | same, at the provider | 1 |
+| | UTL: train unloading here | same, at the requester | 1 |
+
+The last two (new in 0.0.8) switch inserters that load **and** unload at the same stop – for
+example at a [storage](Storage#inserters-in-both-directions).
 
 The output can be switched off per station (“Values” tab, “Job output”) or for the whole map (map
 setting “Job output at the train stop”); it then disappears.
