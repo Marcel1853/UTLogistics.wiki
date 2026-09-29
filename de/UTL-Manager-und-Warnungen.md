@@ -16,6 +16,7 @@
 <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/manager-depots.jpg" width="760" alt="Manager, Reiter Depots">
 <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/manager-stationen.jpg" width="760" alt="Manager, Reiter Stationen">
 <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/manager-inventar.jpg" width="760" alt="Manager, Reiter Inventar mit angeklickter Ware">
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/manager-statistik.jpg" width="760" alt="Manager, Reiter Statistik">
 
 | Reiter | Was er zeigt |
 |---|---|

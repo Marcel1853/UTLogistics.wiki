@@ -16,6 +16,7 @@
 <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/manager-depots.jpg" width="760" alt="Manager, Depots tab">
 <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/manager-stationen.jpg" width="760" alt="Manager, Stations tab">
 <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/manager-inventar.jpg" width="760" alt="Manager, Inventory tab with a good selected">
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/manager-statistik.jpg" width="760" alt="Manager, Statistics tab (German UI)">
 
 | Tab | What it shows |
 |---|---|

@@ -8,6 +8,8 @@
 Der **UTL-Netz-Kombinator** gibt den Zustand eines UTL-Netzes als Signale aus. Er steuert selbst
 nichts – was mit den Signalen passiert (Lampe, Anzeige, Frachtlandeplattform …), verdrahtest du.
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/netz-kombinator.jpg" width="760" alt="Fenster des Netz-Kombinators, Modus Bedarf">
+
 ## Einstellen
 
 Klick auf den Kombinator öffnet sein Fenster:

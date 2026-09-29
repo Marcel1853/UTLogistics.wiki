@@ -52,6 +52,8 @@ network), it runs its job anyway. Only below the **minimum fuel** (map setting �
 default 10 %) it stays in the depot: the alert “fuel missing” appears, and the depot output shows
 “UTL: Trains out of fuel” = 1.
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/treibstoff-fehlt.jpg" width="760" alt="Almost empty train in the depot, the fuel alert icon at the bottom">
+
 **Setup:** role **Fuel station**, inserters from a chest with fuel into the locomotives.
 
 > [!TIP]

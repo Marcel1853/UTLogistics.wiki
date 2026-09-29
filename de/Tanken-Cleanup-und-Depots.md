@@ -55,6 +55,8 @@ Netz), fährt er seinen Auftrag trotzdem. Erst unter dem **Mindest-Treibstoff** 
 „Mindest-Treibstoff (%)“, Standard 10 %) bleibt er im Depot: Es kommt die Warnung „Treibstoff fehlt“,
 und die Depot-Ausgabe zeigt „UTL: Züge ohne Treibstoff“ = 1.
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/treibstoff-fehlt.jpg" width="760" alt="Fast leerer Zug im Depot, unten das Warnsymbol Treibstoff fehlt">
+
 **Aufbau:** Rolle **Tankstelle**, Greifarme aus einer Kiste mit Brennstoff in die Loks.
 
 > [!TIP]

@@ -60,6 +60,10 @@ Station als Signale an:
 An Depots gibt es keine Lieferungen. Statt der Auftrags-Ausgabe steht dort die grüne
 **Depot-Ausgabe** (im Reiter „Werte“ als „Depot-Ausgabe“ ein- und ausschaltbar). An ihr liegen an:
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/depot-ausgabe.jpg" width="600" alt="Grüne Depot-Ausgabe neben dem Depot">
+
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/depot-werte.jpg" width="600" alt="Reiter Werte am Depot mit dem Schalter Depot-Ausgabe">
+
 | Signal | Wert |
 |---|---|
 | UTL: Zug-Nummer, Zuglänge, Loks im Zug, Wagen im Zug | solange ein Zug hier steht |
