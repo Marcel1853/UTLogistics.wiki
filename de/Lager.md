@@ -58,7 +58,7 @@ Die Auftrags-Ausgabe meldet **„UTL: Zug lädt hier“** und **„UTL: Zug entl
 Lieferzug an der Haltestelle steht (siehe
 [Auftrags-Ausgabe](Gemischte-Anbieter-und-Auftrags-Ausgabe#2-die-auftrags-ausgabe)). Restladung hat
 keinen Auftrag und wird mit „= 0“ ebenfalls entladen. Der Umlade-Greifarm läuft immer. Alle Kisten
-(grün) an Haltestelle bzw. Combinator verdrahten, damit das Lager seinen Bestand kennt.
+(grün) an Haltestelle bzw. Kombinator verdrahten, damit das Lager seinen Bestand kennt.
 
 Dieselbe Bauweise passt für einen [Cleanup, der zurückgibt](Tanken-Cleanup-und-Depots#cleanup-gibt-zurück).
 

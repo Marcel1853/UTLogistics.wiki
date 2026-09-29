@@ -15,6 +15,7 @@ und Übersichtsfenster in einem Mod, gebaut für hohe UPS.
 | [How trains run](How-trains-run) | [Wie die Züge fahren](Wie-die-Züge-fahren) |
 | [Fuel, cleanup and depots](Fuel-cleanup-and-depots) | [Tanken, Cleanup und Depots](Tanken-Cleanup-und-Depots) |
 | [Storage](Storage) | [Lager](Lager) |
+| [Network combinator](Network-combinator) | [Netz-Kombinator](Netz-Kombinator) |
 | [UTL Manager and alerts](UTL-Manager-and-alerts) | [UTL-Manager und Warnungen](UTL-Manager-und-Warnungen) |
 | [Settings](Settings) | [Einstellungen](Einstellungen) |
 | [Teams and surfaces](Teams-and-surfaces) | [Teams und Oberflächen](Teams-und-Oberflächen) |
@@ -54,4 +55,4 @@ headless-Läufe. Sein PC: AMD Ryzen 3 2200G, 14 GB nutzbarer Arbeitsspeicher, ke
 Grafikkarte, Linux Mint. Ideen und Fehlerberichte anderer Spieler machen UTL besser – bitte in der
 [Diskussion](https://mods.factorio.com/mod/UTLogistics/discussion) melden.
 
-This wiki describes version **0.0.8**. · Dieses Wiki beschreibt Version **0.0.8**.
+This wiki describes version **0.0.9**. · Dieses Wiki beschreibt Version **0.0.9**.

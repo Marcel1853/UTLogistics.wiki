@@ -4,20 +4,33 @@
 
 ## Zwei Bauarten, gleiche Funktion
 
-<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/combinator-fenster.jpg" width="700" alt="Fenster des UTL-Stations-Combinators">
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/combinator-fenster.jpg" width="700" alt="Fenster des UTL-Stations-Kombinators">
 
 UTL kennt zwei Bauteile, die dasselbe können. Welches du nimmst, ist Geschmackssache.
 
-| | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-train-stop.png" width="32" height="32" alt=""><br>UTL-Haltestelle | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-station-combinator.png" width="32" height="32" alt=""><br>UTL-Stations-Combinator |
+| | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-train-stop.png" width="32" height="32" alt=""><br>UTL-Haltestelle | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-station-combinator.png" width="32" height="32" alt=""><br>UTL-Stations-Kombinator |
 |---|---|---|
 | Aufbau | ersetzt die normale Haltestelle; lässt sich direkt über eine bestehende bauen | steht neben einer **normalen** Haltestelle |
 | Kabel | Kisten und Tanks an die **Haltestelle** | Kisten und Tanks an den **Eingang**, der **Ausgang** (rot oder grün) an die Haltestelle |
 | Fenster | UTL-Panel links neben dem Haltestellenfenster, Reiter „Station“ und „Werte“ | eigenes Fenster |
 | Strom | nein | nein |
 
-Der Combinator ist praktisch für bestehende Bahnhöfe: danebenstellen, Ausgang mit der Haltestelle
+Der Kombinator ist praktisch für bestehende Bahnhöfe: danebenstellen, Ausgang mit der Haltestelle
 verkabeln, Kisten an den Eingang – fertig. Solange der Ausgang nicht mit einer Haltestelle verbunden
 ist, zeigt sein Fenster „Keine Haltestelle: Ausgang mit einer normalen Haltestelle verkabeln“.
+
+### Häfen (Cargo Ships)
+
+Nur mit der Mod [Cargo Ships](https://mods.factorio.com/mod/cargo-ships), neu in 0.0.9: Häfen
+werden zu UTL-Stationen, Schiffe fahren Lieferungen wie Züge. Den **UTL-Hafen** schaltet die
+Forschung „Unified Train Logistics“ frei; ein normaler Hafen geht mit einem Stations-Kombinator
+daneben. Häfen und Haltestellen dürfen im selben Netz liegen – UTL schickt nur, wer Anbieter und
+Abnehmer auch erreicht. Schiffe brauchen ein eigenes Depot (ein Hafen mit der Rolle Depot). Schiffe
+können nicht wenden: Häfen und Depot so anlegen, dass das Schiff sie in Fahrtrichtung erreicht
+(z. B. auf einem Rundkurs).
+
+Der Knopf **„Blaupause: Gleis ↔ Wasserweg“** in der Shortcut-Leiste tauscht in der Blaupause in der
+Hand Gleise ↔ Wasserwege, Signale ↔ Bojen und Haltestellen ↔ Häfen; ein zweiter Klick tauscht zurück.
 
 ## Rollen
 
@@ -94,7 +107,8 @@ sind dieselben wie im Stationsfenster.
 
 > [!TIP]
 > **Rechnen in Feldern:** In allen Zahlenfeldern kannst du rechnen, zum Beispiel `4000*2`, `8000/4`,
-> `(1+2)*3`, `2^3` oder `1e3`. Enter übernimmt das Ergebnis.
+> `(1+2)*3`, `2^3` oder `1e3`. **`s`** steht für die Stapelgröße der gewählten Ware – `10*s` sind
+> zehn Stapel. Enter übernimmt das Ergebnis.
 
 ### Beispiele für Schwellen
 
@@ -107,7 +121,7 @@ sind dieselben wie im Stationsfenster.
 ## Einstellungen kopieren und Blaupausen
 
 - **Shift + Rechtsklick** auf eine fertige Station, **Shift + Linksklick** auf eine andere überträgt
-  alle UTL-Einstellungen – Haltestelle ↔ Haltestelle, Combinator ↔ Combinator, wie bei Maschinen.
+  alle UTL-Einstellungen – Haltestelle ↔ Haltestelle, Kombinator ↔ Kombinator, wie bei Maschinen.
 - **Blaupausen** sowie Strg + C / Strg + V nehmen die UTL-Einstellungen mit, auch Rolle,
   Netzwerk und Anforderungen.
 

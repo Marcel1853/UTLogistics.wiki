@@ -24,6 +24,7 @@
 | **Networks** | every network on the map with station count, free trains and running deliveries; on the right the partners of the selected network (add, remove) and the stations of the star |
 | **Inventory** | everything provided, requested and in transit in the network; click a good to see its stations and trains |
 | **History** | the last 100 deliveries with duration; cancelled ones in red with the reason |
+| **Statistics** | throughput per good (delivered in the last 10 minutes and the last hour) and per train the deliveries and the utilization (share of time with a job); “Reset statistics” starts over |
 | **Alerts** | the last 100 alerts to read up on, repeats merged (“×3”); “Show” jumps to the spot – also for alerts you turned off as Factorio alerts |
 | **Settings** | the loading values (inactivity, combination, topping up); admins also see all map values below, see [Settings](Settings) |
 
@@ -32,6 +33,8 @@
 - The **magnifier** searches station names.
 - Clicking a **station name** shows the station on the map.
 - Clicking a **train** follows it.
+- The **pin** at the top right keeps the manager open when you open another window.
+- Long lists are split into **pages** of 200 rows (buttons below the list).
 - The network is shown in brackets behind the station name when it is not `default`.
 
 ### Train states

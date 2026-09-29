@@ -53,8 +53,21 @@ Station als Signale an:
 | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-train-wagons.png" width="24" height="24" alt=""> | UTL: Wagen im Zug | dito | Anzahl Wagen |
 | | UTL: Zug lädt hier | dito, beim Anbieter | 1 |
 | | UTL: Zug entlädt hier | dito, beim Abnehmer | 1 |
+| | UTL: Züge unterwegs hierher | solange Lieferzüge zu dieser Station fahren (zum Anbieter vor dem Laden, zum Abnehmer nach dem Laden) | Anzahl Züge |
 
-Die letzten beiden (neu in 0.0.8) schalten Greifarme, die an derselben Haltestelle laden **und**
+### Depot-Ausgabe
+
+An Depots gibt es keine Lieferungen. Statt der Auftrags-Ausgabe steht dort die grüne
+**Depot-Ausgabe** (im Reiter „Werte“ als „Depot-Ausgabe“ ein- und ausschaltbar). An ihr liegen an:
+
+| Signal | Wert |
+|---|---|
+| UTL: Zug-Nummer, Zuglänge, Loks im Zug, Wagen im Zug | solange ein Zug hier steht |
+| UTL: Züge knapp an Treibstoff | 1, wenn der Zug, der hier steht, tanken sollte – z. B. für einen Kohle-Greifarm, der nur bei Bedarf läuft |
+| UTL: Züge frei im Depot | freie Züge aller Depots mit diesem Namen |
+| UTL: Züge unterwegs hierher | Züge auf dem Weg zu dieser Haltestelle |
+
+Die letzten beiden Signale der ersten Tabelle (neu in 0.0.8) schalten Greifarme, die an derselben Haltestelle laden **und**
 entladen – zum Beispiel an einem [Lager](Lager#greifarme-in-beide-richtungen).
 
 Die Ausgabe lässt sich je Station (Reiter „Werte“, „Auftrags-Ausgabe“) oder für die ganze Karte

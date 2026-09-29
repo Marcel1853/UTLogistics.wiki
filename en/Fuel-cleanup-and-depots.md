@@ -47,6 +47,11 @@ goes to the nearest matching **fuel station**:
 
 There it waits until **all** locomotives are full (at most 30 s), then it moves on.
 
+If no fuel station is free or the train cannot reach one (e.g. only a port fuel station in the
+network), it runs its job anyway. Only below the **minimum fuel** (map setting “Minimum fuel (%)”,
+default 10 %) it stays in the depot: the alert “fuel missing” appears, and the depot output shows
+“UTL: Trains out of fuel” = 1.
+
 **Setup:** role **Fuel station**, inserters from a chest with fuel into the locomotives.
 
 > [!TIP]

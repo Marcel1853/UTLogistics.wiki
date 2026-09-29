@@ -51,8 +51,21 @@ station; it cannot be built or mined. It carries the running jobs of this statio
 | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-train-wagons.png" width="24" height="24" alt=""> | UTL: Wagons in the train | same | number of wagons |
 | | UTL: train loading here | same, at the provider | 1 |
 | | UTL: train unloading here | same, at the requester | 1 |
+| | UTL: Trains on their way here | while delivery trains are heading to this station (to the provider before loading, to the requester after loading) | number of trains |
 
-The last two (new in 0.0.8) switch inserters that load **and** unload at the same stop – for
+### Depot output
+
+Depots have no deliveries. Instead of the job output they get the green **depot output**
+(switched on and off as “Depot output” in the “Values” tab). It carries:
+
+| Signal | Value |
+|---|---|
+| UTL: Train number, train length, locomotives, wagons | while a train stands here |
+| UTL: Trains low on fuel | 1 if the train standing here should refuel – e.g. for a coal inserter that only runs when needed |
+| UTL: Trains free in depot | free trains of all depots with this name |
+| UTL: Trains on their way here | trains heading to this stop |
+
+The last two signals of the first table (new in 0.0.8) switch inserters that load **and** unload at the same stop – for
 example at a [storage](Storage#inserters-in-both-directions).
 
 The output can be switched off per station (“Values” tab, “Job output”) or for the whole map (map

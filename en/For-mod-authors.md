@@ -22,6 +22,8 @@ the **combinator's**.
 | `get_deliveries()` | list of running deliveries: `id`, `train_id`, `provider`, `requester`, `from`, `to`, `network`, `manifest`, `state`, `started`, `chained` |
 | `get_alerts()` | latest alerts, newest first: `key`, `group`, `icon`, `count`, `tick` |
 | `get_network_star(surface_index, name, force?)` | star of a network: `role`, `center`, `partners` |
+| `get_readout(unit)` | network combinator: `config` (`network`, `mode`, `star`, `transit`) and `values` (last output signals per goods key); `nil` if unknown |
+| `get_statistics()` | statistics as in the manager: `since`, `deliveries`, `goods` (per good `ten`, `hour`), `trains` (per train `deliveries`, `utilization`) |
 | `get_team_config(force_name, key)` | effective team value (own value or map value) |
 
 Good keys in `provide`, `request` and `manifest` have the form `"type|name|quality"`, for example
@@ -34,6 +36,7 @@ Good keys in `provide`, `request` and `manifest` have the form `"type|name|quali
 |---|---|
 | `configure_station(unit, changes)` | apply settings, e.g. `{ mode = "station", provide = true, request = false, request_priority = 5 }`. Only known keys with a matching type. `mode`: `"station"`, `"depot"`, `"fuel"`, `"cleanup"`, `"storage"`. Nested tables are merged one level deep, e.g. `{ cleanup = { offer = "first" } }` keeps the goods list; storage: `{ mode = "storage", storage = { limits = { { signal = { type = "item", name = "iron-plate" }, min = 1000, max = 4000 } }, accept_leftover = true } }`. Cleanup `offer`: `false`, `"reserve"`, `"normal"`, `"first"`. |
 | `set_request(unit, slot, signal, count)` | set a request slot, e.g. `set_request(unit, 1, { type = "item", name = "iron-plate" }, 400)`; `signal = nil` clears the slot. |
+| `configure_readout(unit, changes)` | set up a network combinator, e.g. `{ network = "Iron", mode = "shortage", star = true }`. `mode`: `"stock"`, `"storage"`, `"shortage"`, `"trains"`. |
 | `copy_settings(from_unit, to_unit)` | copy all settings, like shift-click |
 | `tag_blueprint(blueprint, mapping, surface)` | write UTL settings into a blueprint created by script |
 | `link_networks(surface_index, center, partner, force?)` | link two networks into a star; limit from the force's research as in the game. Returns `true` or the reason as text. |

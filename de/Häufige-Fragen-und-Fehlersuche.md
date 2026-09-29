@@ -17,7 +17,7 @@
    stehen. Wenn nicht: Ist die Bedarfs-Schwelle erreicht? Hängt die Zielkiste am Kabel? Ist der
    Zielbestand vielleicht schon da?
 4. **Gibt es ein Angebot?** Beim Anbieter muss die Ware **grün** stehen. Wenn nicht: Kiste per Kabel
-   an der Haltestelle (bzw. am Combinator-**Eingang**)? Angebots-Schwelle erreicht?
+   an der Haltestelle (bzw. am Kombinator-**Eingang**)? Angebots-Schwelle erreicht?
 5. **Passt die Zuglänge?** Min./max. Zuglänge an Anbieter und Abnehmer prüfen. Dann kommt nach
    5 Minuten die Warnung „freie Züge … passen nicht“.
 6. **Ist der Zug knapp an Treibstoff?** Gibt es im Netzwerk eine UTL-Tankstelle, schickt UTL knappe
@@ -78,13 +78,13 @@ Shortcut-Leiste nehmen.
 
 ## Kann ich UTL in einen bestehenden Spielstand einbauen?
 
-Ja. Bestehende Bahnhöfe bekommen einen **UTL-Stations-Combinator** daneben, oder du baust eine
+Ja. Bestehende Bahnhöfe bekommen einen **UTL-Stations-Kombinator** daneben, oder du baust eine
 UTL-Haltestelle über die alte. Züge bekommen einen Fahrplan nur mit dem Depot. Vorher den Spielstand
 sichern.
 
 ## Kann ich UTL wieder entfernen?
 
-Ja, aber UTL-Haltestellen und -Combinatoren verschwinden dann mit ihren Einstellungen, und Züge
+Ja, aber UTL-Haltestellen und -Kombinatoren verschwinden dann mit ihren Einstellungen, und Züge
 verlieren ihre temporären Halte. Vorher sichern.
 
 ## Fehler melden

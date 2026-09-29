@@ -20,6 +20,7 @@ die ganze Karte („Karte“), einige nur für dich („Spieler“), eine beim S
 | Auftrags-Ausgabe an der Haltestelle | an | Der kleine Ausgang neben jeder Haltestelle. Aus: Er verschwindet. |
 | UTL-Funktionen brauchen Forschung | an | Ladesteuerung, Netzverbund und Lager erst nach der Forschung. Aus: alles sofort frei, bis zu 3 Partner je Netz. |
 | Tanken unter (%) | 40 | Liegt eine Lok darunter, fährt der Zug zur Tankstelle. 0 = aus. |
+| Mindest-Treibstoff (%) | 10 | Darunter fährt ein Zug keinen Auftrag mehr (außer mit Tankhalt) und bleibt im Depot, mit Warnung. 0 = aus. |
 | Warnung „kein Zug“ nach (Minuten) | 5 | So lange darf eine Anfrage unbedient sein, bevor gewarnt wird. 0 = sofort. |
 | Standard-Angebots-Schwelle | 1000 | Startwert für neue Stationen. |
 | Standard-Bedarfs-Schwelle | 1000 | Startwert für neue Stationen. |
@@ -50,7 +51,7 @@ UTL-Forschungen automatisch.
 
 | Einstellung | Standard | Wirkung |
 |---|---|---|
-| Eigene Registerkarte „Züge“ | an | Schienen, Hochbahn, Signale, Haltestellen, Loks, Wagen und Zug-Combinators – auch aus anderen Mods – bekommen eine eigene Registerkarte im Crafting-Menü. |
+| Eigene Registerkarte „Züge“ | an | Schienen, Hochbahn, Signale, Haltestellen, Loks, Wagen und Zug-Kombinators – auch aus anderen Mods – bekommen eine eigene Registerkarte im Crafting-Menü. |
 
 ## Lade-Werte im UTL-Manager
 

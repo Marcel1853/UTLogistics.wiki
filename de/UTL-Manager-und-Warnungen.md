@@ -24,6 +24,7 @@
 | **Netzwerke** | alle Netzwerke der Karte mit Stationszahl, freien Zügen und laufenden Lieferungen; rechts die Partner des gewählten Netzes (hinzufügen, lösen) und die Stationen des Sterns |
 | **Inventar** | alles, was im Netz angeboten, angefordert und unterwegs ist; ein Klick auf eine Ware zeigt die Stationen und Züge dazu |
 | **Verlauf** | die letzten 100 Lieferungen mit Laufzeit; abgebrochene stehen rot mit Grund |
+| **Statistik** | Durchsatz je Ware (geliefert in den letzten 10 Minuten und der letzten Stunde) und je Zug die Lieferungen und die Auslastung (Anteil der Zeit mit Auftrag); „Statistik zurücksetzen“ fängt neu an |
 | **Alarme** | die letzten 100 Warnungen zum Nachlesen, gleiche zusammengefasst („×3“); „Zeigen“ springt zur Stelle – auch für Warnungen, die du als Factorio-Alarm ausgeschaltet hast |
 | **Einstellungen** | die Lade-Werte (Inaktivität, Verknüpfung, Nachladen); Admins sehen darunter alle Kartenwerte, siehe [Einstellungen](Einstellungen) |
 
@@ -32,6 +33,8 @@
 - Die **Lupe** sucht nach Stationsnamen.
 - Ein Klick auf einen **Stationsnamen** zeigt die Station auf der Karte.
 - Ein Klick auf einen **Zug** verfolgt ihn.
+- Die **Nadel** oben rechts heftet den Manager an: Er bleibt offen, auch wenn du ein anderes Fenster öffnest.
+- Lange Listen werden ab 200 Zeilen **geblättert** (Knöpfe unter der Liste).
 - Das Netzwerk steht in eckigen Klammern hinter dem Stationsnamen, sobald es nicht `default` ist.
 
 ### Zustände eines Zugs

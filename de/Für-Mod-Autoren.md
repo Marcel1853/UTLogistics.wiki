@@ -9,7 +9,7 @@ UTL bietet die Remote-Schnittstelle **`utl`** für andere Mods, Szenarien und di
 ```
 
 Stationen werden über die `unit_number` angesprochen – bei der UTL-Haltestelle die der Haltestelle,
-beim Combinator die des **Combinators**.
+beim Kombinator die des **Kombinators**.
 
 ## Abfragen
 
@@ -22,6 +22,8 @@ beim Combinator die des **Combinators**.
 | `get_deliveries()` | Liste laufender Lieferungen: `id`, `train_id`, `provider`, `requester`, `from`, `to`, `network`, `manifest`, `state`, `started`, `chained` |
 | `get_alerts()` | letzte Warnungen, neueste zuerst: `key`, `group`, `icon`, `count`, `tick` |
 | `get_network_star(surface_index, name, force?)` | Stern eines Netzes: `role`, `center`, `partners` |
+| `get_readout(unit)` | Netz-Kombinator: `config` (`network`, `mode`, `star`, `transit`) und `values` (zuletzt ausgegebene Signale je Waren-Schlüssel); `nil`, wenn unbekannt |
+| `get_statistics()` | Statistik wie im Manager: `since`, `deliveries`, `goods` (je Ware `ten`, `hour`), `trains` (je Zug `deliveries`, `utilization`) |
 | `get_team_config(force_name, key)` | gültiger Team-Wert (eigener Wert oder Kartenwert) |
 
 Waren-Schlüssel in `provide`, `request` und `manifest` haben die Form
@@ -34,6 +36,7 @@ Waren-Schlüssel in `provide`, `request` und `manifest` haben die Form
 |---|---|
 | `configure_station(unit, changes)` | Einstellungen übernehmen, z. B. `{ mode = "station", provide = true, request = false, request_priority = 5 }`. Nur bekannte Schlüssel mit passendem Typ. `mode`: `"station"`, `"depot"`, `"fuel"`, `"cleanup"`, `"storage"`. Verschachtelte Tabellen werden eine Ebene tief zusammengeführt, z. B. behält `{ cleanup = { offer = "first" } }` die Warenliste; Lager: `{ mode = "storage", storage = { limits = { { signal = { type = "item", name = "iron-plate" }, min = 1000, max = 4000 } }, accept_leftover = true } }`. Cleanup-`offer`: `false`, `"reserve"`, `"normal"`, `"first"`. |
 | `set_request(unit, slot, signal, count)` | Anforderungs-Slot setzen, z. B. `set_request(unit, 1, { type = "item", name = "iron-plate" }, 400)`; `signal = nil` leert den Slot. |
+| `configure_readout(unit, changes)` | Netz-Kombinator einstellen, z. B. `{ network = "Eisen", mode = "shortage", star = true }`. `mode`: `"stock"`, `"storage"`, `"shortage"`, `"trains"`. |
 | `copy_settings(from_unit, to_unit)` | alle Einstellungen kopieren, wie Shift-Klick |
 | `tag_blueprint(blueprint, mapping, surface)` | UTL-Einstellungen in eine per Script erstellte Blaupause schreiben |
 | `link_networks(surface_index, center, partner, force?)` | zwei Netze zu einem Stern verbinden; Grenze wie im Spiel aus der Forschung. Liefert `true` oder den Grund als Text. |
@@ -61,7 +64,7 @@ remote.call("utl", "set_request", stop.unit_number, 1, { type = "item", name = "
 
 > [!IMPORTANT]
 > Per Script gebaute Stationen mit **`raise_built = true`** setzen, sonst erfährt UTL nichts von
-> ihnen. Einen **Stations-Combinator** ordnet UTL über das Kabel an seinem Ausgang der Haltestelle
+> ihnen. Einen **Stations-Kombinator** ordnet UTL über das Kabel an seinem Ausgang der Haltestelle
 > zu – also ohne `raise_built` setzen, verkabeln, dann `script.raise_script_built({ entity = combinator })`.
 
 > [!NOTE]

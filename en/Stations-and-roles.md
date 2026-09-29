@@ -19,6 +19,18 @@ The combinator is handy for existing stations: place it next to the stop, wire i
 stop, chests to the input – done. As long as the output is not connected to a stop, its window says
 “No train stop: wire the output to a normal train stop”.
 
+### Ports (Cargo Ships)
+
+Only with the [Cargo Ships](https://mods.factorio.com/mod/cargo-ships) mod, new in 0.0.9: ports
+become UTL stations, and ships run deliveries like trains. The **UTL port** is unlocked by the
+research “Unified Train Logistics”; a normal port works with a station combinator next to it. Ports
+and train stops may share one network – UTL only sends a vehicle that can reach both provider and
+requester. Ships need their own depot (a port with the depot role). Ships cannot turn around: lay
+out ports and depot so the ship reaches them in its direction of travel (e.g. on a loop).
+
+The **“Blueprint: rail ↔ waterway”** button in the shortcut bar swaps, in the blueprint you hold,
+rails ↔ waterways, signals ↔ buoys and train stops ↔ ports; a second click swaps back.
+
 ## Roles
 
 Every station has exactly one kind: **station** (provider and/or requester), **depot**, **fuel
@@ -93,7 +105,8 @@ in the station window.
 
 > [!TIP]
 > **Math in number fields:** every number field can calculate, for example `4000*2`, `8000/4`,
-> `(1+2)*3`, `2^3` or `1e3`. Enter applies the result.
+> `(1+2)*3`, `2^3` or `1e3`. **`s`** is the stack size of the selected good – `10*s` is ten
+> stacks. Enter applies the result.
 
 ### Threshold examples
 

@@ -10,7 +10,7 @@ In fünf Schritten zum ersten automatischen Zug. Danach lohnt ein Blick auf
 - Factorio **2.1** und die Mod [flib](https://mods.factorio.com/mod/flib). Space Age ist nicht
   nötig, wird aber unterstützt.
 - Die Forschung **„Unified Train Logistics“**. Sie kommt nach „Automatisierter Schienenverkehr“ und
-  „Schaltungsnetze“ und schaltet die **UTL-Haltestelle** und den **UTL-Stations-Combinator** frei.
+  „Schaltungsnetze“ und schaltet die **UTL-Haltestelle** und den **UTL-Stations-Kombinator** frei.
 - Mindestens einen Zug, eine Kiste mit Ware und eine Kiste, in die geliefert werden soll.
 
 > [!NOTE]
@@ -80,7 +80,7 @@ Im Stationsfenster zeigt der Abschnitt **„Aktuell“**, was die Station anbiet
 
 - **Einstellungen kopieren:** Shift + Rechtsklick auf eine fertige Station, Shift + Linksklick auf
   eine andere. Blaupausen und Strg + C / Strg + V nehmen die UTL-Einstellungen ebenfalls mit.
-- **Bestehende Bahnhöfe weiterverwenden:** mit dem UTL-Stations-Combinator statt der UTL-Haltestelle,
+- **Bestehende Bahnhöfe weiterverwenden:** mit dem UTL-Stations-Kombinator statt der UTL-Haltestelle,
   siehe [Stationen und Rollen](Stationen-und-Rollen).
 - **Tanken und Restladung:** eine Tankstelle und ein Cleanup dazubauen, siehe
   [Tanken, Cleanup und Depots](Tanken-Cleanup-und-Depots).

@@ -23,6 +23,8 @@ A small practice network on a ring with sidings, two trains:
 - A **tank farm** with two tanks; oil and water have their own requesters, and the pumps are switched
   by the job output.
 - Plus two depots, a fuel station and a cleanup.
+- At the start a **network combinator** in mode “Trains” with a lamp: it lights up while a train is
+  on a delivery.
 
 ### UTL network links (2 × 2 city blocks)
 
@@ -106,8 +108,8 @@ No other mods needed.
 
 ## In-game tips & tricks
 
-The **Tips & tricks** menu has its own **Unified Train Logistics** category with 18 entries. Each has
-a running example scene, some with an open UTL window:
+The **Tips & tricks** menu has its own **Unified Train Logistics** category with 19 entries in four groups: basics,
+special stations, networks and manager. Each has a running example scene, some with an open UTL window:
 
 | Entry | Scene |
 |---|---|
@@ -115,17 +117,18 @@ a running example scene, some with an open UTL window:
 | New in UTL | the most important news of the current version (the chat line after an update links here) |
 | UTL train stop | plus the station window at the requester |
 | UTL station combinator | the same line with normal stops and combinators, wires visible |
-| Roles | all roles side by side |
+| Roles | all roles side by side, storage included |
 | Requests | target stock, two goods in one train |
 | Values and network | the “Values” tab at the provider |
-| Networks (several transport systems) | two separate networks side by side with a camera tour |
-| Linking networks | linking two networks in the station window |
+| Copying settings and blueprints | shift-click copies the settings |
 | Depots | a train at a stop with a depot's name but no depot role moves to the real depot |
 | Refueling | a low train refuels first, then delivers |
 | Cleanup (leftover cargo) | a train with leftover cargo is emptied at the cleanup first |
 | Cleanup gives back | a train drops iron and copper at the cleanup; a delivery picks up only the copper again |
 | Storage (advanced) | a storage (minimum 200, maximum 600) supplies the requester next to it; the other one gets its goods from the nearer provider |
-| Copying settings and blueprints | shift-click copies the settings |
+| Networks (several transport systems) | two separate networks side by side with a camera tour |
+| Linking networks | linking two networks in the station window |
+| Network combinator | mode “Shortage”: nobody offers copper, the lamp on it lights up |
 | Manager and alerts | the manager tab by tab |
 | Manager: Networks | a new link in the manager |
 | Manager: Inventory | clicking a good lists stations and trains |

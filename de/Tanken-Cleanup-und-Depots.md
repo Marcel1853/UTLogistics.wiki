@@ -50,6 +50,11 @@ der Zug zur nächsten passenden **Tankstelle**:
 
 Dort wartet er, bis **alle** Loks voll sind (höchstens 30 s), und fährt dann weiter.
 
+Ist gerade keine Tankstelle frei oder erreicht der Zug keine (z. B. nur eine Hafen-Tankstelle im
+Netz), fährt er seinen Auftrag trotzdem. Erst unter dem **Mindest-Treibstoff** (Map-Einstellung
+„Mindest-Treibstoff (%)“, Standard 10 %) bleibt er im Depot: Es kommt die Warnung „Treibstoff fehlt“,
+und die Depot-Ausgabe zeigt „UTL: Züge ohne Treibstoff“ = 1.
+
 **Aufbau:** Rolle **Tankstelle**, Greifarme aus einer Kiste mit Brennstoff in die Loks.
 
 > [!TIP]
@@ -120,7 +125,7 @@ warnt UTL ebenfalls.
 
 Was im Cleanup landet, muss dort nicht bleiben (neu in 0.0.8). Mit dem Häkchen **„Inhalt wieder
 anbieten“** bietet eine Cleanup-Station ihren Kisteninhalt dem Netz an, wie ein Anbieter – die Kisten
-müssen an Haltestelle bzw. Combinator hängen. Die Stufe wählst du:
+müssen an Haltestelle bzw. Kombinator hängen. Die Stufe wählst du:
 
 | Stufe | Bedeutung |
 |---|---|

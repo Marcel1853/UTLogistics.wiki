@@ -16,7 +16,8 @@ right stop, even if several share the name – so you can call many stations “
 ## How a delivery works
 
 1. **Demand appears:** a requester needs at least as much as its request threshold asks for (see
-   [Stations and roles](Stations-and-roles)).
+   [Stations and roles](Stations-and-roles)). If several requesters are waiting, the one with the
+   **highest request priority** goes first; on a tie the one **waiting longest**.
 2. **Pick a provider:** among the providers in the same network (or the linked star), UTL takes the
    one with the **highest provide priority**; on a tie the one with **more goods**, then the
    **nearer** one.

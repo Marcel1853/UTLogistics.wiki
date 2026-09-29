@@ -17,7 +17,8 @@ nennen.
 ## Ablauf einer Lieferung
 
 1. **Bedarf entsteht:** Ein Abnehmer braucht mindestens so viel, wie seine Bedarfs-Schwelle
-   verlangt (siehe [Stationen und Rollen](Stationen-und-Rollen)).
+   verlangt (siehe [Stationen und Rollen](Stationen-und-Rollen)). Warten mehrere Abnehmer, kommt der
+   mit der **höchsten Bedarfs-Priorität** zuerst; bei Gleichstand der, der **am längsten wartet**.
 2. **Anbieter wählen:** Aus den Anbietern im selben Netzwerk (oder im verbundenen Stern) nimmt UTL
    den mit der **höchsten Angebots-Priorität**; bei Gleichstand den mit **mehr Ware**, dann den
    **näheren**.

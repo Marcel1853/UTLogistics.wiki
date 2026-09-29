@@ -20,6 +20,7 @@ you (“Per player”), one at game start (“Startup”).
 | Job output at the train stop | on | The small output next to every stop. Off: it disappears. |
 | UTL features need research | on | Loading control, network links and storage only after research. Off: everything available right away, up to 3 partners per network. |
 | Refuel below (%) | 40 | If a locomotive is below this, the train goes to a fuel station. 0 = off. |
+| Minimum fuel (%) | 10 | Below this a train takes no more jobs (except with a fuel stop) and stays in the depot, with an alert. 0 = off. |
 | “No train” alert after (minutes) | 5 | How long a request may stay unserved before an alert. 0 = immediately. |
 | Default supply threshold | 1000 | Initial value for new stations. |
 | Default demand threshold | 1000 | Initial value for new stations. |

@@ -23,6 +23,8 @@ Ein kleines Übungsnetz auf einem Rundkurs mit Ausbuchtungen, zwei Züge:
 - Ein **Tanklager** mit zwei Tanks; Öl und Wasser haben eigene Abnehmer, und die Pumpen schaltet die
   Auftrags-Ausgabe.
 - Dazu zwei Depots, Tankstelle und Cleanup.
+- Am Startplatz ein **Netz-Kombinator** im Modus „Züge“ mit Lampe: Sie leuchtet, solange ein Zug
+  einen Auftrag fährt.
 
 ### UTL-Netzverbund (2 × 2 City Blocks)
 
@@ -98,7 +100,7 @@ Ein fertiges City-Block-Gitter (12 × 12, 4 Gleise je Korridor, Kreuzungen mit K
   nur so viele Wagenplätze,
 - Signale: in jeden Knoten ein Kettensignal, hinaus ein normales, Blöcke lang genug für eine Lok mit
   4 Wagen,
-- jede vierte Station ist eine normale Haltestelle mit **UTL-Stations-Combinator**,
+- jede vierte Station ist eine normale Haltestelle mit **UTL-Stations-Kombinator**,
 - Karten-Markierungen (M) zeigen Lager, Cleanups, SR-Latch-Abnehmer und Bahnhöfe mit fester Zuglänge.
 
 Das Gleisnetz ist Teil der Karte, der Start setzt nur noch Bahnhöfe und Züge – wenige Sekunden.
@@ -106,7 +108,7 @@ Keine weiteren Mods nötig.
 
 ## Tipps & Tricks im Spiel
 
-Im Menü **Tipps & Tricks** gibt es eine eigene Kategorie **Unified Train Logistics** mit 18 Einträgen.
+Im Menü **Tipps & Tricks** gibt es eine eigene Kategorie **Unified Train Logistics** mit 19 Einträgen in vier Gruppen: Grundlagen, besondere Stationen, Netze und Manager.
 Jeder hat eine laufende Beispielszene, teils mit geöffnetem UTL-Fenster:
 
 | Eintrag | Szene |
@@ -114,18 +116,19 @@ Jeder hat eine laufende Beispielszene, teils mit geöffnetem UTL-Fenster:
 | Unified Train Logistics | UTL-Haltestellen mit Anbieter, Abnehmer und Depot, echter Lieferbetrieb |
 | Neu in UTL | das Wichtigste der aktuellen Version (die Chat-Zeile nach einem Update führt hierher) |
 | UTL-Haltestelle | dazu das Stationsfenster am Abnehmer |
-| UTL-Stations-Combinator | dieselbe Strecke mit normalen Haltestellen und Combinatoren, Kabel sichtbar |
-| Rollen | alle Rollen nebeneinander |
+| UTL-Stations-Kombinator | dieselbe Strecke mit normalen Haltestellen und Kombinatoren, Kabel sichtbar |
+| Rollen | alle Rollen nebeneinander, auch das Lager |
 | Anforderungen | Zielbestand, zwei Waren in einem Zug |
 | Werte und Netzwerk | der Reiter „Werte“ am Anbieter |
-| Netzwerke | zwei getrennte Netze nebeneinander mit Kamerafahrt |
-| Netze verbinden | zwei Netze im Stationsfenster verbinden |
+| Einstellungen kopieren und Blaupausen | Shift-Klick überträgt die Einstellungen |
 | Depots | ein Zug an einer gleichnamigen Haltestelle ohne Depot-Rolle zieht ins echte Depot um |
 | Tanken | ein knapper Zug fährt erst tanken, dann liefern |
 | Cleanup | ein Zug mit Restladung wird erst am Cleanup geleert |
 | Cleanup gibt zurück | ein Zug lädt Eisen und Kupfer am Cleanup ab; eine Lieferung holt nur das Kupfer wieder ab |
 | Lager (für Fortgeschrittene) | ein Lager (Mindest 200, Höchst 600) beliefert den Abnehmer daneben; den anderen beliefert der nähere Anbieter |
-| Einstellungen kopieren und Blaupausen | Shift-Klick überträgt die Einstellungen |
+| Netzwerke | zwei getrennte Netze nebeneinander mit Kamerafahrt |
+| Netze verbinden | zwei Netze im Stationsfenster verbinden |
+| Netz-Kombinator | Modus „Fehlmenge“: Kupfer bietet niemand an, die Lampe daran leuchtet |
 | Manager und Warnungen | der Manager Reiter für Reiter |
 | Manager: Netzwerke | eine neue Verbindung im Manager |
 | Manager: Inventar | ein Klick auf eine Ware zeigt Stationen und Züge |
