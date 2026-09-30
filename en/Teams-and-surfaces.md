@@ -40,4 +40,6 @@ Every surface is handled on its own. Only what stands on the **same** surface is
   [UTL Manager and alerts](UTL-Manager-and-alerts#several-planets-space-age-only).
 
 > [!IMPORTANT]
-> Deliveries **between** surfaces will not come: trains cannot change planet.
+> With Space Age there are no deliveries **between** surfaces: trains cannot change planet. With
+> **Space Exploration**, trains travel through the space elevator between a planet and its orbit, see
+> [Space elevator](Space-elevator).

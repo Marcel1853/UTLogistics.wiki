@@ -19,7 +19,8 @@ the **combinator's**.
 | `idle_train_count()` | number of free trains in depots |
 | `delivery_count()` | number of running deliveries |
 | `get_station(unit)` | copy of the station data: `unit`, `kind`, `stop_name`, `config`, `provide`, `request`, `version`; `nil` if unknown |
-| `get_deliveries()` | list of running deliveries: `id`, `train_id`, `provider`, `requester`, `from`, `to`, `network`, `manifest`, `state`, `started`, `chained` |
+| `get_deliveries()` | list of running deliveries: `id`, `train_id`, `provider`, `requester`, `from`, `to`, `network`, `manifest`, `state`, `started`, `chained`; with a second provider also `second` (station) and `leg` (1 or 2) |
+| `get_elevators()` | space elevators (Space Exploration only): per side `unit`, `stop`, `opposite`, `surface`, `ok` (built and powered) |
 | `get_alerts()` | latest alerts, newest first: `key`, `group`, `icon`, `count`, `tick` |
 | `get_network_star(surface_index, name, force?)` | star of a network: `role`, `center`, `partners` |
 | `get_readout(unit)` | network combinator: `config` (`network`, `mode`, `star`, `transit`) and `values` (last output signals per goods key); `nil` if unknown |
@@ -42,6 +43,8 @@ Good keys in `provide`, `request` and `manifest` have the form `"type|name|quali
 | `link_networks(surface_index, center, partner, force?)` | link two networks into a star; limit from the force's research as in the game. Returns `true` or the reason as text. |
 | `unlink_networks(surface_index, a, b, force?)` | remove a link |
 | `set_team_config(force_name, key, value)` | set a team value: `load_timeout`, `unload_timeout` (seconds), `timeout_mode` (`"and"`/`"or"`); `nil` = map value. Team values only count when there are teams. |
+| `set_elevator_network(force_name, network, on)` | set the switch “Deliver via space elevator” for a network (only has an effect with Space Exploration) |
+| `train_transfer_started(old_id)` / `train_transfer_finished(old_id, train)` | For mods that move trains and rebuild them on the way (new train ID): report before and after, and the running delivery moves to the new ID instead of being cancelled as “train rebuilt”. UTL detects the SE space elevator itself. |
 | `set_map_config(setting, value)` | set a map value like in the UTL Manager, e.g. `set_map_config("utl-load-timeout", 10)`; `nil` = back to the mod settings value. Checks type and limits. |
 
 `force` is the force's name, default `"player"`.

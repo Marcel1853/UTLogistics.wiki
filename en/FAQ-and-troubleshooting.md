@@ -48,6 +48,13 @@ after the **loading inactivity** (default 30 s) with what it has – unless you 
 inactivity” or set inactivity to 0. See
 [How trains run](How-trains-run#when-the-train-leaves-inactivity).
 
+## A train is stuck
+
+The alert “… has been stuck for … minutes” appears when a delivery train waits too long at a signal,
+finds no path or its destination is full. Usually: a queue in front of a station (train limit, blocks
+too short), a missing piece of track or a signal facing the wrong way. UTL does not cancel the
+delivery – once the obstacle is gone, the train continues. Set the time in the map settings (0 = off).
+
 ## A train does not get empty at the requester
 
 The target chest is full. After the **unloading inactivity** the train takes the rest to a cleanup.

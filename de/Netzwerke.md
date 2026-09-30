@@ -113,6 +113,13 @@ Im UTL-Manager steht das Netzwerk in eckigen Klammern hinter dem Stationsnamen, 
 | „Ein Netz kann nicht mit sich selbst verbunden werden.“ | – |
 | „Kein freies Netz vorhanden – mit „Neu“ eins anlegen.“ | Alle anderen Netze gehören schon zu Sternen. |
 
+## Über den Weltraumaufzug (Space Exploration)
+
+Mit Space Exploration kann ein Netz auch über einen fertigen **Weltraumaufzug** liefern: dann gilt
+das gleichnamige Netz auf dem Planeten und im Orbit als ein Netz. Einschalten mit dem Häkchen
+**„Über den Weltraumaufzug liefern“** im Stationsfenster (Abschnitt Netzwerk) oder im UTL-Manager,
+Reiter „Netzwerke“. Alles Weitere: [Weltraumaufzug](Weltraumaufzug).
+
 ## Typische Fehler
 
 > [!WARNING]

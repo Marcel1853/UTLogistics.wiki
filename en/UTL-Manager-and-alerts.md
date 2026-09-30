@@ -51,6 +51,7 @@
 | Returning to depot | job done |
 | Manual control | you are driving |
 | No path! | the pathfinder finds no route |
+| Stuck for … min, destination: … | delivery train stands too long without progress (see alerts) |
 
 ### Several planets (Space Age only)
 
@@ -79,7 +80,7 @@ groups:
 |---|---|
 | **No suitable train** | Requests have been waiting for a train for **5 minutes** (map setting). If free trains are missing, there is **one combined alert per network** (“37 requests have been waiting …”); if no free train fits (length or cargo space), the single station is reported. While a train carrying the good is on its way, the request counts as served. |
 | **Leftover and missing cargo** | Train with leftover cargo in the depot, did not get empty at the requester, loaded less than ordered at the provider. |
-| **Train problems** | Delivery train finds no path, no free depot found, refueling failed, delivery cancelled. |
+| **Train problems** | Delivery train finds no path, no free depot found, refueling failed, delivery cancelled, train stuck. |
 
 - Each group can be turned off **per player**: **Settings → Mod settings → Per player**.
 - The same alert repeats at most every 10 seconds.
@@ -94,6 +95,7 @@ groups:
 | “… loaded only … of … at …” | the provider had less in its chest than it offered (inactivity ran out) |
 | “… did not get empty at …” | target chest full; the train goes to a cleanup |
 | “… finds no path to …” | check tracks, signals and the direction of the stop |
+| “… has been stuck for … minutes (destination: …)” | The delivery train waits at a signal, finds no path or its destination is full – check signals, tracks and traffic. UTL does not cancel anything. Time adjustable (map setting, default 5 minutes, 0 = off). |
 | “… could not refuel completely” | fuel station empty? |
 | “… has leftover …, but no fitting cleanup” | build or free a cleanup for this good |
 

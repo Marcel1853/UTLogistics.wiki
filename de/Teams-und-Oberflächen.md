@@ -40,4 +40,6 @@ Jede Oberfläche arbeitet für sich. Zusammengebracht wird nur, was auf **dersel
   [UTL-Manager und Warnungen](UTL-Manager-und-Warnungen#mehrere-planeten-nur-space-age).
 
 > [!IMPORTANT]
-> Lieferungen **zwischen** Oberflächen wird es nicht geben: Züge können den Planeten nicht wechseln.
+> Mit Space Age gibt es keine Lieferungen **zwischen** Oberflächen: Züge können den Planeten nicht
+> wechseln. Mit **Space Exploration** fahren Züge durch den Weltraumaufzug zwischen einem Planeten
+> und seinem Orbit, siehe [Weltraumaufzug](Weltraumaufzug).

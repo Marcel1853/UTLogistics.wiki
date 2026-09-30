@@ -19,7 +19,8 @@ beim Kombinator die des **Kombinators**.
 | `idle_train_count()` | Anzahl freier Züge in Depots |
 | `delivery_count()` | Anzahl laufender Lieferungen |
 | `get_station(unit)` | Kopie der Stationsdaten: `unit`, `kind`, `stop_name`, `config`, `provide`, `request`, `version`; `nil`, wenn unbekannt |
-| `get_deliveries()` | Liste laufender Lieferungen: `id`, `train_id`, `provider`, `requester`, `from`, `to`, `network`, `manifest`, `state`, `started`, `chained` |
+| `get_deliveries()` | Liste laufender Lieferungen: `id`, `train_id`, `provider`, `requester`, `from`, `to`, `network`, `manifest`, `state`, `started`, `chained`; mit zweitem Anbieter zusätzlich `second` (Station) und `leg` (1 oder 2) |
+| `get_elevators()` | Weltraumaufzüge (nur mit Space Exploration): je Seite `unit`, `stop`, `opposite`, `surface`, `ok` (fertig und mit Strom) |
 | `get_alerts()` | letzte Warnungen, neueste zuerst: `key`, `group`, `icon`, `count`, `tick` |
 | `get_network_star(surface_index, name, force?)` | Stern eines Netzes: `role`, `center`, `partners` |
 | `get_readout(unit)` | Netz-Kombinator: `config` (`network`, `mode`, `star`, `transit`) und `values` (zuletzt ausgegebene Signale je Waren-Schlüssel); `nil`, wenn unbekannt |
@@ -42,6 +43,8 @@ Waren-Schlüssel in `provide`, `request` und `manifest` haben die Form
 | `link_networks(surface_index, center, partner, force?)` | zwei Netze zu einem Stern verbinden; Grenze wie im Spiel aus der Forschung. Liefert `true` oder den Grund als Text. |
 | `unlink_networks(surface_index, a, b, force?)` | Verbindung lösen |
 | `set_team_config(force_name, key, value)` | Team-Wert setzen: `load_timeout`, `unload_timeout` (Sekunden), `timeout_mode` (`"and"`/`"or"`); `nil` = Kartenwert. Team-Werte zählen nur, wenn es Teams gibt. |
+| `set_elevator_network(force_name, network, on)` | Schalter „Über den Weltraumaufzug liefern“ für ein Netz setzen (nur mit Space Exploration wirksam) |
+| `train_transfer_started(old_id)` / `train_transfer_finished(old_id, train)` | Für Mods, die Züge versetzen und dabei neu bauen (neue Zug-ID): vorher und nachher melden, dann zieht die laufende Lieferung auf die neue ID um, statt als „Zug umgebaut“ abgebrochen zu werden. Den SE-Weltraumaufzug erkennt UTL selbst. |
 | `set_map_config(setting, value)` | Kartenwert setzen wie im UTL-Manager, z. B. `set_map_config("utl-load-timeout", 10)`; `nil` = wieder der Wert aus den Mod-Einstellungen. Prüft Typ und Grenzen. |
 
 `force` ist der Name der Force, Standard `"player"`.

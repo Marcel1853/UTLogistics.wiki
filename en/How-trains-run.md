@@ -93,6 +93,29 @@ scenario “UTL top up”.
 > brings the ordered amount. If not everything fits at the requester, the rest goes to a cleanup after
 > the unloading inactivity.
 
+## Second provider (off by default)
+
+> [!NOTE]
+> New in 0.0.10.
+
+If the best provider does **not have enough** for the demand, the train picks up the rest at a
+**second provider** in the same network: one trip with two loading stops instead of two trips. At the
+first stop it loads that provider's share, at the second up to the full amount.
+
+Conditions:
+- The second provider is on the **same surface** (not behind a [space elevator](Space-elevator)); at
+  most **two** providers.
+- The **detour** via it is at most what the map setting *Second provider: maximum detour* allows
+  (default 50 % of the direct distance, straight line). If it is further off, a second train goes
+  instead.
+- The train fits both providers (train length) and can get from the first to the second and from
+  there to the requester. Otherwise it stays with one provider.
+
+If the first provider loads less than planned (inactivity), the train only waits at the second for
+what is reserved for it there. Topping up and “next job right away” do not apply to such trips.
+
+Switch it on in the map settings or in the UTL Manager under “Settings”: *Second provider*.
+
 ## Train limit and “max. trains”
 
 <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-max-trains.png" width="40" height="40" alt="">

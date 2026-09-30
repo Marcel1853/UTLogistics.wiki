@@ -110,6 +110,13 @@ links appear as `[Iron ↔ Copper, Coal]` for a center and `[Copper → Iron]` f
 | “A network cannot be linked with itself.” | – |
 | “No free network – create one with “New”.” | All other networks already belong to stars. |
 
+## Via the space elevator (Space Exploration)
+
+With Space Exploration a network can also deliver through a finished **space elevator**: the network
+with the same name on the planet and in orbit then counts as one network. Switch it on with the
+checkbox **“Deliver via space elevator”** in the station window (network section) or in the UTL
+Manager, tab “Networks”. Everything else: [Space elevator](Space-elevator).
+
 ## Typical mistakes
 
 > [!WARNING]

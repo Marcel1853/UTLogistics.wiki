@@ -48,6 +48,14 @@ verbraucht), fährt er nach der **Lade-Inaktivität** (Standard 30 s) mit dem, w
 hast „Fracht **und** Inaktivität“ eingestellt oder die Inaktivität auf 0 gesetzt. Siehe
 [Wie die Züge fahren](Wie-die-Züge-fahren#wann-der-zug-abfährt-inaktivität).
 
+## Ein Zug steckt fest
+
+Die Warnung „… steckt seit … Minuten fest“ kommt, wenn ein Lieferzug zu lange an einem Signal
+wartet, keinen Weg findet oder sein Ziel voll ist. Meist: Stau vor einer Station (Zuglimit, zu kurze
+Blöcke), ein fehlendes Gleisstück oder ein Signal in falscher Richtung. UTL bricht die Lieferung
+nicht ab – ist das Hindernis weg, fährt der Zug weiter. Die Zeit stellst du in den Map-Einstellungen
+ein (0 = aus).
+
 ## Ein Zug wird beim Abnehmer nicht leer
 
 Die Zielkiste ist voll. Nach der **Entlade-Inaktivität** fährt der Zug mit dem Rest zum Cleanup.

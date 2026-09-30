@@ -94,6 +94,30 @@ der Zug lädt*. Zum Anschauen: Szenario „UTL-Nachladen“.
 > bringt er trotzdem die bestellte Menge. Passt beim Abnehmer nicht alles hinein, fährt der Rest nach
 > der Entlade-Inaktivität zum Cleanup.
 
+## Zweiter Anbieter (Standard aus)
+
+> [!NOTE]
+> Neu in 0.0.10.
+
+Hat der beste Anbieter **nicht genug** für den Bedarf, holt der Zug den Rest bei einem **zweiten
+Anbieter** im selben Netz: eine Fahrt mit zwei Ladehalten statt zwei Fahrten. Am ersten Halt lädt er
+dessen Anteil, am zweiten bis zur ganzen Menge.
+
+Bedingungen:
+- Der zweite Anbieter steht auf **derselben Oberfläche** (nicht hinter einem
+  [Weltraumaufzug](Weltraumaufzug)); höchstens **zwei** Anbieter.
+- Der **Umweg** über ihn ist höchstens so groß, wie die Map-Einstellung *Zweiter Anbieter: höchster
+  Umweg* erlaubt (Standard 50 % der direkten Strecke, Luftlinie). Liegt er weiter ab, fährt lieber
+  ein zweiter Zug.
+- Der Zug passt zu beiden Anbietern (Zuglänge) und erreicht vom ersten den zweiten und von dort den
+  Abnehmer. Sonst bleibt es bei einem Anbieter.
+
+Lädt der erste Anbieter weniger als geplant (Inaktivität), wartet der Zug am zweiten nur noch auf
+das, was dort für ihn reserviert ist. Nachladen und „direkt der nächste Auftrag“ gibt es für solche
+Fahrten nicht.
+
+Einschalten in den Map-Einstellungen oder im UTL-Manager unter „Einstellungen“: *Zweiter Anbieter*.
+
 ## Zuglimit und „max. Züge“
 
 <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-max-trains.png" width="40" height="40" alt="">

@@ -51,6 +51,7 @@
 | Fährt zurück ins Depot | Auftrag erledigt |
 | Handsteuerung | du fährst selbst |
 | Kein Weg! | die Pfadsuche findet keine Strecke |
+| Steckt seit … min fest, Ziel: … | Lieferzug steht zu lange ohne Fortschritt (siehe Warnungen) |
 
 ### Mehrere Planeten (nur Space Age)
 
@@ -80,7 +81,7 @@ drei Gruppen:
 |---|---|
 | **Kein passender Zug** | Anfragen warten seit **5 Minuten** (Map-Einstellung) auf einen Zug. Fehlen freie Züge, gibt es **eine Sammelwarnung je Netzwerk** („37 Anfragen warten …“); passt kein freier Zug (Länge oder Laderaum), warnt die einzelne Station. Solange ein Zug mit der Ware unterwegs ist, gilt die Anfrage als bedient. |
 | **Restladung und Fehlmenge** | Zug mit Restladung im Depot, beim Abnehmer nicht leer geworden, beim Anbieter weniger geladen als bestellt. |
-| **Zugprobleme** | Lieferzug findet keinen Weg, kein freies Depot gefunden, Tanken fehlgeschlagen, Lieferung abgebrochen. |
+| **Zugprobleme** | Lieferzug findet keinen Weg, kein freies Depot gefunden, Tanken fehlgeschlagen, Lieferung abgebrochen, Zug steckt fest. |
 
 - Jede Gruppe lässt sich **pro Spieler** abschalten: **Einstellungen → Mod-Einstellungen → Spieler**.
 - Dieselbe Warnung kommt höchstens alle 10 Sekunden.
@@ -95,6 +96,7 @@ drei Gruppen:
 | „… hat bei … nur … von … geladen“ | Anbieter hatte weniger in der Kiste, als angeboten war (Inaktivität lief ab) |
 | „… ist bei … nicht leer geworden“ | Zielkiste voll; der Zug fährt zum Cleanup |
 | „… findet keinen Weg nach …“ | Gleise, Signale, Fahrtrichtung der Haltestelle prüfen |
+| „… steckt seit … Minuten fest (Ziel: …)“ | Der Lieferzug wartet an einem Signal, findet keinen Weg oder das Ziel ist voll – Signale, Gleise und Stau prüfen. UTL bricht nichts ab. Zeit einstellbar (Map-Einstellung, Standard 5 Minuten, 0 = aus). |
 | „… konnte nicht volltanken“ | Tankstelle leer? |
 | „… hat Restladung …, aber kein passendes Cleanup“ | ein Cleanup für diese Ware bauen oder freimachen |
 

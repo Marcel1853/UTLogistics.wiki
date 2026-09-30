@@ -19,6 +19,7 @@ und Übersichtsfenster in einem Mod, gebaut für hohe UPS.
 | [UTL Manager and alerts](UTL-Manager-and-alerts) | [UTL-Manager und Warnungen](UTL-Manager-und-Warnungen) |
 | [Settings](Settings) | [Einstellungen](Einstellungen) |
 | [Teams and surfaces](Teams-and-surfaces) | [Teams und Oberflächen](Teams-und-Oberflächen) |
+| [Space elevator](Space-elevator) | [Weltraumaufzug](Weltraumaufzug) |
 | [Scenarios and tips](Scenarios-and-tips) | [Szenarien und Tipps](Szenarien-und-Tipps) |
 | [FAQ and troubleshooting](FAQ-and-troubleshooting) | [Häufige Fragen und Fehlersuche](Häufige-Fragen-und-Fehlersuche) |
 | [For mod authors](For-mod-authors) | [Für Mod-Autoren](Für-Mod-Autoren) |

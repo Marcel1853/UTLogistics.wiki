@@ -22,12 +22,15 @@ you (“Per player”), one at game start (“Startup”).
 | Refuel below (%) | 40 | If a locomotive is below this, the train goes to a fuel station. 0 = off. |
 | Minimum fuel (%) | 10 | Below this a train takes no more jobs (except with a fuel stop) and stays in the depot, with an alert. 0 = off. |
 | “No train” alert after (minutes) | 5 | How long a request may stay unserved before an alert. 0 = immediately. |
+| “Train stuck” alert after (minutes) | 5 | If a delivery train stands this long without progress (signal, no path, destination full), an alert appears. UTL does not cancel anything. 0 = off. New in 0.0.10. |
 | Default supply threshold | 1000 | Initial value for new stations. |
 | Default demand threshold | 1000 | Initial value for new stations. |
 | Loading inactivity (s) | 30 | Seconds without any change to the cargo at the provider, 0 = no condition. |
 | Unloading inactivity (s) | 30 | The same at the requester. |
 | Cargo and/or inactivity | or | “or”: also leave once nothing has happened for that long – with what is on board. “and”: only leave when full or empty **and** nothing has happened for that long. |
 | Top up while loading | off | see [How trains run](How-trains-run#topping-up-off-by-default) |
+| Second provider | off | If one provider is not enough, the train picks up the rest at a second one, see [How trains run](How-trains-run#second-provider-off-by-default). New in 0.0.10. |
+| Second provider: maximum detour (%) | 50 | Only if the detour via the second provider is at most this percentage of the direct distance (straight line). 0 = any detour. New in 0.0.10. |
 | Cleanup may offer its contents again | on | Allows the checkbox “Offer contents again” at cleanups, see [cleanup gives back](Fuel-cleanup-and-depots#cleanup-gives-back). Off: no cleanup offers anything. |
 | Allow storage stations | on | Allows the role [Storage](Storage). Off: storages neither offer nor request anything. |
 | Drop team leaders after … days offline | 3 | A leader who has not been online this long loses the rights. 0 = never. |
@@ -45,14 +48,14 @@ automatically.
 |---|---|---|
 | Alert: no suitable train | on | Alert when a station needs something and a provider has it, but there is no free or no fitting train. |
 | Alert: leftover and missing cargo | on | Train with leftover cargo in the depot, not empty at the requester, loaded less at the provider. |
-| Alert: train problems | on | No path, no free depot, refueling failed, delivery cancelled. |
+| Alert: train problems | on | No path, no free depot, refueling failed, delivery cancelled, train stuck. |
 | Update notes in chat | on | After a UTL update, one short chat line about what is new, with a link to the tips & tricks page “New in UTL”. |
 
 ## Startup
 
 | Setting | Default | Effect |
 |---|---|---|
-| Own “Trains” tab | on | Rails, elevated rails, signals, train stops, locomotives, wagons and train combinators – including other mods' – get their own tab in the crafting menu. |
+| “Trains” tab | Automatic | **Automatic:** rails, elevated rails, signals, train stops, locomotives, wagons and train combinators – including other mods' – get their own tab in the crafting menu. If another mod already has its own train tab, the UTL items go there and UTL does not re-sort anything. **Always UTL tab:** UTL moves all train items into its tab. **Off:** nothing is re-sorted. Since 0.0.10; the former switch “Own tab” no longer counts. |
 
 ## Loading values in the UTL Manager
 

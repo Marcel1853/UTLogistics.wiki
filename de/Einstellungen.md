@@ -22,12 +22,15 @@ die ganze Karte („Karte“), einige nur für dich („Spieler“), eine beim S
 | Tanken unter (%) | 40 | Liegt eine Lok darunter, fährt der Zug zur Tankstelle. 0 = aus. |
 | Mindest-Treibstoff (%) | 10 | Darunter fährt ein Zug keinen Auftrag mehr (außer mit Tankhalt) und bleibt im Depot, mit Warnung. 0 = aus. |
 | Warnung „kein Zug“ nach (Minuten) | 5 | So lange darf eine Anfrage unbedient sein, bevor gewarnt wird. 0 = sofort. |
+| Warnung „Zug steckt fest“ nach (Minuten) | 5 | Steht ein Lieferzug so lange ohne Fortschritt (Signal, kein Weg, Ziel voll), kommt eine Warnung. UTL bricht nichts ab. 0 = aus. Neu in 0.0.10. |
 | Standard-Angebots-Schwelle | 1000 | Startwert für neue Stationen. |
 | Standard-Bedarfs-Schwelle | 1000 | Startwert für neue Stationen. |
 | Inaktivität beim Laden (s) | 30 | Sekunden ohne Änderung an der Ladung beim Anbieter, 0 = keine Bedingung. |
 | Inaktivität beim Entladen (s) | 30 | Dasselbe beim Abnehmer. |
 | Fracht und/oder Inaktivität | oder | „oder“: auch fahren, wenn so lange nichts passiert ist – mit dem, was drin ist. „und“: erst fahren, wenn voll bzw. leer **und** so lange nichts passiert ist. |
 | Nachladen, während der Zug lädt | aus | siehe [Wie die Züge fahren](Wie-die-Züge-fahren#nachladen-standard-aus) |
+| Zweiter Anbieter | aus | Reicht ein Anbieter nicht, holt der Zug den Rest bei einem zweiten, siehe [Wie die Züge fahren](Wie-die-Züge-fahren#zweiter-anbieter-standard-aus). Neu in 0.0.10. |
+| Zweiter Anbieter: höchster Umweg (%) | 50 | Nur wenn der Umweg über den zweiten Anbieter höchstens so viel Prozent der direkten Strecke ausmacht (Luftlinie). 0 = jeder Umweg. Neu in 0.0.10. |
 | Cleanup darf Inhalt wieder anbieten | an | Erlaubt das Häkchen „Inhalt wieder anbieten“ an Cleanups, siehe [Cleanup gibt zurück](Tanken-Cleanup-und-Depots#cleanup-gibt-zurück). Aus: kein Cleanup bietet etwas an. |
 | Lager-Stationen erlauben | an | Erlaubt die Rolle [Lager](Lager). Aus: Lager bieten nichts an und fordern nichts an. |
 | Team-Leiter abgeben nach … Tagen offline | 3 | Ein Leiter, der so lange nicht online war, verliert die Rechte. 0 = nie. |
@@ -44,14 +47,14 @@ UTL-Forschungen automatisch.
 |---|---|---|
 | Warnung: kein passender Zug | an | Warnung, wenn eine Station etwas braucht, ein Anbieter es hat, aber kein freier oder passender Zug da ist. |
 | Warnung: Restladung und Fehlmenge | an | Zug mit Restladung im Depot, beim Abnehmer nicht leer, beim Anbieter weniger geladen. |
-| Warnung: Zugprobleme | an | Kein Weg, kein freies Depot, Tanken fehlgeschlagen, Lieferung abgebrochen. |
+| Warnung: Zugprobleme | an | Kein Weg, kein freies Depot, Tanken fehlgeschlagen, Lieferung abgebrochen, Zug steckt fest. |
 | Update-Hinweise im Chat | an | Nach einem Update von UTL eine kurze Chat-Zeile, was neu ist, mit Link auf die Tipps-&-Tricks-Seite „Neu in UTL“. |
 
 ## Start
 
 | Einstellung | Standard | Wirkung |
 |---|---|---|
-| Eigene Registerkarte „Züge“ | an | Schienen, Hochbahn, Signale, Haltestellen, Loks, Wagen und Zug-Kombinators – auch aus anderen Mods – bekommen eine eigene Registerkarte im Crafting-Menü. |
+| Registerkarte „Züge“ | Automatisch | **Automatisch:** Schienen, Hochbahn, Signale, Haltestellen, Loks, Wagen und Zug-Kombinatoren – auch aus anderen Mods – bekommen eine eigene Registerkarte im Crafting-Menü. Hat eine andere Mod schon eine eigene Zug-Registerkarte, kommen die UTL-Sachen dort hinein, und UTL sortiert nichts um. **Immer UTL-Registerkarte:** UTL holt alle Zug-Sachen in seine Registerkarte. **Aus:** nichts umsortieren. Seit 0.0.10; der frühere Schalter „Eigene Registerkarte“ zählt nicht mehr. |
 
 ## Lade-Werte im UTL-Manager
 
