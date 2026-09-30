@@ -20,6 +20,12 @@ beim Kombinator die des **Kombinators**.
 | `delivery_count()` | Anzahl laufender Lieferungen |
 | `get_station(unit)` | Kopie der Stationsdaten: `unit`, `kind`, `stop_name`, `config`, `provide`, `request`, `version`; `nil`, wenn unbekannt |
 | `get_deliveries()` | Liste laufender Lieferungen: `id`, `train_id`, `provider`, `requester`, `from`, `to`, `network`, `manifest`, `state`, `started`, `chained`; mit zweitem Anbieter zusätzlich `second` (Station) und `leg` (1 oder 2) |
+| `get_delivery(id)` | eine laufende Lieferung (Felder wie bei `get_deliveries`) oder `nil` |
+| `get_train(train_id)` | was UTL über einen Zug weiß: `id`, `idle` (frei im Depot), `network`, `depot` (Name), `depot_stop`, `delivery` (id), `service` (`"fuel"`, `"cleanup"`, `"both"`, `"relocate"` …), `stuck_minutes`; `nil`, wenn UTL ihn nicht kennt |
+| `get_idle_trains(filter?)` | freie Züge in Depots: `id`, `network`, `depot`, `length`, `surface`, `force`; `filter` = `{ surface = Index, force = Name, network = Name }` |
+| `get_stations(filter?)` | UTL-Stationen: `unit`, `stop`, `stop_name`, `network`, `roles`, `surface`, `force`; `filter` wie oben, dazu `role` (`"provider"`, `"requester"`, `"depot"`, `"fuel"`, `"cleanup"`, `"storage"`) |
+| `get_networks(surface_index, force?)` | Netznamen auf einer Oberfläche für ein Team, sortiert |
+| `get_event_ids()` | IDs der UTL-Ereignisse, siehe unten |
 | `get_elevators()` | Weltraumaufzüge (nur mit Space Exploration): je Seite `unit`, `stop`, `opposite`, `surface`, `ok` (fertig und mit Strom) |
 | `get_alerts()` | letzte Warnungen, neueste zuerst: `key`, `group`, `icon`, `count`, `tick` |
 | `get_network_star(surface_index, name, force?)` | Stern eines Netzes: `role`, `center`, `partners` |
@@ -43,11 +49,40 @@ Waren-Schlüssel in `provide`, `request` und `manifest` haben die Form
 | `link_networks(surface_index, center, partner, force?)` | zwei Netze zu einem Stern verbinden; Grenze wie im Spiel aus der Forschung. Liefert `true` oder den Grund als Text. |
 | `unlink_networks(surface_index, a, b, force?)` | Verbindung lösen |
 | `set_team_config(force_name, key, value)` | Team-Wert setzen: `load_timeout`, `unload_timeout` (Sekunden), `timeout_mode` (`"and"`/`"or"`); `nil` = Kartenwert. Team-Werte zählen nur, wenn es Teams gibt. |
+| `cancel_delivery(id)` | Lieferung abbrechen; der Zug fährt mit seinem eigenen Fahrplan weiter (Cleanup/Tanken, sonst Depot). Liefert `true`, wenn es sie gab. |
 | `set_elevator_network(force_name, network, on)` | Schalter „Über den Weltraumaufzug liefern“ für ein Netz setzen (nur mit Space Exploration wirksam) |
 | `train_transfer_started(old_id)` / `train_transfer_finished(old_id, train)` | Für Mods, die Züge versetzen und dabei neu bauen (neue Zug-ID): vorher und nachher melden, dann zieht die laufende Lieferung auf die neue ID um, statt als „Zug umgebaut“ abgebrochen zu werden. Den SE-Weltraumaufzug erkennt UTL selbst. |
 | `set_map_config(setting, value)` | Kartenwert setzen wie im UTL-Manager, z. B. `set_map_config("utl-load-timeout", 10)`; `nil` = wieder der Wert aus den Mod-Einstellungen. Prüft Typ und Grenzen. |
 
 `force` ist der Name der Force, Standard `"player"`.
+
+## Ereignisse
+
+> [!NOTE]
+> Neu in 0.0.10.
+
+UTL meldet Lieferungen als Ereignisse. Die IDs holst du mit `get_event_ids()` – in `on_init` **und**
+`on_load` anmelden:
+
+| Ereignis | Wann |
+|---|---|
+| `on_delivery_created` | Lieferung angelegt, Zug losgeschickt |
+| `on_delivery_state_changed` | neuer Zustand: `loading`, `to_requester`, `unloading` (mit zweitem Anbieter auch wieder `to_provider`) |
+| `on_delivery_completed` | beim Abnehmer entladen und abgefahren |
+| `on_delivery_canceled` | abgebrochen; Feld `reason`: `"station-lost"`, `"manual"`, `"rebuilt"`, `"provider-empty"`, `"remote"` |
+
+Die Daten haben dieselben Felder wie `get_delivery`, dazu `train` (der `LuaTrain`).
+
+```lua
+local function listen()
+  local ids = remote.call("utl", "get_event_ids")
+  script.on_event(ids.on_delivery_completed, function(event)
+    game.print("Lieferung " .. event.id .. " fertig: " .. event.from .. " → " .. event.to)
+  end)
+end
+script.on_init(listen)
+script.on_load(listen)
+```
 
 ## Beispiel: Blaupause mit UTL-Einstellungen
 

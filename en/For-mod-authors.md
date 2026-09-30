@@ -20,6 +20,12 @@ the **combinator's**.
 | `delivery_count()` | number of running deliveries |
 | `get_station(unit)` | copy of the station data: `unit`, `kind`, `stop_name`, `config`, `provide`, `request`, `version`; `nil` if unknown |
 | `get_deliveries()` | list of running deliveries: `id`, `train_id`, `provider`, `requester`, `from`, `to`, `network`, `manifest`, `state`, `started`, `chained`; with a second provider also `second` (station) and `leg` (1 or 2) |
+| `get_delivery(id)` | one running delivery (fields as in `get_deliveries`) or `nil` |
+| `get_train(train_id)` | what UTL knows about a train: `id`, `idle` (free in a depot), `network`, `depot` (name), `depot_stop`, `delivery` (id), `service` (`"fuel"`, `"cleanup"`, `"both"`, `"relocate"` …), `stuck_minutes`; `nil` if UTL does not know it |
+| `get_idle_trains(filter?)` | free trains in depots: `id`, `network`, `depot`, `length`, `surface`, `force`; `filter` = `{ surface = index, force = name, network = name }` |
+| `get_stations(filter?)` | UTL stations: `unit`, `stop`, `stop_name`, `network`, `roles`, `surface`, `force`; `filter` as above, plus `role` (`"provider"`, `"requester"`, `"depot"`, `"fuel"`, `"cleanup"`, `"storage"`) |
+| `get_networks(surface_index, force?)` | network names on a surface for a team, sorted |
+| `get_event_ids()` | IDs of the UTL events, see below |
 | `get_elevators()` | space elevators (Space Exploration only): per side `unit`, `stop`, `opposite`, `surface`, `ok` (built and powered) |
 | `get_alerts()` | latest alerts, newest first: `key`, `group`, `icon`, `count`, `tick` |
 | `get_network_star(surface_index, name, force?)` | star of a network: `role`, `center`, `partners` |
@@ -43,11 +49,40 @@ Good keys in `provide`, `request` and `manifest` have the form `"type|name|quali
 | `link_networks(surface_index, center, partner, force?)` | link two networks into a star; limit from the force's research as in the game. Returns `true` or the reason as text. |
 | `unlink_networks(surface_index, a, b, force?)` | remove a link |
 | `set_team_config(force_name, key, value)` | set a team value: `load_timeout`, `unload_timeout` (seconds), `timeout_mode` (`"and"`/`"or"`); `nil` = map value. Team values only count when there are teams. |
+| `cancel_delivery(id)` | cancel a delivery; the train continues with its own schedule (cleanup/fuel, otherwise depot). Returns `true` if it existed. |
 | `set_elevator_network(force_name, network, on)` | set the switch “Deliver via space elevator” for a network (only has an effect with Space Exploration) |
 | `train_transfer_started(old_id)` / `train_transfer_finished(old_id, train)` | For mods that move trains and rebuild them on the way (new train ID): report before and after, and the running delivery moves to the new ID instead of being cancelled as “train rebuilt”. UTL detects the SE space elevator itself. |
 | `set_map_config(setting, value)` | set a map value like in the UTL Manager, e.g. `set_map_config("utl-load-timeout", 10)`; `nil` = back to the mod settings value. Checks type and limits. |
 
 `force` is the force's name, default `"player"`.
+
+## Events
+
+> [!NOTE]
+> New in 0.0.10.
+
+UTL reports deliveries as events. Get the IDs with `get_event_ids()` – register them in `on_init`
+**and** `on_load`:
+
+| Event | When |
+|---|---|
+| `on_delivery_created` | delivery created, train sent |
+| `on_delivery_state_changed` | new state: `loading`, `to_requester`, `unloading` (with a second provider also `to_provider` again) |
+| `on_delivery_completed` | unloaded at the requester and departed |
+| `on_delivery_canceled` | cancelled; field `reason`: `"station-lost"`, `"manual"`, `"rebuilt"`, `"provider-empty"`, `"remote"` |
+
+The data has the same fields as `get_delivery`, plus `train` (the `LuaTrain`).
+
+```lua
+local function listen()
+  local ids = remote.call("utl", "get_event_ids")
+  script.on_event(ids.on_delivery_completed, function(event)
+    game.print("Delivery " .. event.id .. " done: " .. event.from .. " → " .. event.to)
+  end)
+end
+script.on_init(listen)
+script.on_load(listen)
+```
 
 ## Example: blueprint with UTL settings
 
