@@ -58,9 +58,9 @@ station; it cannot be built or mined. It carries the running jobs of this statio
 Depots have no deliveries. Instead of the job output they get the green **depot output**
 (switched on and off as “Depot output” in the “Values” tab). It carries:
 
-<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/depot-ausgabe.jpg" width="600" alt="Green depot output next to the depot">
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/depot-ausgabe.jpg" width="600" alt="Green depot output next to the depot">
 
-<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/depot-werte.jpg" width="600" alt="Values tab at a depot with the Depot output switch (German UI)">
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/depot-werte.jpg" width="600" alt="Values tab at a depot with the Depot output switch (German UI)">
 
 | Signal | Value |
 |---|---|

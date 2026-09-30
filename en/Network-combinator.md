@@ -8,7 +8,7 @@
 The **UTL network combinator** outputs the state of a UTL network as signals. It controls nothing
 itself – what the signals do (lamp, display, cargo landing pad …) is up to your own wiring.
 
-<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/netz-kombinator.jpg" width="760" alt="Network combinator window, mode Demand (German UI)">
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/netz-kombinator.jpg" width="760" alt="Network combinator window, mode Demand (German UI)">
 
 ## Settings
 
