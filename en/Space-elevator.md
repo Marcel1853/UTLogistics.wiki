@@ -14,6 +14,8 @@ side and back through the elevator to its depot.
 
 ## Switching it on
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/aufzug-station.jpg" width="300" alt="Station window, network section: Deliver via space elevator"> <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/aufzug-manager.jpg" width="450" alt="UTL Manager, tab Networks: the same checkbox, both sides of network Aufzug">
+
 The checkbox **“Deliver via space elevator”** exists per network, **off by default**:
 
 - in the station window, **network** section, or
