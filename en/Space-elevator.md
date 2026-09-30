@@ -10,6 +10,8 @@ UTL delivers through a finished **space elevator** between a planet and **its or
 directions. The train leaves at the provider, goes through the elevator to the requester on the other
 side and back through the elevator to its depot.
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/aufzug-schleife.jpg" width="760" alt="Planet: loop from the elevator exit back to its entrance, with depots, provider and requester">
+
 ## Switching it on
 
 The checkbox **“Deliver via space elevator”** exists per network, **off by default**:
@@ -30,6 +32,8 @@ called “Iron”, it delivers to requesters in network “Iron” in orbit and 
 | **Tracks to the entrance and from the exit** | The elevator has an entrance and an exit on opposite sides. Easiest is a loop on each side that leads from the exit back to the entrance. |
 
 ## How it runs
+
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/aufzug-nah.jpg" width="460" alt="Space elevator with entrance on the left and exit on the right">
 
 1. UTL finds a provider behind the elevator and a free train on its side.
 2. The train loads at the provider and drives to the **stop inside the elevator**.

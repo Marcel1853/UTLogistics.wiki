@@ -10,7 +10,11 @@ UTL liefert durch einen fertigen **Weltraumaufzug** zwischen einem Planeten und 
 in beide Richtungen. Der Zug fährt beim Anbieter los, durch den Aufzug zum Abnehmer auf der anderen
 Seite und durch den Aufzug zurück in sein Depot.
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/aufzug-schleife.jpg" width="760" alt="Planet: Schleife von der Ausfahrt des Aufzugs zurück zur Einfahrt, mit Depots, Anbieter und Abnehmer">
+
 ## Einschalten
+
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/aufzug-station.jpg" width="300" alt="Stationsfenster, Abschnitt Netzwerk: Über den Weltraumaufzug liefern"> <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/aufzug-manager.jpg" width="450" alt="UTL-Manager, Reiter Netzwerke: dasselbe Häkchen, beide Seiten des Netzes Aufzug">
 
 Das Häkchen **„Über den Weltraumaufzug liefern“** gibt es je Netz, **Standard aus**:
 
@@ -30,6 +34,8 @@ liefert es an Abnehmer im Netz „Eisen“ im Orbit und umgekehrt.
 | **Gleise zur Einfahrt und von der Ausfahrt** | Der Aufzug hat eine Einfahrt und eine Ausfahrt auf gegenüberliegenden Seiten. Am einfachsten ist auf jeder Seite eine Schleife, die von der Ausfahrt zurück zur Einfahrt führt. |
 
 ## Ablauf
+
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/aufzug-nah.jpg" width="460" alt="Weltraumaufzug mit Einfahrt links und Ausfahrt rechts">
 
 1. UTL findet einen Anbieter hinter dem Aufzug und einen freien Zug auf dessen Seite.
 2. Der Zug lädt beim Anbieter und fährt zur **Haltestelle im Aufzug**.
