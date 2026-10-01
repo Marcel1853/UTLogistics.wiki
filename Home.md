@@ -42,6 +42,8 @@ self test ran about 270 times, the load test about 90 times, plus more than 300 
 PC: AMD Ryzen 3 2200G, 14 GB usable RAM, no graphics card, Linux Mint. Ideas and bug reports from
 other players make UTL better – please post them in the
 [discussion](https://mods.factorio.com/mod/UTLogistics/discussion).
+Along the way a **Factorio modding skill** for Claude came out of UTL (checked knowledge and test
+tools for any Factorio mod) – public: [factorio-modding-skill](https://github.com/Marcel1853/MySkillsAi-s/tree/main/factorio-modding-skill).
 
 Nach mehreren eigenen Versuchen, die nie ganz geklappt haben – und einem YouTuber,
 **fiftyshadesofgames**, der ein bisschen frustriert von den anderen Zug-Dispatchern war 😄 – hat
@@ -55,5 +57,7 @@ September 2026 lief der Selbsttest rund 270-mal, der Lasttest rund 90-mal, dazu 
 headless-Läufe. Sein PC: AMD Ryzen 3 2200G, 14 GB nutzbarer Arbeitsspeicher, keine
 Grafikkarte, Linux Mint. Ideen und Fehlerberichte anderer Spieler machen UTL besser – bitte in der
 [Diskussion](https://mods.factorio.com/mod/UTLogistics/discussion) melden.
+Nebenbei ist dabei ein **Factorio-Modding-Skill** für Claude entstanden (geprüftes Wissen und
+Test-Werkzeuge für jede Factorio-Mod) – öffentlich: [factorio-modding-skill](https://github.com/Marcel1853/MySkillsAi-s/tree/main/factorio-modding-skill).
 
 This wiki describes version **0.0.9**. · Dieses Wiki beschreibt Version **0.0.9**.
