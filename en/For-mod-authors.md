@@ -100,6 +100,22 @@ remote.call("utl", "configure_station", stop.unit_number, { mode = "station", pr
 remote.call("utl", "set_request", stop.unit_number, 1, { type = "item", name = "iron-plate" }, 4000)
 ```
 
+## Own icons for UTL signals (data stage)
+
+Other mods may replace the icons of the UTL signals. For this UTL creates the prototype `mod-data`
+named **`utl-signal-icons`**. In your mod's `data.lua` or `data-updates.lua` (with a dependency on
+UTLogistics) just add:
+
+```lua
+data.raw["mod-data"]["utl-signal-icons"].data["utl-max-trains"] = {
+  { icon = "__my-mod__/graphics/max-trains.png", icon_size = 64 },
+}
+```
+
+Key = name of a UTL signal (`utl-…`), value = an `icons` list as for any prototype. UTL applies the
+entries in `data-final-fixes.lua`; unknown signals or invalid lists are skipped with a note in the log.
+The entries apply in both signal styles.
+
 > [!IMPORTANT]
 > Build stations by script with **`raise_built = true`**, otherwise UTL does not learn about them.
 > A **station combinator** is assigned to its stop through the wire on its output – so create it

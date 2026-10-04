@@ -56,6 +56,7 @@ UTL-Forschungen automatisch.
 | Einstellung | Standard | Wirkung |
 |---|---|---|
 | Registerkarte „Züge“ | Automatisch | **Automatisch:** Schienen, Hochbahn, Signale, Haltestellen, Loks, Wagen und Zug-Kombinatoren – auch aus anderen Mods – bekommen eine eigene Registerkarte im Crafting-Menü. Hat eine andere Mod schon eine eigene Zug-Registerkarte, kommen die UTL-Sachen dort hinein, und UTL sortiert nichts um. **Immer UTL-Registerkarte:** UTL holt alle Zug-Sachen in seine Registerkarte. **Aus:** nichts umsortieren. Seit 0.0.10; der frühere Schalter „Eigene Registerkarte“ zählt nicht mehr. |
+| Stil der UTL-Signale | Klassisch | **Klassisch:** die bisherigen Symbole (Vanilla-Bild mit kleinem Zeichen). **Flach:** eigene flache Symbole im Stil der Vanilla-Signale. Nur das Aussehen ändert sich. Seit 0.0.12. |
 
 ## Lade-Werte im UTL-Manager
 
