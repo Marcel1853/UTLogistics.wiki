@@ -60,4 +60,6 @@ Grafikkarte, Linux Mint. Ideen und Fehlerberichte anderer Spieler machen UTL bes
 Nebenbei ist dabei ein **Factorio-Modding-Skill** für Claude entstanden (geprüftes Wissen und
 Test-Werkzeuge für jede Factorio-Mod) – öffentlich: [factorio-modding-skill](https://github.com/Marcel1853/MySkillsAi-s/tree/main/factorio-modding-skill).
 
-This wiki describes version **0.0.9**. · Dieses Wiki beschreibt Version **0.0.9**.
+License: [Apache 2.0](https://github.com/Marcel1853/UTLogistics/blob/main/LICENSE) – keep `LICENSE` and `NOTICE` and name the original when passing UTL on. · Lizenz: [Apache 2.0](https://github.com/Marcel1853/UTLogistics/blob/main/LICENSE) – bei Weitergabe `LICENSE` und `NOTICE` mitgeben und das Original nennen.
+
+This wiki describes version **0.0.12**. · Dieses Wiki beschreibt Version **0.0.12**.
