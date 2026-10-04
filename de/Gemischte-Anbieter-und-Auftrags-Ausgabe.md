@@ -22,6 +22,9 @@ andere passt schlicht nicht hinein.
 
 - Standard: **an**. Abschaltbar je Station (Reiter „Werte“, Häkchen **„Nur den Auftrag laden“**)
   oder für die ganze Karte (Map-Einstellung „Nur den Auftrag laden (Wagenfilter)“).
+- Jeder Wagen bekommt Filter für die Waren des Auftrags (seit 0.0.12; vorher nur der erste Wagen,
+  Ware an den hinteren Wagen kam nicht in den Zug). Wie viel geladen wird, entscheidet die
+  Ladebedingung – laden alle Greifarme gleichzeitig, kann es am Ende etwas mehr sein als bestellt.
 - Wagen, an denen **du** selbst Filter gesetzt hast, fasst UTL nie an.
 - Nach der Lieferung gibt UTL die Slots wieder frei.
 - Für **Flüssigkeiten** wirkt das nicht – dafür gibt es die Auftrags-Ausgabe.

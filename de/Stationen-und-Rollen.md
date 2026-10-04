@@ -34,12 +34,13 @@ Hand Gleise ↔ Wasserwege, Signale ↔ Bojen und Haltestellen ↔ Häfen; ein z
 
 ## Rollen
 
-Jede Station hat genau eine Art: **Station** (Anbieter und/oder Abnehmer), **Depot**,
+Jede Station hat genau eine Art: **Station** (Anbieter oder aktiver Anbieter und/oder Abnehmer), **Depot**,
 **Tankstelle**, **Cleanup** oder **Lager**.
 
 | Rolle | Bedeutung |
 |---|---|
 | **Anbieter** | Waren mit **positivem** Wert am Eingang werden angeboten und abgeholt. |
+| **Aktiver Anbieter** | Wie die aktive Anbieterkiste: Die Station soll **leer werden**, auch ohne Anforderung – siehe unten. |
 | **Abnehmer** | Waren mit **negativem** Wert am Eingang oder aus den Anforderungs-Slots werden geliefert. |
 | Anbieter + Abnehmer | Puffer: beides gleichzeitig an einer Station. |
 | **Depot** | Hier warten freie Züge auf Aufträge. |
@@ -49,6 +50,20 @@ Jede Station hat genau eine Art: **Station** (Anbieter und/oder Abnehmer), **Dep
 
 Depot, Tankstelle und Cleanup schließen sich gegenseitig und Anbieter/Abnehmer aus. Details zu den
 drei Sonderrollen stehen unter [Tanken, Cleanup und Depots](Tanken-Cleanup-und-Depots).
+„Anbieter“ und „Aktiver Anbieter“ schließen sich ebenfalls aus – es reicht ein Haken.
+
+### Aktiver Anbieter
+
+Ein aktiver Anbieter gibt seine Ware ab, auch wenn niemand sie anfordert – praktisch, um einen
+Bahnhof leer zu halten oder etwas auszuräumen. Die Ware geht der Reihe nach:
+
+1. an **Abnehmer** – vor allen anderen Anbietern,
+2. an **Lager** bis zu deren **Höchstbestand**, auch wenn sie schon über dem Mindestbestand liegen
+   (von normalen Anbietern füllt sich ein Lager nur unter dem Mindestbestand),
+3. zuletzt an **Cleanup**-Stationen, die die Ware annehmen.
+
+Angebots-Schwelle und „Mindestladung je Fahrt“ gelten weiter. Das Szenario
+[UTL-Aktiver-Anbieter](Szenarien-und-Tipps) zeigt es Runde für Runde.
 
 ### Was die Station „sieht“
 

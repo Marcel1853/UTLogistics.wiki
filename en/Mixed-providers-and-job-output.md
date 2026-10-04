@@ -22,6 +22,9 @@ fit.
 
 - Default: **on**. Can be switched off per station (“Values” tab, checkbox **“Load only the current
   job”**) or for the whole map (map setting “Load only the current job (wagon filters)”).
+- Every wagon gets filters for the goods of the job (since 0.0.12; before, only the first wagon did, and
+  goods at the rear wagons never got into the train). How much is loaded is decided by the load
+  condition – if all inserters load at once, it can end up slightly more than ordered.
 - Wagons where **you** set filters yourself are never touched.
 - After the delivery UTL frees the slots again.
 - It does not work for **fluids** – that is what the job output is for.

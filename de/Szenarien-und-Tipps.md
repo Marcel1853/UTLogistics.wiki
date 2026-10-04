@@ -6,7 +6,8 @@
 
 Zu finden unter **Neues Spiel → Szenarien**. In allen Szenarien ist alles erforscht und der
 Cheat-Modus an – zum Anschauen und Ausprobieren. Neben den Bahnhöfen stehen **Anzeigefelder** mit
-kurzen Erklärungen in deiner Spielsprache.
+kurzen Erklärungen in deiner Spielsprache. Alle Szenarien laufen auch **ohne Space Age** – nur der
+Planeten-Test braucht es.
 
 Die Szenarien sind Übungs- und Prüfkarten, keine Spielinhalte. Werden es zu viele, fliegen ältere
 wieder heraus – behalten wird, was eine Funktion zeigt oder prüft.
@@ -60,6 +61,14 @@ Bedarf auf 3000. Mit Nachladen kommt die zusätzliche Menge auf die Ladeliste de
 braucht der Rest eine zweite Fahrt. Die Runden wechseln sich ab (per Knopf auch „immer an“ oder
 „immer aus“). Ein Fenster erklärt jeden Schritt, eine Kamera folgt dem Zug, über dem Zug steht seine
 Ladeliste und über dem Abnehmer sein Bedarf; ein Zähler vergleicht die Fahrten.
+
+### UTL-Aktiver-Anbieter (zum Anschauen)
+
+Neu in 0.0.12. Zeigt die Rolle **Aktiver Anbieter**: Der Anbieter bekommt 6000 Eisen und wird leer,
+obwohl niemand alles anfordert. Zuerst bekommt der Abnehmer seine 1000, dann füllt sich das Lager bis
+zum Höchstbestand (1000 → 2000, obwohl es schon über dem Mindest liegt), der Rest geht ins Cleanup.
+Ein Fenster erklärt jeden Schritt, über den Bahnhöfen steht, was gerade in den Kisten liegt; nach
+20 Sekunden beginnt die nächste Runde.
 
 ### UTL-Lager (zum Anschauen)
 

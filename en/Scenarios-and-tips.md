@@ -6,7 +6,8 @@
 
 Found under **New game → Scenarios**. In all scenarios everything is researched and cheat mode is on –
 for watching and trying things out. Next to the stations there are **display panels** with short
-explanations in your game language.
+explanations in your game language. All scenarios also run **without Space Age** – only the planet
+test needs it.
 
 The scenarios are practice and test maps, not game content. If they pile up, older ones are removed
 again – only what demonstrates or checks a feature is kept.
@@ -60,6 +61,14 @@ Shows what **topping up** does: a train sets off to fetch 1000 iron – on its w
 rest needs a second trip. The rounds alternate (a button also allows “always on” or “always off”). A
 window explains every step, a camera follows the train, the load list floats above the train and the
 demand above the requester; a counter compares the trips.
+
+### UTL active provider (to watch)
+
+New in 0.0.12. Shows the role **Active provider**: the provider gets 6000 iron and is emptied, although
+nobody requests all of it. First the requester gets its 1000, then the storage fills up to its maximum
+(1000 → 2000, although it is already above its minimum), the rest goes to the cleanup. A window
+explains every step, and above the stations you see what is in their chests right now; after 20 seconds
+the next round starts.
 
 ### UTL storage (to watch)
 

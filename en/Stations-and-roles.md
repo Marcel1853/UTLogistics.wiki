@@ -33,12 +33,13 @@ rails ↔ waterways, signals ↔ buoys and train stops ↔ ports; a second click
 
 ## Roles
 
-Every station has exactly one kind: **station** (provider and/or requester), **depot**, **fuel
+Every station has exactly one kind: **station** (provider or active provider and/or requester), **depot**, **fuel
 station**, **cleanup** or **storage**.
 
 | Role | Meaning |
 |---|---|
 | **Provider** | Goods with a **positive** value on the input are offered and picked up. |
+| **Active provider** | Like the active provider chest: the station is meant to be **emptied**, even without a request – see below. |
 | **Requester** | Goods with a **negative** value on the input or from the request slots are delivered. |
 | Provider + requester | Buffer: both at the same station. |
 | **Depot** | Free trains wait here for jobs. |
@@ -48,6 +49,20 @@ station**, **cleanup** or **storage**.
 
 Depot, fuel station and cleanup exclude each other and provider/requester. The three special roles
 are explained under [Fuel, cleanup and depots](Fuel-cleanup-and-depots).
+“Provider” and “Active provider” exclude each other as well – one checkbox is enough.
+
+### Active provider
+
+An active provider gives away its goods even if nobody requests them – handy to keep a station empty
+or to clear something out. The goods go, in this order:
+
+1. to **requesters** – ahead of all other providers,
+2. to **storage stations** up to their **maximum**, even if they are already above their minimum
+   (normal providers only fill a storage below its minimum),
+3. finally to **cleanup** stations that accept the goods.
+
+The provide threshold and “Minimum load per trip” still apply. The scenario
+[UTL active provider](Scenarios-and-tips) shows it round by round.
 
 ### What a station “sees”
 
