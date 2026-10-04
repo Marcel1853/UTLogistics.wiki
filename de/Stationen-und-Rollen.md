@@ -54,6 +54,8 @@ drei Sonderrollen stehen unter [Tanken, Cleanup und Depots](Tanken-Cleanup-und-D
 
 ### Aktiver Anbieter
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/station-aktiver-anbieter.jpg" width="440" alt="Rollen im Stationsfenster: Aktiver Anbieter angehakt">
+
 Ein aktiver Anbieter gibt seine Ware ab, auch wenn niemand sie anfordert – praktisch, um einen
 Bahnhof leer zu halten oder etwas auszuräumen. Die Ware geht der Reihe nach:
 

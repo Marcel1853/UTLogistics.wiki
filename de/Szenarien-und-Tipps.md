@@ -64,6 +64,8 @@ Ladeliste und über dem Abnehmer sein Bedarf; ein Zähler vergleicht die Fahrten
 
 ### UTL-Aktiver-Anbieter (zum Anschauen)
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/szenario-aktiver-anbieter.jpg" width="700" alt="UTL-Aktiver-Anbieter mit Erklärfenster">
+
 Neu in 0.0.12. Zeigt die Rolle **Aktiver Anbieter**: Der Anbieter bekommt 6000 Eisen und wird leer,
 obwohl niemand alles anfordert. Zuerst bekommt der Abnehmer seine 1000, dann füllt sich das Lager bis
 zum Höchstbestand (1000 → 2000, obwohl es schon über dem Mindest liegt), der Rest geht ins Cleanup.
