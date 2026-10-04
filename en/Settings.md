@@ -29,6 +29,7 @@ you (“Per player”), one at game start (“Startup”).
 | Unloading inactivity (s) | 30 | The same at the requester. |
 | Cargo and/or inactivity | or | “or”: also leave once nothing has happened for that long – with what is on board. “and”: only leave when full or empty **and** nothing has happened for that long. |
 | Top up while loading | off | see [How trains run](How-trains-run#topping-up-off-by-default) |
+| Minimum load per trip (% of train) | 0 | A train only leaves if at least this percentage of its cargo space gets filled – all goods the same provider hands over count. No trips for small leftovers. 0 = off. New in 0.0.11. |
 | Second provider | off | If one provider is not enough, the train picks up the rest at a second one, see [How trains run](How-trains-run#second-provider-off-by-default). New in 0.0.10. |
 | Second provider: maximum detour (%) | 50 | Only if the detour via the second provider is at most this percentage of the direct distance (straight line). 0 = any detour. New in 0.0.10. |
 | Cleanup may offer its contents again | on | Allows the checkbox “Offer contents again” at cleanups, see [cleanup gives back](Fuel-cleanup-and-depots#cleanup-gives-back). Off: no cleanup offers anything. |
