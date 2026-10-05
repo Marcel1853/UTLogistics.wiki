@@ -12,8 +12,8 @@ requesters nearby are served from there.
 
 ## Minimum and maximum
 
-Pick the role **Storage** in the station window. The section **Storage** has up to eight goods, each
-with a **Minimum** and a **Maximum**:
+Pick the role **Storage** in the station window. The section **Storage** has up to eight goods – with the research
+**“UTL: Storage II–IV”** 12, 16 or 20 (more than eight in two columns) –, each with a **Minimum** and a **Maximum**:
 
 | Stock | What the storage does |
 |---|---|

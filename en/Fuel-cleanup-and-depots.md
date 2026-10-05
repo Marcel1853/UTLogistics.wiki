@@ -69,6 +69,14 @@ default 10 %) it stays in the depot: the alert “fuel missing” appears, and t
 - If a train could not refuel completely, you get the alert “… could not refuel completely (fuel
   station empty?)”.
 
+### Fuel station requests fuel
+
+In the fuel station's **Values** tab: **“Request fuel”** (off by default). Its request slots then work
+like a requester's – UTL delivers the fuel with normal delivery trains, requester threshold and
+priority apply. Only what locomotives can burn can be chosen (no uranium fuel cells). Setup: unloading
+inserters into a chest the refuel inserters take from; wire the chest to the train stop so UTL sees
+the stock.
+
 ## Cleanup (leftover cargo)
 
 A train with leftover cargo goes to the nearest matching **cleanup station** and then moves on (next

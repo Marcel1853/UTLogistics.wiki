@@ -71,6 +71,14 @@ und die Depot-Ausgabe zeigt „UTL: Züge ohne Treibstoff“ = 1.
   Zuglänge 3**. Die Tankstellen dürfen gleich heißen.
 - Konnte ein Zug nicht volltanken, kommt die Warnung „… konnte nicht volltanken (Tankstelle leer?)“.
 
+### Tankstelle fordert Treibstoff an
+
+Im Reiter **Werte** der Tankstelle: **„Treibstoff anfordern“** (Standard aus). Dann gelten die
+Anforderungs-Slots wie bei einem Abnehmer – UTL liefert den Treibstoff mit normalen Lieferzügen,
+Bedarfs-Schwelle und -Priorität gelten. Wählbar ist nur, was Loks verbrennen können (keine
+Uran-Brennelemente). Aufbau: Entlade-Greifarme in eine Kiste, aus der die Tank-Greifarme die Loks
+füllen; die Kiste mit der Haltestelle verdrahten, damit UTL den Bestand sieht.
+
 ## Cleanup (Restladung)
 
 Ein Zug mit Restladung fährt zur nächsten passenden **Cleanup-Station** und danach weiter (nächster

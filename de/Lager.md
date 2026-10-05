@@ -12,7 +12,8 @@ auf, und die Abnehmer in der Nähe werden von dort beliefert.
 
 ## Mindest und Höchst
 
-Im Stationsfenster die Rolle **Lager** wählen. Der Abschnitt **Lager** hat bis zu acht Waren, je mit
+Im Stationsfenster die Rolle **Lager** wählen. Der Abschnitt **Lager** hat bis zu acht Waren – mit den Forschungen **„UTL: Lager II–IV“** 12, 16
+oder 20 (ab mehr als acht in zwei Spalten) –, je mit
 **Mindest** und **Höchst**:
 
 | Bestand | Was das Lager tut |
