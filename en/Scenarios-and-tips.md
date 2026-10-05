@@ -64,6 +64,8 @@ demand above the requester; a counter compares the trips.
 
 ### UTL active provider (to watch)
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/szenario-aktiver-anbieter.jpg" width="700" alt="UTL active provider with its explanation window">
+
 New in 0.0.12. Shows the role **Active provider**: the provider gets 6000 iron and is emptied, although
 nobody requests all of it. First the requester gets its 1000, then the storage fills up to its maximum
 (1000 → 2000, although it is already above its minimum), the rest goes to the cleanup. A window

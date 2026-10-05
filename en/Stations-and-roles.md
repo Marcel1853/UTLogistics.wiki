@@ -53,6 +53,8 @@ are explained under [Fuel, cleanup and depots](Fuel-cleanup-and-depots).
 
 ### Active provider
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/station-aktiver-anbieter.jpg" width="440" alt="Roles in the station window: Active provider ticked">
+
 An active provider gives away its goods even if nobody requests them – handy to keep a station empty
 or to clear something out. The goods go, in this order:
 

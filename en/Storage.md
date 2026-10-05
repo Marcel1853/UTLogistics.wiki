@@ -12,6 +12,8 @@ requesters nearby are served from there.
 
 ## Minimum and maximum
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/lager-zwei-spalten.jpg" width="380" alt="Storage with more than eight goods in two columns">
+
 Pick the role **Storage** in the station window. The section **Storage** has up to eight goods – with the research
 **“UTL: Storage II–IV”** 12, 16 or 20 (more than eight in two columns) –, each with a **Minimum** and a **Maximum**:
 

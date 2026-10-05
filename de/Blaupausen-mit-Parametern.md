@@ -20,6 +20,8 @@ Kombinator **„UTL-Einstellungen“**: Er enthält die Anforderungen, die Rolle
 
 ## 2. UTL-Parameter-Planer
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/parameter-allgemein.jpg" width="300" alt=""> <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/parameter-waren.jpg" width="300" alt=""> <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/parameter-werte.jpg" width="300" alt="">
+
 Knopf **UTL-Parameter-Planer** in der Shortcut-Leiste (UTL-Logo mit Parameter-Zeichen):
 
 1. Über die Station(en) ziehen – das Werkzeug verschwindet aus der Hand.

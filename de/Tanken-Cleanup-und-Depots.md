@@ -73,6 +73,8 @@ und die Depot-Ausgabe zeigt „UTL: Züge ohne Treibstoff“ = 1.
 
 ### Tankstelle fordert Treibstoff an
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/tankstelle-treibstoff.jpg" width="380" alt="Tankstelle mit „Treibstoff anfordern“">
+
 Im Reiter **Werte** der Tankstelle: **„Treibstoff anfordern“** (Standard aus). Dann gelten die
 Anforderungs-Slots wie bei einem Abnehmer – UTL liefert den Treibstoff mit normalen Lieferzügen,
 Bedarfs-Schwelle und -Priorität gelten. Wählbar ist nur, was Loks verbrennen können (keine

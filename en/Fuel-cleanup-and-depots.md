@@ -71,6 +71,8 @@ default 10 %) it stays in the depot: the alert “fuel missing” appears, and t
 
 ### Fuel station requests fuel
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/tankstelle-treibstoff.jpg" width="380" alt="Fuel station with “Request fuel”">
+
 In the fuel station's **Values** tab: **“Request fuel”** (off by default). Its request slots then work
 like a requester's – UTL delivers the fuel with normal delivery trains, requester threshold and
 priority apply. Only what locomotives can burn can be chosen (no uranium fuel cells). Setup: unloading

@@ -12,6 +12,8 @@ auf, und die Abnehmer in der Nähe werden von dort beliefert.
 
 ## Mindest und Höchst
 
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/lager-zwei-spalten.jpg" width="380" alt="Lager mit mehr als acht Waren in zwei Spalten">
+
 Im Stationsfenster die Rolle **Lager** wählen. Der Abschnitt **Lager** hat bis zu acht Waren – mit den Forschungen **„UTL: Lager II–IV“** 12, 16
 oder 20 (ab mehr als acht in zwei Spalten) –, je mit
 **Mindest** und **Höchst**:
