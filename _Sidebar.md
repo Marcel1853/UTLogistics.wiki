@@ -17,7 +17,10 @@
 - [Scenarios and tips](Scenarios-and-tips)
 - [FAQ and troubleshooting](FAQ-and-troubleshooting)
 - [For mod authors](For-mod-authors)
-  - [Add-on API](Add-on-API)
+  - [Queries](API-Queries) · [Configuring](API-Configuring) · [Events](API-Events)
+  - [Windows and helpers](API-Windows-and-helpers)
+  - Add-ons: [roles and data](API-Add-on-roles-and-data) · [trips](API-Add-on-trips) · [rebuilding trains](API-Add-on-rebuilding-trains) · [windows](API-Add-on-windows)
+  - [Performance](API-Performance) · [Signal icons](API-Signal-icons) · [Examples](API-Examples)
 
 **🇩🇪 Deutsch**
 - [Schnellstart](Schnellstart)
@@ -36,4 +39,7 @@
 - [Szenarien und Tipps](Szenarien-und-Tipps)
 - [Häufige Fragen und Fehlersuche](Häufige-Fragen-und-Fehlersuche)
 - [Für Mod-Autoren](Für-Mod-Autoren)
-  - [Add-on-Schnittstelle](Add-on-Schnittstelle)
+  - [Abfragen](API-Abfragen) · [Einstellen](API-Einstellen) · [Ereignisse](API-Ereignisse)
+  - [Fenster und Hilfen](API-Fenster-und-Hilfen)
+  - Add-ons: [Rollen und Daten](API-Add-on-Rollen-und-Daten) · [Fahrten](API-Add-on-Fahrten) · [Züge umbauen](API-Add-on-Züge-umbauen) · [Fenster](API-Add-on-Fenster)
+  - [Leistung](API-Leistung) · [Signal-Symbole](API-Signal-Symbole) · [Beispiele](API-Beispiele)

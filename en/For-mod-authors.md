@@ -2,133 +2,113 @@
 
 # For mod authors
 
-UTL provides the remote interface **`utl`** for other mods, scenarios and the console.
+UTL offers the remote interface **`utl`** for other mods, scenarios and the console. With it you can
+query data, configure stations, receive events – and build whole mods **on top of** UTL (add-ons: own
+station roles, own trips, rebuilding trains, own parts in the windows).
 
 ```lua
 /c game.print(serpent.line(remote.call("utl", "get_station", 123)))
 ```
 
-> [!TIP]
-> If you want to build a mod **on top of** UTL – own station roles, own trips, rebuilding trains,
-> data on stations, own parts in the station window and in the manager –, see the page
-> [Add-on API](Add-on-API) (from 0.0.16).
+## Pages
 
-Stations are addressed by their `unit_number` – for the UTL train stop the stop's, for the combinator
-the **combinator's**.
-
-## Queries
-
-| Function | Result |
+| Page | Contents |
 |---|---|
-| `station_count()` | number of UTL stations |
-| `idle_train_count()` | number of free trains in depots |
-| `delivery_count()` | number of running deliveries |
-| `get_station(unit)` | copy of the station data: `unit`, `kind`, `stop_name`, `config`, `provide`, `request`, `version`; `nil` if unknown |
-| `get_deliveries()` | list of running deliveries: `id`, `train_id`, `provider`, `requester`, `from`, `to`, `network`, `manifest`, `state`, `started`, `chained`; with a second provider also `second` (station) and `leg` (1 or 2) |
-| `get_delivery(id)` | one running delivery (fields as in `get_deliveries`) or `nil` |
-| `get_train(train_id)` | what UTL knows about a train: `id`, `idle` (free in a depot), `network`, `depot` (name), `depot_stop`, `delivery` (id), `service` (`"fuel"`, `"cleanup"`, `"both"`, `"relocate"` …), `stuck_minutes`; `nil` if UTL does not know it |
-| `get_idle_trains(filter?)` | free trains in depots: `id`, `network`, `depot`, `length`, `surface`, `force`; `filter` = `{ surface = index, force = name, network = name }` |
-| `get_stations(filter?)` | UTL stations: `unit`, `stop`, `stop_name`, `network`, `roles`, `surface`, `force`; `filter` as above, plus `role` (`"provider"`, `"requester"`, `"depot"`, `"fuel"`, `"cleanup"`, `"storage"`) |
-| `get_networks(surface_index, force?)` | network names on a surface for a team, sorted |
-| `get_event_ids()` | IDs of the UTL events, see below |
-| `get_elevators()` | space elevators (Space Exploration only): per side `unit`, `stop`, `opposite`, `surface`, `ok` (built and powered) |
-| `get_alerts()` | latest alerts, newest first: `key`, `group`, `icon`, `count`, `tick` |
-| `get_network_star(surface_index, name, force?)` | star of a network: `role`, `center`, `partners` |
-| `get_readout(unit)` | network combinator: `config` (`network`, `mode`, `star`, `transit`) and `values` (last output signals per goods key); `nil` if unknown |
-| `get_statistics()` | statistics as in the manager: `since`, `deliveries`, `goods` (per good `ten`, `hour`), `trains` (per train `deliveries`, `utilization`) |
-| `get_team_config(force_name, key)` | effective team value (own value or map value) |
+| [Queries](API-Queries) | stations, deliveries, trains, networks, statistics, alerts |
+| [Configuring](API-Configuring) | stations and requests, network links, team and map values, blueprints, cancelling a delivery |
+| [Events](API-Events) | all events: deliveries, arrival and departure, free trains, rebuilds, jobs |
+| [Windows and helpers](API-Windows-and-helpers) | opening and closing UTL windows, timing, Cargo Ships blueprints |
+| [Add-ons: roles and data](API-Add-on-roles-and-data) | registering, own station roles, own depot, data per station |
+| [Add-ons: trips](API-Add-on-trips) | jobs over own stops, starting and extending deliveries, train filter |
+| [Add-ons: rebuilding trains](API-Add-on-rebuilding-trains) | coupling and uncoupling without cancelling, holding trains |
+| [Add-ons: windows](API-Add-on-windows) | own section in the station window, own tab in the manager |
+| [Performance](API-Performance) | what is called when and what it costs |
+| [Signal icons](API-Signal-icons) | replacing the icons of UTL signals (data stage) |
+| [Examples](API-Examples) | station by script, blueprint, events, a small add-on |
 
-Good keys in `provide`, `request` and `manifest` have the form `"type|name|quality"`, for example
-`"item|iron-plate|normal"` or `"fluid|water|normal"`. A delivery's `state` is `to_provider`,
-`loading`, `to_requester` or `unloading`.
+## Basics
 
-## Changing things
-
-| Function | Effect |
-|---|---|
-| `configure_station(unit, changes)` | apply settings, e.g. `{ mode = "station", provide = true, request = false, request_priority = 5 }`. Only known keys with a matching type. `mode`: `"station"`, `"depot"`, `"fuel"`, `"cleanup"`, `"storage"`. Nested tables are merged one level deep, e.g. `{ cleanup = { offer = "first" } }` keeps the goods list; storage: `{ mode = "storage", storage = { limits = { { signal = { type = "item", name = "iron-plate" }, min = 1000, max = 4000 } }, accept_leftover = true } }`. Cleanup `offer`: `false`, `"reserve"`, `"normal"`, `"first"`. |
-| `set_request(unit, slot, signal, count)` | set a request slot, e.g. `set_request(unit, 1, { type = "item", name = "iron-plate" }, 400)`; `signal = nil` clears the slot. |
-| `configure_readout(unit, changes)` | set up a network combinator, e.g. `{ network = "Iron", mode = "shortage", star = true }`. `mode`: `"stock"`, `"storage"`, `"shortage"`, `"trains"`. |
-| `copy_settings(from_unit, to_unit)` | copy all settings, like shift-click |
-| `tag_blueprint(blueprint, mapping, surface)` | write UTL settings into a blueprint created by script |
-| `link_networks(surface_index, center, partner, force?)` | link two networks into a star; limit from the force's research as in the game. Returns `true` or the reason as text. |
-| `unlink_networks(surface_index, a, b, force?)` | remove a link |
-| `set_team_config(force_name, key, value)` | set a team value: `load_timeout`, `unload_timeout` (seconds), `timeout_mode` (`"and"`/`"or"`); `nil` = map value. Team values only count when there are teams. |
-| `cancel_delivery(id)` | cancel a delivery; the train continues with its own schedule (cleanup/fuel, otherwise depot). Returns `true` if it existed. |
-| `set_elevator_network(force_name, network, on)` | set the switch “Deliver via space elevator” for a network (only has an effect with Space Exploration) |
-| `train_transfer_started(old_id)` / `train_transfer_finished(old_id, train)` | For mods that move trains and rebuild them on the way (new train ID): report before and after, and the running delivery moves to the new ID instead of being cancelled as “train rebuilt”. UTL detects the SE space elevator itself. |
-| `set_map_config(setting, value)` | set a map value like in the UTL Manager, e.g. `set_map_config("utl-load-timeout", 10)`; `nil` = back to the mod settings value. Checks type and limits. |
-
-`force` is the force's name, default `"player"`.
-
-## Events
-
-> [!NOTE]
-> New in 0.0.10.
-
-UTL reports deliveries as events. Get the IDs with `get_event_ids()` – register them in `on_init`
-**and** `on_load`:
-
-| Event | When |
-|---|---|
-| `on_delivery_created` | delivery created, train sent |
-| `on_delivery_state_changed` | new state: `loading`, `to_requester`, `unloading` (with a second provider also `to_provider` again) |
-| `on_delivery_completed` | unloaded at the requester and departed |
-| `on_delivery_canceled` | cancelled; field `reason`: `"station-lost"`, `"manual"`, `"rebuilt"`, `"provider-empty"`, `"remote"` |
-
-Events for trains (arrival, departure, free in the depot, rebuilt, jobs) are on the page
-[Add-on API](Add-on-API#train-events).
-
-The data has the same fields as `get_delivery`, plus `train` (the `LuaTrain`).
-
-```lua
-local function listen()
-  local ids = remote.call("utl", "get_event_ids")
-  script.on_event(ids.on_delivery_completed, function(event)
-    game.print("Delivery " .. event.id .. " done: " .. event.from .. " → " .. event.to)
-  end)
-end
-script.on_init(listen)
-script.on_load(listen)
-```
-
-## Example: blueprint with UTL settings
-
-```lua
-local mapping = stack.create_blueprint({ surface = surface, force = force, area = area })
-remote.call("utl", "tag_blueprint", stack, mapping, surface)
-```
-
-## Example: set up a station by script
-
-```lua
-local stop = surface.create_entity({ name = "utl-train-stop", position = pos, direction = defines.direction.east,
-  force = "player", raise_built = true })
-remote.call("utl", "configure_station", stop.unit_number, { mode = "station", provide = false, request = true })
-remote.call("utl", "set_request", stop.unit_number, 1, { type = "item", name = "iron-plate" }, 4000)
-```
-
-## Own icons for UTL signals (data stage)
-
-Other mods may replace the icons of the UTL signals. For this UTL creates the prototype `mod-data`
-named **`utl-signal-icons`**. In your mod's `data.lua` or `data-updates.lua` (with a dependency on
-UTLogistics) just add:
-
-```lua
-data.raw["mod-data"]["utl-signal-icons"].data["utl-max-trains"] = {
-  { icon = "__my-mod__/graphics/max-trains.png", icon_size = 64 },
-}
-```
-
-Key = name of a UTL signal (`utl-…`), value = an `icons` list as for any prototype. UTL applies the
-entries in `data-final-fixes.lua`; unknown signals or invalid lists are skipped with a note in the log.
-The entries apply in both signal styles.
+- **Stations** are addressed by their `unit_number` – for the UTL train stop the stop's, for the
+  station combinator the **combinator's**.
+- **Trains** by `train.id`, **teams** by the name of the force (default `"player"`), **surfaces** by
+  their index.
+- **Goods keys** have the form `"type|name|quality"`, e.g. `"item|iron-plate|normal"` or
+  `"fluid|water|normal"`.
+- Everything UTL returns is a **copy** – changing it does not affect UTL.
+- Every function may also be called before UTL's `on_init` (scenario scripts start first).
+- **Interface level:** `remote.call("utl", "api_version")` returns a number that rises when functions
+  or events are added. If the function does not exist (`remote.interfaces.utl.api_version` is `nil`),
+  UTL is older than 0.0.16.
 
 > [!IMPORTANT]
 > Build stations by script with **`raise_built = true`**, otherwise UTL does not learn about them.
-> A **station combinator** is assigned to its stop through the wire on its output – so create it
-> without `raise_built`, connect the wire, then call `script.raise_script_built({ entity = combinator })`.
+> UTL assigns a **station combinator** to its train stop through the wire on its output – so build it
+> without `raise_built`, connect the wire, then `script.raise_script_built({ entity = combinator })`.
+
+## All functions
+
+| Function | Short | Page |
+|---|---|---|
+| `add_delivery_stop` | insert a stop into a running delivery | [Add-ons: trips](API-Add-on-trips) |
+| `api_version` | interface level | above |
+| `begin_train_change` | a train rebuild starts | [Add-ons: rebuilding trains](API-Add-on-rebuilding-trains) |
+| `cancel_delivery` | cancel a delivery | [Configuring](API-Configuring) |
+| `cancel_job` | cancel a job | [Add-ons: trips](API-Add-on-trips) |
+| `chained_count` | number of chained deliveries | [Queries](API-Queries) |
+| `close_windows` | close a player's UTL windows | [Windows and helpers](API-Windows-and-helpers) |
+| `configure_readout` | configure a network combinator | [Configuring](API-Configuring) |
+| `configure_station` | configure a station | [Configuring](API-Configuring) |
+| `convert_blueprint_water` | blueprint rails ↔ waterways (Cargo Ships) | [Windows and helpers](API-Windows-and-helpers) |
+| `copy_settings` | copy settings | [Configuring](API-Configuring) |
+| `create_delivery` | start a normal delivery | [Add-ons: trips](API-Add-on-trips) |
+| `delivery_count` | number of running deliveries | [Queries](API-Queries) |
+| `end_train_change` | a train rebuild is done | [Add-ons: rebuilding trains](API-Add-on-rebuilding-trains) |
+| `forget_train` | make UTL forget a train | [Add-ons: rebuilding trains](API-Add-on-rebuilding-trains) |
+| `get_alerts` | latest alerts | [Queries](API-Queries) |
+| `get_deliveries` | running deliveries | [Queries](API-Queries) |
+| `get_delivery` | one delivery | [Queries](API-Queries) |
+| `get_elevators` | space elevators (Space Exploration) | [Queries](API-Queries) |
+| `get_event_ids` | ids of the events | [Events](API-Events) |
+| `get_idle_trains` | free trains | [Queries](API-Queries) |
+| `get_job` | one job | [Add-ons: trips](API-Add-on-trips) |
+| `get_network_star` | star of a network | [Queries](API-Queries) |
+| `get_networks` | network names | [Queries](API-Queries) |
+| `get_readout` | network combinator | [Queries](API-Queries) |
+| `get_station` | one station | [Queries](API-Queries) |
+| `get_station_data` | an add-on's data on a station | [Add-ons: roles and data](API-Add-on-roles-and-data) |
+| `get_stations` | stations by filter | [Queries](API-Queries) |
+| `get_statistics` | statistics | [Queries](API-Queries) |
+| `get_team_config` | team value | [Queries](API-Queries) |
+| `get_train` | what UTL knows about a train | [Queries](API-Queries) |
+| `get_trains_at_station` | trains at or heading to a station | [Queries](API-Queries) |
+| `hold_train` | hold a train | [Add-ons: rebuilding trains](API-Add-on-rebuilding-trains) |
+| `idle_train_count` | number of free trains | [Queries](API-Queries) |
+| `is_held` | who holds a train | [Add-ons: rebuilding trains](API-Add-on-rebuilding-trains) |
+| `link_networks` | link networks | [Configuring](API-Configuring) |
+| `open_manager` | open the UTL Manager | [Windows and helpers](API-Windows-and-helpers) |
+| `open_readout` | open a network combinator window | [Windows and helpers](API-Windows-and-helpers) |
+| `open_station` | open a station window | [Windows and helpers](API-Windows-and-helpers) |
+| `pending_trains` | trains sent by waypoint to a train stop | [Queries](API-Queries) |
+| `perf` | timing into the log | [Windows and helpers](API-Windows-and-helpers) |
+| `register_gui_section` | section in the station window | [Add-ons: windows](API-Add-on-windows) |
+| `register_manager_tab` | tab in the manager | [Add-ons: windows](API-Add-on-windows) |
+| `register_role` | own station role | [Add-ons: roles and data](API-Add-on-roles-and-data) |
+| `register_train_filter` | have a say in choosing the train | [Add-ons: trips](API-Add-on-trips) |
+| `release_train` | release a train | [Add-ons: rebuilding trains](API-Add-on-rebuilding-trains) |
+| `remeasure_train` | measure cargo space again | [Add-ons: rebuilding trains](API-Add-on-rebuilding-trains) |
+| `send_job` | send a train over own stops | [Add-ons: trips](API-Add-on-trips) |
+| `set_elevator_network` | deliver via the space elevator | [Configuring](API-Configuring) |
+| `set_map_config` | set a map value | [Configuring](API-Configuring) |
+| `set_request` | set a request slot | [Configuring](API-Configuring) |
+| `set_station_data` | an add-on's data on a station | [Add-ons: roles and data](API-Add-on-roles-and-data) |
+| `set_station_role` | put a station on an add-on role | [Add-ons: roles and data](API-Add-on-roles-and-data) |
+| `set_team_config` | set a team value | [Configuring](API-Configuring) |
+| `show_recipe_notice` | show the "recipes changed" notice | [Windows and helpers](API-Windows-and-helpers) |
+| `station_count` | number of stations | [Queries](API-Queries) |
+| `tag_blueprint` | write UTL settings into a blueprint | [Configuring](API-Configuring) |
+| `train_transfer_started` / `train_transfer_finished` | a train moves (older form of `begin`/`end_train_change`) | [Add-ons: rebuilding trains](API-Add-on-rebuilding-trains) |
+| `unlink_networks` | unlink networks | [Configuring](API-Configuring) |
 
 > [!NOTE]
-> The interface grows with new versions. The source is on
-> [GitHub](https://github.com/Marcel1853/UTLogistics) in `scripts/api/remote.lua`.
+> The source is on [GitHub](https://github.com/Marcel1853/UTLogistics) in `scripts/api/`
+> (`remote.lua`, `remote-more.lua`, `remote-addons.lua`).

@@ -1,0 +1,108 @@
+🇬🇧 [English version](API-Add-on-trips) · ⬅ [Für Mod-Autoren](Für-Mod-Autoren)
+
+# Add-ons: Fahrten
+
+> [!NOTE]
+> Neu in 0.0.16.
+
+Ein Add-on kann Züge selbst losschicken (Aufträge), normale UTL-Lieferungen anstoßen, Halte in
+laufende Lieferungen einfügen und bei der Zugwahl mitreden. **Geplant wird im Add-on** – UTL schreibt
+die Halte in den Fahrplan und meldet, was passiert.
+
+## Aufträge
+
+Ein Auftrag hat **nichts mit Waren zu tun**: Er ist eine Liste von Halten mit beliebigen
+Wartebedingungen – zum Abstellgleis, in die Werkstatt, zum Umbau-Bahnhof, eine Rundfahrt …
+
+| Funktion | Wirkung |
+|---|---|
+| `send_job(train_id, mod, stops)` | Zug über eigene Halte schicken. Liefert die Auftrags-ID oder `nil` und einen Grund: `"unknown-train"`, `"bad-mod"`, `"busy"` (hat eine Lieferung oder einen Auftrag), `"held-by-other"`, `"no-stops"`, `"bad-target"` (dazu die Nummer des Halts), `"no-schedule"`. |
+| `cancel_job(id)` | Auftrag abbrechen; seine Halte verschwinden, der Zug fährt mit seinem Fahrplan weiter. Liefert `true`, wenn es ihn gab. |
+| `get_job(id)` | `{ id, mod, train_id, stops (Anzahl), started (Tick) }` oder `nil` |
+
+Jeder Eintrag in `stops` ist eins davon, jeweils mit `wait` = Wartebedingungen (wie in `LuaSchedule`;
+ohne `wait` fährt der Zug durch):
+
+| Ziel | Bedeutung |
+|---|---|
+| `{ station = unit }` | eine UTL-Station |
+| `{ stop = Haltestelle }` | irgendeine Haltestelle (`LuaEntity` oder ihre `unit_number`) – auch eine ohne UTL |
+| `{ rail = Gleis, rail_direction = … }` | ein Gleisstück (Standard-Richtung `defines.rail_direction.front`) |
+
+```lua
+local job = remote.call("utl", "send_job", train_id, "meine-mod", {
+  { station = abstellgleis, wait = { { type = "time", ticks = 600 } } },
+  { stop = werkstatt, wait = { { type = "inactivity", ticks = 300 } } },
+})
+```
+
+**Ablauf:**
+1. UTL entfernt alte temporäre UTL-Halte (z. B. den Wegpunkt ins Depot), schreibt die Halte des
+   Auftrags hinter den aktuellen Halt und schickt den Zug los (Handbetrieb wird ausgeschaltet).
+2. Während des Auftrags ist der Zug **festgehalten**: kein Dispatcher, keine Anschlussfahrt, kein
+   Tanken, kein Abbruch ([Züge festhalten](API-Add-on-Züge-umbauen#züge-festhalten)).
+3. An UTL-Stationen kommen [`on_train_arrived`/`on_train_departed`](API-Ereignisse#züge) mit `job_id`.
+4. Sind alle Halte abgefahren, kommt [`on_job_finished`](API-Ereignisse#züge); der Zug ist wieder frei
+   und fährt mit seinem eigenen Fahrplan weiter, in der Regel zurück ins Depot.
+
+Wird der Zug umgebaut, ohne dass das Add-on es [meldet](API-Add-on-Züge-umbauen#züge-umbauen), endet
+der Auftrag mit `reason = "rebuilt"`; verschwindet der Zug, mit `"train-lost"`.
+
+## Lieferungen anstoßen
+
+| Funktion | Wirkung |
+|---|---|
+| `create_delivery{ provider, requester, type, name, quality, amount, train }` | eine **normale** UTL-Lieferung anlegen – mit Reservierungen, Ladefilter, Statistik und Ereignissen wie jede andere. |
+
+- `provider`, `requester` = Stationen (unit); beide brauchen eine Haltestelle mit Gleis.
+- `type` = `"item"` (Standard) oder `"fluid"`, `quality` Standard `"normal"`, `amount` = Menge.
+- `train` = Zug-ID eines **freien UTL-Zugs**; ohne `train` nimmt UTL den nächsten freien Zug, der passt
+  (Netz, Länge, Laderaum, Treibstoff).
+- Mehr als der Zug fasst, wird nicht geladen.
+- Rückgabe: Lieferungs-ID oder `nil` und ein Grund: `"bad-spec"`, `"bad-station"`, `"not-enough"`
+  (Anbieter hat nicht so viel frei), `"no-train"`, `"unreachable"`, `"schedule"`.
+
+## Halte in Lieferungen einfügen
+
+| Funktion | Wirkung |
+|---|---|
+| `add_delivery_stop(delivery_id, spec)` | Halt in eine laufende Lieferung einfügen. Liefert `true` oder `false` und einen Grund (`"unknown-delivery"`, `"bad-position"`, `"bad-target"`, `"no-schedule"`, `"stop-not-found"`). |
+
+`spec` = Ziel wie bei Aufträgen (`station`, `stop` oder `rail`), `wait` = Wartebedingungen und
+`where`:
+
+| `where` | erlaubt, solange die Lieferung … |
+|---|---|
+| `"before_provider"` | noch zum Anbieter fährt |
+| `"after_provider"` (Standard) | zum Anbieter fährt oder dort lädt |
+| `"after_requester"` | noch nicht fertig ist |
+
+Eingefügte Halte zählen für den Ablauf der Lieferung nicht und verschwinden mit ihr, wenn sie
+abgebrochen wird. `get_delivery` zeigt ihre Anzahl in `extra_stops`.
+
+## Zugfilter
+
+| Funktion | Wirkung |
+|---|---|
+| `register_train_filter{ mod, interface, filter }` | bei der Zugwahl mitreden (in `on_init` und `on_configuration_changed` anmelden) |
+
+Nur wenn **Anbieter oder Abnehmer einer Fahrt eine [Add-on-Rolle](API-Add-on-Rollen-und-Daten)** haben,
+ruft UTL das auf – einmal je Vermittlung mit allen Kandidaten, beste zuerst, auch bei der
+Anschlussfahrt direkt nach einer Lieferung:
+
+```lua
+remote.add_interface("meine-mod", {
+  filter = function(train_ids, info)
+    -- info = { provider, requester, key, provider_role, requester_role }
+    local allowed = {}
+    for _, id in ipairs(train_ids) do
+      if passt(id, info) then allowed[#allowed + 1] = id end
+    end
+    return allowed   -- leere Liste = keiner; nil = alle wie vorher
+  end,
+})
+remote.call("utl", "register_train_filter", { mod = "meine-mod", interface = "meine-mod", filter = "filter" })
+```
+
+Die Reihenfolge der Rückgabe ist die Wunschreihenfolge. Lehnt der Filter alle ab, versucht UTL es
+beim nächsten Durchlauf wieder – den Filter also schnell halten ([Leistung](API-Leistung)).
