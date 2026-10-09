@@ -8,6 +8,11 @@ UTL bietet die Remote-Schnittstelle **`utl`** für andere Mods, Szenarien und di
 /c game.print(serpent.line(remote.call("utl", "get_station", 123)))
 ```
 
+> [!TIP]
+> Wer eine Mod **auf** UTL aufbauen will – eigene Bahnhofsrollen, eigene Fahrten, Züge umbauen,
+> Daten an Stationen, eigene Teile im Stationsfenster und im Manager –, findet das auf der Seite
+> [Add-on-Schnittstelle](Add-on-Schnittstelle) (ab 0.0.16).
+
 Stationen werden über die `unit_number` angesprochen – bei der UTL-Haltestelle die der Haltestelle,
 beim Kombinator die des **Kombinators**.
 
@@ -70,6 +75,9 @@ UTL meldet Lieferungen als Ereignisse. Die IDs holst du mit `get_event_ids()` �
 | `on_delivery_state_changed` | neuer Zustand: `loading`, `to_requester`, `unloading` (mit zweitem Anbieter auch wieder `to_provider`) |
 | `on_delivery_completed` | beim Abnehmer entladen und abgefahren |
 | `on_delivery_canceled` | abgebrochen; Feld `reason`: `"station-lost"`, `"manual"`, `"rebuilt"`, `"provider-empty"`, `"remote"` |
+
+Ereignisse zu Zügen (Ankunft, Abfahrt, frei im Depot, Umbau, Aufträge) stehen auf der Seite
+[Add-on-Schnittstelle](Add-on-Schnittstelle#ereignisse-für-züge).
 
 Die Daten haben dieselben Felder wie `get_delivery`, dazu `train` (der `LuaTrain`).
 

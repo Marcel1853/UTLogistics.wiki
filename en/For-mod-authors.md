@@ -8,6 +8,11 @@ UTL provides the remote interface **`utl`** for other mods, scenarios and the co
 /c game.print(serpent.line(remote.call("utl", "get_station", 123)))
 ```
 
+> [!TIP]
+> If you want to build a mod **on top of** UTL – own station roles, own trips, rebuilding trains,
+> data on stations, own parts in the station window and in the manager –, see the page
+> [Add-on API](Add-on-API) (from 0.0.16).
+
 Stations are addressed by their `unit_number` – for the UTL train stop the stop's, for the combinator
 the **combinator's**.
 
@@ -70,6 +75,9 @@ UTL reports deliveries as events. Get the IDs with `get_event_ids()` – registe
 | `on_delivery_state_changed` | new state: `loading`, `to_requester`, `unloading` (with a second provider also `to_provider` again) |
 | `on_delivery_completed` | unloaded at the requester and departed |
 | `on_delivery_canceled` | cancelled; field `reason`: `"station-lost"`, `"manual"`, `"rebuilt"`, `"provider-empty"`, `"remote"` |
+
+Events for trains (arrival, departure, free in the depot, rebuilt, jobs) are on the page
+[Add-on API](Add-on-API#train-events).
 
 The data has the same fields as `get_delivery`, plus `train` (the `LuaTrain`).
 

@@ -17,6 +17,7 @@
 - [Scenarios and tips](Scenarios-and-tips)
 - [FAQ and troubleshooting](FAQ-and-troubleshooting)
 - [For mod authors](For-mod-authors)
+  - [Add-on API](Add-on-API)
 
 **🇩🇪 Deutsch**
 - [Schnellstart](Schnellstart)
@@ -35,3 +36,4 @@
 - [Szenarien und Tipps](Szenarien-und-Tipps)
 - [Häufige Fragen und Fehlersuche](Häufige-Fragen-und-Fehlersuche)
 - [Für Mod-Autoren](Für-Mod-Autoren)
+  - [Add-on-Schnittstelle](Add-on-Schnittstelle)
