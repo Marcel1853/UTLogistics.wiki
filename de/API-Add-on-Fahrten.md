@@ -16,7 +16,7 @@ Wartebedingungen – zum Abstellgleis, in die Werkstatt, zum Umbau-Bahnhof, eine
 
 | Funktion | Wirkung |
 |---|---|
-| `send_job(train_id, mod, stops)` | Zug über eigene Halte schicken. Liefert die Auftrags-ID oder `nil` und einen Grund: `"unknown-train"`, `"bad-mod"`, `"busy"` (hat eine Lieferung oder einen Auftrag), `"held-by-other"`, `"no-stops"`, `"bad-target"` (dazu die Nummer des Halts), `"no-schedule"`. |
+| `send_job(train_id, mod, stops)` | Zug über eigene Halte schicken. Liefert die Auftrags-ID oder `nil` und einen Grund: `"unknown-train"`, `"bad-mod"`, `"busy"` (hat eine Lieferung oder einen Auftrag), `"held-by-other"`, `"no-stops"`, `"bad-target"` bzw. `"station-full"` (jeweils dazu die Nummer des Halts), `"no-schedule"`. |
 | `cancel_job(id)` | Auftrag abbrechen; seine Halte verschwinden, der Zug fährt mit seinem Fahrplan weiter. Liefert `true`, wenn es ihn gab. |
 | `get_job(id)` | `{ id, mod, train_id, stops (Anzahl), started (Tick) }` oder `nil` |
 
@@ -28,6 +28,13 @@ ohne `wait` fährt der Zug durch):
 | `{ station = unit }` | eine UTL-Station |
 | `{ stop = Haltestelle }` | irgendeine Haltestelle (`LuaEntity` oder ihre `unit_number`) – auch eine ohne UTL |
 | `{ rail = Gleis, rail_direction = … }` | ein Gleisstück (Standard-Richtung `defines.rail_direction.front`) |
+
+**Zuglimit:** Ist eine Ziel-Haltestelle voll (Zuglimit der Haltestelle oder „max. Züge“ der UTL-Station),
+lehnt `send_job` mit `"station-full"` und der Nummer des Halts ab – wie UTL es bei Lieferungen auch
+prüft. Mit `ignore_limit = true` an einem Halt wird das übergangen. UTL fährt Haltestellen über einen
+Wegpunkt davor an und merkt die Fahrt vor, damit andere Züge die Haltestelle als belegt zählen. Wird
+das Zuglimit erst gesetzt, wenn der Zug schon unterwegs ist, fährt er bis vor die Haltestelle und
+wartet dort – das fängt das Add-on selbst ab (z. B. mit `cancel_job`).
 
 ```lua
 local job = remote.call("utl", "send_job", train_id, "meine-mod", {

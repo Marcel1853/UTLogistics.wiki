@@ -16,7 +16,7 @@ siding, to the workshop, to the rebuild station, a round trip …
 
 | Function | Effect |
 |---|---|
-| `send_job(train_id, mod, stops)` | Send a train over own stops. Returns the job id or `nil` and a reason: `"unknown-train"`, `"bad-mod"`, `"busy"` (has a delivery or a job), `"held-by-other"`, `"no-stops"`, `"bad-target"` (plus the number of the stop), `"no-schedule"`. |
+| `send_job(train_id, mod, stops)` | Send a train over own stops. Returns the job id or `nil` and a reason: `"unknown-train"`, `"bad-mod"`, `"busy"` (has a delivery or a job), `"held-by-other"`, `"no-stops"`, `"bad-target"` or `"station-full"` (each plus the number of the stop), `"no-schedule"`. |
 | `cancel_job(id)` | Cancel a job; its stops disappear, the train carries on with its schedule. Returns `true` if it existed. |
 | `get_job(id)` | `{ id, mod, train_id, stops (count), started (tick) }` or `nil` |
 
@@ -28,6 +28,13 @@ without `wait` the train passes through):
 | `{ station = unit }` | a UTL station |
 | `{ stop = train_stop }` | any train stop (`LuaEntity` or its `unit_number`) – also one without UTL |
 | `{ rail = rail, rail_direction = … }` | a piece of rail (default direction `defines.rail_direction.front`) |
+
+**Train limit:** if a target train stop is full (the stop's train limit or "max trains" of the UTL
+station), `send_job` rejects with `"station-full"` and the number of the stop – just as UTL checks for
+deliveries. `ignore_limit = true` on a stop skips this. UTL drives to train stops via a waypoint in front
+of them and reserves the trip, so other trains count the stop as taken. If the train limit is set only
+after the train is on its way, it drives up to the stop and waits there – the add-on handles that itself
+(e.g. with `cancel_job`).
 
 ```lua
 local job = remote.call("utl", "send_job", train_id, "my-mod", {
