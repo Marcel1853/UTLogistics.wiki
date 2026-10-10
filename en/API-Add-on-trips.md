@@ -16,7 +16,7 @@ siding, to the workshop, to the rebuild station, a round trip …
 
 | Function | Effect |
 |---|---|
-| `send_job(train_id, mod, stops)` | Send a train over own stops. Returns the job id or `nil` and a reason: `"unknown-train"`, `"bad-mod"`, `"busy"` (has a delivery or a job), `"held-by-other"`, `"no-stops"`, `"bad-target"` or `"station-full"` (each plus the number of the stop), `"no-schedule"`. |
+| `send_job(train_id, mod, stops)` | Send a train over own stops. Returns the job id or `nil` and a reason: `"unknown-train"`, `"bad-mod"`, `"busy"` (has a delivery or a job), `"held-by-other"`, `"owned-by-other"`, `"no-stops"`, `"bad-target"`, `"station-full"` or `"unreachable"` (each plus the number of the stop), `"no-schedule"`. |
 | `cancel_job(id)` | Cancel a job; its stops disappear, the train carries on with its schedule. Returns `true` if it existed. |
 | `get_job(id)` | `{ id, mod, train_id, stops (count), started (tick) }` or `nil` |
 
@@ -34,6 +34,16 @@ Without `rail_direction` UTL takes the direction in which the train reaches the 
 finding. All of this is optional: for stations and train stops UTL sets the waypoint in front of them by
 itself – an add-on only needs own waypoints if it wants to set the route more precisely (e.g. over a
 certain track).
+
+**Several add-ons:** a train belongs to the add-on that holds it (also during a job) or in whose depot
+it stands free (`own_trains`). Other add-ons do not get it: `send_job` rejects with `"held-by-other"` or
+`"owned-by-other"`, `hold_train` returns `false`. Free UTL trains may be taken by any add-on – they leave
+UTL's depot pool until the job is done.
+
+**Separate rail networks:** UTL checks by path finding that the first stop is reachable from the train
+and every further one from the previous stop (the train may reverse at a stop). Otherwise `"unreachable"`
+with the number of the stop. `skip_path_check = true` on a stop skips the check. Path finding takes some
+time – it only runs when a job is created.
 
 **Train limit:** if a target train stop is full (the stop's train limit or "max trains" of the UTL
 station), `send_job` rejects with `"station-full"` and the number of the stop – just as UTL checks for
@@ -98,7 +108,7 @@ schedule.add_interrupt({ name = "Workshop", conditions = { { type = "fuel_item_c
 
 | Function | Effect |
 |---|---|
-| `add_delivery_stop(delivery_id, spec)` | Insert a stop into a running delivery. Returns `true` or `false` and a reason (`"unknown-delivery"`, `"bad-position"`, `"bad-target"`, `"no-schedule"`, `"stop-not-found"`). |
+| `add_delivery_stop(delivery_id, spec)` | Insert a stop into a running delivery. Returns `true` or `false` and a reason (`"unknown-delivery"`, `"bad-position"`, `"bad-target"`, `"unreachable"`, `"no-schedule"`, `"stop-not-found"`). |
 
 `spec` = target as for jobs (`station`, `stop` or `rail`), `wait` = wait conditions and `where`:
 

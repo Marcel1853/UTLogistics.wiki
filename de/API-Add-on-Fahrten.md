@@ -16,7 +16,7 @@ Wartebedingungen – zum Abstellgleis, in die Werkstatt, zum Umbau-Bahnhof, eine
 
 | Funktion | Wirkung |
 |---|---|
-| `send_job(train_id, mod, stops)` | Zug über eigene Halte schicken. Liefert die Auftrags-ID oder `nil` und einen Grund: `"unknown-train"`, `"bad-mod"`, `"busy"` (hat eine Lieferung oder einen Auftrag), `"held-by-other"`, `"no-stops"`, `"bad-target"` bzw. `"station-full"` (jeweils dazu die Nummer des Halts), `"no-schedule"`. |
+| `send_job(train_id, mod, stops)` | Zug über eigene Halte schicken. Liefert die Auftrags-ID oder `nil` und einen Grund: `"unknown-train"`, `"bad-mod"`, `"busy"` (hat eine Lieferung oder einen Auftrag), `"held-by-other"`, `"owned-by-other"`, `"no-stops"`, `"bad-target"`, `"station-full"` bzw. `"unreachable"` (jeweils dazu die Nummer des Halts), `"no-schedule"`. |
 | `cancel_job(id)` | Auftrag abbrechen; seine Halte verschwinden, der Zug fährt mit seinem Fahrplan weiter. Liefert `true`, wenn es ihn gab. |
 | `get_job(id)` | `{ id, mod, train_id, stops (Anzahl), started (Tick) }` oder `nil` |
 
@@ -33,6 +33,16 @@ ohne `wait` fährt der Zug durch):
 Ohne `rail_direction` nimmt UTL die Richtung, in der der Zug das Gleis laut Pfadsuche erreicht. Alles
 davon ist freiwillig: Bei Stationen und Haltestellen setzt UTL den Wegpunkt davor selbst – eigene
 Wegpunkte braucht ein Add-on nur, wenn es den Weg genauer vorgeben will (z. B. über ein bestimmtes Gleis).
+
+**Mehrere Add-ons:** Ein Zug gehört dem Add-on, das ihn festhält (auch während eines Auftrags) oder in
+dessen Depot er frei steht (`own_trains`). Andere Add-ons bekommen ihn nicht: `send_job` lehnt mit
+`"held-by-other"` bzw. `"owned-by-other"` ab, `hold_train` liefert `false`. Freie UTL-Züge darf jedes
+Add-on nehmen – sie verlassen damit UTLs Depot-Pool, bis der Auftrag fertig ist.
+
+**Getrennte Gleisnetze:** UTL prüft per Pfadsuche, ob der erste Halt vom Zug aus und jeder weitere vom
+vorigen aus erreichbar ist (an einem Halt darf der Zug dabei wenden). Sonst `"unreachable"` mit der
+Nummer des Halts. Mit `skip_path_check = true` an einem Halt entfällt die Prüfung. Die Pfadsuche kostet
+etwas Zeit – sie läuft nur beim Anlegen eines Auftrags.
 
 **Zuglimit:** Ist eine Ziel-Haltestelle voll (Zuglimit der Haltestelle oder „max. Züge“ der UTL-Station),
 lehnt `send_job` mit `"station-full"` und der Nummer des Halts ab – wie UTL es bei Lieferungen auch
@@ -97,7 +107,7 @@ schedule.add_interrupt({ name = "Werkstatt", conditions = { { type = "fuel_item_
 
 | Funktion | Wirkung |
 |---|---|
-| `add_delivery_stop(delivery_id, spec)` | Halt in eine laufende Lieferung einfügen. Liefert `true` oder `false` und einen Grund (`"unknown-delivery"`, `"bad-position"`, `"bad-target"`, `"no-schedule"`, `"stop-not-found"`). |
+| `add_delivery_stop(delivery_id, spec)` | Halt in eine laufende Lieferung einfügen. Liefert `true` oder `false` und einen Grund (`"unknown-delivery"`, `"bad-position"`, `"bad-target"`, `"unreachable"`, `"no-schedule"`, `"stop-not-found"`). |
 
 `spec` = Ziel wie bei Aufträgen (`station`, `stop` oder `rail`), `wait` = Wartebedingungen und
 `where`:

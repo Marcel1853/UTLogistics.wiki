@@ -43,7 +43,7 @@ If `end_train_change` is never called, UTL forgets the announcement after 10 min
 
 | Function | Effect |
 |---|---|
-| `hold_train(train_id, mod)` | Hold a train: no dispatcher, no chained delivery, no refuelling, no cleanup, no cancelling – not even in manual mode, no "stuck" alert. A running delivery stays. Returns `false` if another mod already holds it. |
+| `hold_train(train_id, mod)` | Hold a train: no dispatcher, no chained delivery, no refuelling, no cleanup, no cancelling – not even in manual mode, no "stuck" alert. A running delivery stays. Returns `false` if another mod already holds it or it stands free in another add-on's depot. |
 | `release_train(train_id)` | release it again. Standing in a depot without a delivery, it is free right away; otherwise it carries on with its schedule. |
 | `is_held(train_id)` | name of the mod holding it, or `nil` (also in `get_train` as `held_by`) |
 | `remeasure_train(train_id)` | measure the cargo space of a **free** train again when the add-on rebuilt it in the depot without the train id changing. Returns `true` if UTL knows the train as free. |

@@ -43,7 +43,7 @@ Wird `end_train_change` nie aufgerufen, vergisst UTL die Meldung nach 10 Minuten
 
 | Funktion | Wirkung |
 |---|---|
-| `hold_train(train_id, mod)` | Zug festhalten: kein Dispatcher, keine Anschlussfahrt, kein Tanken, kein Aufräumen, kein Abbruch – auch nicht im Handbetrieb, keine Warnung „steckt fest“. Eine laufende Lieferung bleibt bestehen. Liefert `false`, wenn ein anderer Mod ihn schon hält. |
+| `hold_train(train_id, mod)` | Zug festhalten: kein Dispatcher, keine Anschlussfahrt, kein Tanken, kein Aufräumen, kein Abbruch – auch nicht im Handbetrieb, keine Warnung „steckt fest“. Eine laufende Lieferung bleibt bestehen. Liefert `false`, wenn ein anderer Mod ihn schon hält oder er frei im Depot eines anderen Add-ons steht. |
 | `release_train(train_id)` | wieder freigeben. Steht er ohne Lieferung in einem Depot, ist er sofort wieder frei; sonst fährt er nach seinem Fahrplan weiter. |
 | `is_held(train_id)` | Name des Mods, der ihn hält, oder `nil` (auch in `get_train` als `held_by`) |
 | `remeasure_train(train_id)` | Laderaum eines **freien** Zugs neu messen, wenn das Add-on ihn im Depot umgebaut hat, ohne dass sich die Zug-ID geändert hat. Liefert `true`, wenn UTL den Zug als frei kennt. |
