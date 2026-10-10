@@ -27,7 +27,13 @@ without `wait` the train passes through):
 |---|---|
 | `{ station = unit }` | a UTL station |
 | `{ stop = train_stop }` | any train stop (`LuaEntity` or its `unit_number`) – also one without UTL |
-| `{ rail = rail, rail_direction = … }` | a piece of rail (default direction `defines.rail_direction.front`) |
+| `{ rail = rail, rail_direction = … }` | a piece of rail |
+| `{ position = { x, y }, surface = … }` | a waypoint by position: UTL looks for the rail there (radius 2 tiles; surface defaults to the train's) |
+
+Without `rail_direction` UTL takes the direction in which the train reaches the rail according to path
+finding. All of this is optional: for stations and train stops UTL sets the waypoint in front of them by
+itself – an add-on only needs own waypoints if it wants to set the route more precisely (e.g. over a
+certain track).
 
 **Train limit:** if a target train stop is full (the stop's train limit or "max trains" of the UTL
 station), `send_job` rejects with `"station-full"` and the number of the stop – just as UTL checks for
@@ -68,6 +74,25 @@ the job ends with `reason = "rebuilt"`; if the train disappears, with `"train-lo
 - More than the train holds is not loaded.
 - Returns the delivery id or `nil` and a reason: `"bad-spec"`, `"bad-station"`, `"not-enough"`
   (the provider does not have that much free), `"no-train"`, `"unreachable"`, `"schedule"`.
+
+## Own schedule entries
+
+An add-on may also change its trains' schedules itself:
+
+- **Permanent stops, train groups and interrupts** are never touched by UTL – it only works with
+  temporary entries after the current stop.
+- **Own temporary entries** (added past UTL with `LuaSchedule.add_record`) stay when UTL cleans up
+  (cancelling, a new job, a rebuild): UTL remembers which temporary entries it wrote itself and only
+  removes those.
+
+```lua
+-- interrupt "low on fuel → workshop" – UTL leaves it alone
+local schedule = train.get_schedule()
+schedule.add_interrupt({ name = "Workshop", conditions = { { type = "fuel_item_count_any", condition = {
+  first_signal = { type = "item", name = "coal" },
+  comparator = "<", constant = 5 } } }, targets = { { station = "Workshop",
+  wait_conditions = { { type = "time", ticks = 600 } } } }, inside_interrupt = false })
+```
 
 ## Inserting stops into deliveries
 

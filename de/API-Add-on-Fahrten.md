@@ -27,7 +27,12 @@ ohne `wait` fährt der Zug durch):
 |---|---|
 | `{ station = unit }` | eine UTL-Station |
 | `{ stop = Haltestelle }` | irgendeine Haltestelle (`LuaEntity` oder ihre `unit_number`) – auch eine ohne UTL |
-| `{ rail = Gleis, rail_direction = … }` | ein Gleisstück (Standard-Richtung `defines.rail_direction.front`) |
+| `{ rail = Gleis, rail_direction = … }` | ein Gleisstück |
+| `{ position = { x, y }, surface = … }` | ein Wegpunkt per Position: UTL sucht das Gleis dort (Umkreis 2 Felder; Oberfläche Standard: die des Zugs) |
+
+Ohne `rail_direction` nimmt UTL die Richtung, in der der Zug das Gleis laut Pfadsuche erreicht. Alles
+davon ist freiwillig: Bei Stationen und Haltestellen setzt UTL den Wegpunkt davor selbst – eigene
+Wegpunkte braucht ein Add-on nur, wenn es den Weg genauer vorgeben will (z. B. über ein bestimmtes Gleis).
 
 **Zuglimit:** Ist eine Ziel-Haltestelle voll (Zuglimit der Haltestelle oder „max. Züge“ der UTL-Station),
 lehnt `send_job` mit `"station-full"` und der Nummer des Halts ab – wie UTL es bei Lieferungen auch
@@ -68,6 +73,25 @@ der Auftrag mit `reason = "rebuilt"`; verschwindet der Zug, mit `"train-lost"`.
 - Mehr als der Zug fasst, wird nicht geladen.
 - Rückgabe: Lieferungs-ID oder `nil` und ein Grund: `"bad-spec"`, `"bad-station"`, `"not-enough"`
   (Anbieter hat nicht so viel frei), `"no-train"`, `"unreachable"`, `"schedule"`.
+
+## Eigene Fahrplan-Einträge
+
+Ein Add-on darf den Fahrplan seiner Züge auch selbst ändern:
+
+- **Feste Halte, Zuggruppen und Unterbrechungen** fasst UTL nie an – es arbeitet nur mit temporären
+  Einträgen hinter dem aktuellen Halt.
+- **Eigene temporäre Einträge** (an UTL vorbei mit `LuaSchedule.add_record`) bleiben stehen, wenn UTL
+  aufräumt (Abbruch, neuer Auftrag, Umbau): UTL merkt sich, welche temporären Einträge es selbst geschrieben
+  hat, und löscht nur diese.
+
+```lua
+-- Unterbrechung „bei wenig Treibstoff zur Werkstatt“ – UTL lässt sie in Ruhe
+local schedule = train.get_schedule()
+schedule.add_interrupt({ name = "Werkstatt", conditions = { { type = "fuel_item_count_any", condition = {
+  first_signal = { type = "item", name = "coal" },
+  comparator = "<", constant = 5 } } }, targets = { { station = "Werkstatt",
+  wait_conditions = { { type = "time", ticks = 600 } } } }, inside_interrupt = false })
+```
 
 ## Halte in Lieferungen einfügen
 
