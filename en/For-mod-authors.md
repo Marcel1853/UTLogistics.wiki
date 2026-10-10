@@ -16,7 +16,7 @@ station roles, own trips, rebuilding trains, own parts in the windows).
 |---|---|
 | [Queries](API-Queries) | stations, deliveries, trains, networks, statistics, alerts |
 | [Configuring](API-Configuring) | stations and requests, network links, team and map values, blueprints, cancelling a delivery |
-| [Events](API-Events) | all events: deliveries, arrival and departure, free trains, rebuilds, jobs |
+| [Events](API-Events) | all events: deliveries, arrival and departure, free trains, rebuilds, jobs, stations, alerts |
 | [Windows and helpers](API-Windows-and-helpers) | opening and closing UTL windows, timing, Cargo Ships blueprints |
 | [Add-ons: roles and data](API-Add-on-roles-and-data) | registering, own station roles, own depot, data per station |
 | [Add-ons: trips](API-Add-on-trips) | jobs over own stops, starting and extending deliveries, train filter |

@@ -14,6 +14,9 @@ for its own performance** – here is when UTL calls something and what gets exp
 | `on_train_idle` | when a train stands free in a depot | once per depot visit |
 | `on_train_rebuilt` | when a train UTL knows is rebuilt | rarely |
 | `on_job_finished` | at the end of a job | once per job |
+| station events | when a station is built, removed or changed | rarely |
+| `on_alert` | on every UTL alert (with its repeat lock) | rarely |
+| `on_request_unserved` | when a requester waits too long without a train | at most once per minute per request |
 | train filter | only for trips from/to an add-on role, once per dispatch attempt | if no train is found, again every few seconds |
 | section in the station window | when the window is opened or rebuilt | rarely |
 | manager tab | when the tab is selected or ⟲ | rarely |

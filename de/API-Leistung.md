@@ -14,6 +14,9 @@ der eigenen Mod ist die Mod selbst zuständig** – hier steht, wann UTL etwas a
 | `on_train_idle` | wenn ein Zug frei im Depot steht | je Depotbesuch einmal |
 | `on_train_rebuilt` | wenn ein Zug, den UTL kennt, umgebaut wird | selten |
 | `on_job_finished` | am Ende eines Auftrags | je Auftrag einmal |
+| Stations-Ereignisse | beim Bauen, Abreißen, Ändern einer Station | selten |
+| `on_alert` | bei jeder UTL-Warnung (mit deren Wiederholsperre) | selten |
+| `on_request_unserved` | wenn ein Abnehmer zu lange ohne Zug wartet | je Anfrage höchstens einmal pro Minute |
 | Zugfilter | nur bei Fahrten von/zu einer Add-on-Rolle, einmal je Vermittlungsversuch | findet sich kein Zug, alle paar Sekunden erneut |
 | Abschnitt im Stationsfenster | beim Öffnen oder Neuaufbau des Fensters | selten |
 | Reiter im Manager | beim Wählen des Reiters oder ⟲ | selten |

@@ -46,3 +46,18 @@ Die Daten haben dieselben Felder wie `get_delivery` ([Abfragen](API-Abfragen#lie
 | `on_job_finished` | Auftrag eines Add-ons fertig oder abgebrochen | `job_id`, `mod`, `train`, `train_id`, `canceled`, `reason` (`"remote"`, `"rebuilt"`, `"train-lost"`, `"mod-removed"`) |
 
 Ankunft und Abfahrt kommen nur an **UTL-Stationen**, an fremden Haltestellen nicht.
+
+## Stationen, Warnungen, Anfragen
+
+> [!NOTE]
+> Neu in 0.0.16.
+
+| Ereignis | Wann | Felder |
+|---|---|---|
+| `on_station_created` | UTL-Station gebaut (auch aus Blaupausen) | `station` (unit), `kind` (`"stop"` oder `"combinator"`), `stop`, `stop_name`, `network`, `mode`, `roles`, `addon_role` |
+| `on_station_changed` | Einstellungen einer Station geändert (Fenster, Kopieren, Schnittstelle) | wie `on_station_created` |
+| `on_station_removed` | UTL-Station abgerissen | `station`, `kind` |
+| `on_alert` | UTL-Warnung (kein Zug, steckt fest, Restladung, kein Weg …) – genauso oft wie die Warnung selbst | `group`, `icon`, `entity`, `message` (LocalisedString), `key`, `force` (Name), `surface` (Index) |
+| `on_request_unserved` | ein Abnehmer wartet länger als die Karteneinstellung „Warnung „kein Zug“ nach (Minuten)“ und kein Zug ist frei bzw. passt – höchstens einmal je Minute und Anfrage | `station`, `key` (Ware), `network`, `since` (Tick), `reason` (`"no-free-train"` oder `"no-fitting-train"`), `provider` (unit oder `nil`) |
+
+`on_request_unserved` eignet sich z. B. für Mods, die dann einen Zug bauen oder ausleihen.

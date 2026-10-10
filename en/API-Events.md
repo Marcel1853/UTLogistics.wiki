@@ -45,3 +45,18 @@ The data has the same fields as `get_delivery` ([Queries](API-Queries#deliveries
 | `on_job_finished` | an add-on's job is done or cancelled | `job_id`, `mod`, `train`, `train_id`, `canceled`, `reason` (`"remote"`, `"rebuilt"`, `"train-lost"`, `"mod-removed"`) |
 
 Arrival and departure only come at **UTL stations**, not at other train stops.
+
+## Stations, alerts, requests
+
+> [!NOTE]
+> New in 0.0.16.
+
+| Event | When | Fields |
+|---|---|---|
+| `on_station_created` | a UTL station was built (also from blueprints) | `station` (unit), `kind` (`"stop"` or `"combinator"`), `stop`, `stop_name`, `network`, `mode`, `roles`, `addon_role` |
+| `on_station_changed` | a station's settings changed (window, copying, interface) | as `on_station_created` |
+| `on_station_removed` | a UTL station was removed | `station`, `kind` |
+| `on_alert` | a UTL alert (no train, stuck, leftover cargo, no path …) – exactly as often as the alert itself | `group`, `icon`, `entity`, `message` (LocalisedString), `key`, `force` (name), `surface` (index) |
+| `on_request_unserved` | a requester waits longer than the map setting “No train” alert after (minutes) and no train is free or fits – at most once per minute and request | `station`, `key` (good), `network`, `since` (tick), `reason` (`"no-free-train"` or `"no-fitting-train"`), `provider` (unit or `nil`) |
+
+`on_request_unserved` suits e.g. mods that build or lend a train then.

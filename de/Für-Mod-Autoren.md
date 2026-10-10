@@ -16,7 +16,7 @@ sich Daten abfragen, Stationen einstellen, Ereignisse empfangen – und ganze Mo
 |---|---|
 | [Abfragen](API-Abfragen) | Stationen, Lieferungen, Züge, Netze, Statistik, Warnungen |
 | [Einstellen](API-Einstellen) | Stationen und Anforderungen, Netzverbund, Team- und Kartenwerte, Blaupausen, Lieferung abbrechen |
-| [Ereignisse](API-Ereignisse) | alle Ereignisse: Lieferungen, Ankunft und Abfahrt, freie Züge, Umbau, Aufträge |
+| [Ereignisse](API-Ereignisse) | alle Ereignisse: Lieferungen, Ankunft und Abfahrt, freie Züge, Umbau, Aufträge, Stationen, Warnungen |
 | [Fenster und Hilfen](API-Fenster-und-Hilfen) | UTL-Fenster öffnen und schließen, Zeitmessung, Cargo-Ships-Blaupausen |
 | [Add-ons: Rollen und Daten](API-Add-on-Rollen-und-Daten) | anmelden, eigene Bahnhofsrollen, eigenes Depot, Daten je Station |
 | [Add-ons: Fahrten](API-Add-on-Fahrten) | Aufträge über eigene Halte, Lieferungen anstoßen und ergänzen, Zugfilter |
