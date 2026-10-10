@@ -18,7 +18,7 @@ station roles, own trips, rebuilding trains, own parts in the windows).
 | [Configuring](API-Configuring) | stations and requests, network links, team and map values, blueprints, cancelling a delivery |
 | [Events](API-Events) | all events: deliveries, arrival and departure, free trains, rebuilds, jobs, stations, alerts |
 | [Windows and helpers](API-Windows-and-helpers) | opening and closing UTL windows, timing, Cargo Ships blueprints |
-| [Add-ons: roles and data](API-Add-on-roles-and-data) | registering, own station roles, own depot, data per station |
+| [Add-ons: roles and data](API-Add-on-roles-and-data) | registering, own station roles, own depot, data per station, signals for network combinators |
 | [Add-ons: trips](API-Add-on-trips) | jobs over own stops, starting and extending deliveries, train filter |
 | [Add-ons: rebuilding trains](API-Add-on-rebuilding-trains) | coupling and uncoupling without cancelling, holding trains |
 | [Add-ons: windows](API-Add-on-windows) | own section in the station window, own tab in the manager |
@@ -72,6 +72,7 @@ station roles, own trips, rebuilding trains, own parts in the windows).
 | `get_idle_trains` | free trains | [Queries](API-Queries) |
 | `get_job` | one job | [Add-ons: trips](API-Add-on-trips) |
 | `get_network_star` | star of a network | [Queries](API-Queries) |
+| `get_network_signals` | extra signals of a network | [Add-ons: roles and data](API-Add-on-roles-and-data) |
 | `get_networks` | network names | [Queries](API-Queries) |
 | `get_readout` | network combinator | [Queries](API-Queries) |
 | `get_station` | one station | [Queries](API-Queries) |
@@ -99,6 +100,7 @@ station roles, own trips, rebuilding trains, own parts in the windows).
 | `send_job` | send a train over own stops | [Add-ons: trips](API-Add-on-trips) |
 | `set_elevator_network` | deliver via the space elevator | [Configuring](API-Configuring) |
 | `set_map_config` | set a map value | [Configuring](API-Configuring) |
+| `set_network_signals` | extra signals for network combinators | [Add-ons: roles and data](API-Add-on-roles-and-data) |
 | `set_request` | set a request slot | [Configuring](API-Configuring) |
 | `set_station_data` | an add-on's data on a station | [Add-ons: roles and data](API-Add-on-roles-and-data) |
 | `set_station_role` | put a station on an add-on role | [Add-ons: roles and data](API-Add-on-roles-and-data) |

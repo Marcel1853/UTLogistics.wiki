@@ -87,3 +87,20 @@ is also in `get_station(unit).config.ext[mod]`.
 remote.call("utl", "set_station_data", unit, "my-mod", "tracks", 3)
 local data = remote.call("utl", "get_station_data", unit, "my-mod")  -- { tracks = 3 }
 ```
+
+## Signals for network combinators
+
+| Function | Effect |
+|---|---|
+| `set_network_signals(surface_index, force, network, mod, signals)` | extra signals for all [network combinators](Network-combinator) of a network; `signals` = list `{ signal = SignalID, count = number }`, `nil` clears. Returns `true` or `false`. |
+| `get_network_signals(surface_index, force, network)` | all extra signals of a network per mod (copy) or `nil` |
+
+Every network combinator of the network – with "linked networks" also those of the star – outputs the
+signals in every mode on top. Signals of several add-ons add up. UTL only outputs stored values; the
+add-on sets them again when something changes on its side (not every tick).
+
+```lua
+-- trains in the workshop as signal "repair pack" in network "Ore"
+remote.call("utl", "set_network_signals", surface.index, "player", "Ore", "my-mod",
+  { { signal = { type = "item", name = "repair-pack" }, count = 3 } })
+```

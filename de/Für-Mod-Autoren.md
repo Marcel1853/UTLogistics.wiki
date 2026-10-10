@@ -18,7 +18,7 @@ sich Daten abfragen, Stationen einstellen, Ereignisse empfangen – und ganze Mo
 | [Einstellen](API-Einstellen) | Stationen und Anforderungen, Netzverbund, Team- und Kartenwerte, Blaupausen, Lieferung abbrechen |
 | [Ereignisse](API-Ereignisse) | alle Ereignisse: Lieferungen, Ankunft und Abfahrt, freie Züge, Umbau, Aufträge, Stationen, Warnungen |
 | [Fenster und Hilfen](API-Fenster-und-Hilfen) | UTL-Fenster öffnen und schließen, Zeitmessung, Cargo-Ships-Blaupausen |
-| [Add-ons: Rollen und Daten](API-Add-on-Rollen-und-Daten) | anmelden, eigene Bahnhofsrollen, eigenes Depot, Daten je Station |
+| [Add-ons: Rollen und Daten](API-Add-on-Rollen-und-Daten) | anmelden, eigene Bahnhofsrollen, eigenes Depot, Daten je Station, Signale für Netz-Kombinatoren |
 | [Add-ons: Fahrten](API-Add-on-Fahrten) | Aufträge über eigene Halte, Lieferungen anstoßen und ergänzen, Zugfilter |
 | [Add-ons: Züge umbauen](API-Add-on-Züge-umbauen) | an- und abkuppeln ohne Abbruch, Züge festhalten |
 | [Add-ons: Fenster](API-Add-on-Fenster) | eigener Abschnitt im Stationsfenster, eigener Reiter im Manager |
@@ -72,6 +72,7 @@ sich Daten abfragen, Stationen einstellen, Ereignisse empfangen – und ganze Mo
 | `get_idle_trains` | freie Züge | [Abfragen](API-Abfragen) |
 | `get_job` | ein Auftrag | [Add-ons: Fahrten](API-Add-on-Fahrten) |
 | `get_network_star` | Stern eines Netzes | [Abfragen](API-Abfragen) |
+| `get_network_signals` | zusätzliche Signale eines Netzes | [Add-ons: Rollen und Daten](API-Add-on-Rollen-und-Daten) |
 | `get_networks` | Netznamen | [Abfragen](API-Abfragen) |
 | `get_readout` | Netz-Kombinator | [Abfragen](API-Abfragen) |
 | `get_station` | eine Station | [Abfragen](API-Abfragen) |
@@ -99,6 +100,7 @@ sich Daten abfragen, Stationen einstellen, Ereignisse empfangen – und ganze Mo
 | `send_job` | Zug über eigene Halte schicken | [Add-ons: Fahrten](API-Add-on-Fahrten) |
 | `set_elevator_network` | über den Weltraumaufzug liefern | [Einstellen](API-Einstellen) |
 | `set_map_config` | Kartenwert setzen | [Einstellen](API-Einstellen) |
+| `set_network_signals` | zusätzliche Signale für Netz-Kombinatoren | [Add-ons: Rollen und Daten](API-Add-on-Rollen-und-Daten) |
 | `set_request` | Anforderungs-Slot setzen | [Einstellen](API-Einstellen) |
 | `set_station_data` | Daten eines Add-ons an einer Station | [Add-ons: Rollen und Daten](API-Add-on-Rollen-und-Daten) |
 | `set_station_role` | Station auf eine Add-on-Rolle setzen | [Add-ons: Rollen und Daten](API-Add-on-Rollen-und-Daten) |

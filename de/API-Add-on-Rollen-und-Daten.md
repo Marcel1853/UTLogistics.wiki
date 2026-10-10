@@ -87,3 +87,20 @@ mit. Sie stehen auch in `get_station(unit).config.ext[mod]`.
 remote.call("utl", "set_station_data", unit, "meine-mod", "gleise", 3)
 local data = remote.call("utl", "get_station_data", unit, "meine-mod")  -- { gleise = 3 }
 ```
+
+## Signale für Netz-Kombinatoren
+
+| Funktion | Wirkung |
+|---|---|
+| `set_network_signals(surface_index, force, netz, mod, signale)` | zusätzliche Signale für alle [Netz-Kombinatoren](Netz-Kombinator) eines Netzes; `signale` = Liste `{ signal = SignalID, count = Zahl }`, `nil` löscht. Liefert `true` oder `false`. |
+| `get_network_signals(surface_index, force, netz)` | alle zusätzlichen Signale eines Netzes je Mod (Kopie) oder `nil` |
+
+Jeder Netz-Kombinator des Netzes – mit „verbundene Netze“ auch die des Sterns – gibt die Signale in jedem
+Modus zusätzlich aus. Signale mehrerer Add-ons addieren sich. UTL gibt nur fest eingetragene Werte aus;
+das Add-on setzt sie neu, wenn sich bei ihm etwas ändert (nicht in jedem Tick).
+
+```lua
+-- Züge in der Werkstatt als Signal „Reparaturpaket“ im Netz „Erz“
+remote.call("utl", "set_network_signals", surface.index, "player", "Erz", "meine-mod",
+  { { signal = { type = "item", name = "repair-pack" }, count = 3 } })
+```
