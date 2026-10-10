@@ -3,7 +3,7 @@
 # Add-ons: Züge umbauen und festhalten
 
 > [!NOTE]
-> Neu in 0.0.16. `train_transfer_started`/`train_transfer_finished` gibt es seit 0.0.10.
+> Neu in der API-Beta (Pre-Release auf GitHub, noch nicht im Mod-Portal). `train_transfer_started`/`train_transfer_finished` gibt es seit 0.0.10.
 
 ## Züge umbauen
 

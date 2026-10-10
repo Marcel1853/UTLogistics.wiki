@@ -3,7 +3,7 @@
 # Add-ons: window and manager
 
 > [!NOTE]
-> New in 0.0.16.
+> New in the API beta (pre-release on GitHub, not on the mod portal yet).
 
 An add-on can have its own section in the **station window** and its own tab in the **UTL Manager**.
 UTL creates the space, the add-on builds the content.

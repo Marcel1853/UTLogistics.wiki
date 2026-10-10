@@ -18,7 +18,7 @@ local icons = data.raw["mod-data"]["utl-signal-icons"].data
 -- ein Symbol für beide Stile
 icons["utl-max-trains"] = { { icon = "__meine-mod__/graphics/max-trains.png", icon_size = 64 } }
 
--- je Stil ein eigenes (neu in 0.0.16); fehlt einer, bleibt dort UTLs Symbol
+-- je Stil ein eigenes (neu in der API-Beta); fehlt einer, bleibt dort UTLs Symbol
 icons["utl-loading"] = {
   classic = { { icon = "__meine-mod__/graphics/loading-classic.png", icon_size = 64 } },
   flat    = { { icon = "__meine-mod__/graphics/loading-flat.png", icon_size = 64 } },

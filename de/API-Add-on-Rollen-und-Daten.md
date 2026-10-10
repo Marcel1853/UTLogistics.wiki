@@ -3,7 +3,7 @@
 # Add-ons: Rollen und Daten
 
 > [!NOTE]
-> Neu in 0.0.16.
+> Neu in der API-Beta (Pre-Release auf GitHub, noch nicht im Mod-Portal).
 
 Ein **Add-on** ist eine Mod, die auf UTL aufbaut: eigene Bahnhofsrollen, eigene Fahrten, eigene Teile
 im Fenster. Beispiele: Rangieren und Kuppeln (Wagen bleiben in Ladebuchten, Rangierloks holen sie),
