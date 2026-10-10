@@ -31,6 +31,13 @@ Events without a listener are almost free. Nothing is called every tick.
   (fixed budget per run).
 - **Keep train filters fast:** only go through the list and look up your own stored data – no path
   finding, no searching for entities inside the filter.
+- **Path finding for jobs and inserted stops:** `send_job` and `add_delivery_stop` check by path finding
+  that the target is reachable; for a waypoint by position (without `rail_direction`) the same search also
+  finds the direction. On big maps a search can take a few milliseconds (measured: up to about 10 ms with
+  384 trains and 880 stations). To save it, give rail and direction directly and set
+  `skip_path_check = true` when the target is surely reachable.
+- **`get_station` for many stations** copies all settings every time – in a loop over hundreds of stations
+  rather get `get_stations` once and remember the values you need.
 - **Do not query lists on a timer:** `get_stations`, `get_idle_trains`, `get_deliveries` and the like
   go through all entries and return copies. Get them once and keep them up to date with the events.
 - **Windows:** fill them only when opening; refresh them yourself only while open, and only what changed.

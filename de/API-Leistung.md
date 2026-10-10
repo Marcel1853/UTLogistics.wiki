@@ -31,6 +31,13 @@ ohne Empfänger sind fast kostenlos. Es gibt keinen Aufruf in jedem Tick.
   Budget je Durchlauf).
 - **Zugfilter schnell halten:** nur die Liste durchgehen und eigene, gespeicherte Daten nachsehen –
   keine Pfadsuche, keine Suche nach Entities im Filter.
+- **Pfadsuchen bei Aufträgen und eingefügten Halten:** `send_job` und `add_delivery_stop` prüfen per
+  Pfadsuche, ob das Ziel erreichbar ist; bei einem Wegpunkt per Position (ohne `rail_direction`) bestimmt
+  dieselbe Suche auch die Richtung. Auf großen Karten kann eine Suche einige Millisekunden dauern
+  (gemessen: bis etwa 10 ms bei 384 Zügen und 880 Stationen). Wer das sparen will, gibt Gleis und Richtung
+  direkt an und setzt `skip_path_check = true`, wenn das Ziel sicher erreichbar ist.
+- **`get_station` für viele Stationen** kopiert jedes Mal alle Einstellungen – in einer Schleife über
+  hunderte Stationen lieber einmal `get_stations` holen und sich die nötigen Werte merken.
 - **Listen nicht im Takt abfragen:** `get_stations`, `get_idle_trains`, `get_deliveries` & Co. gehen
   durch alle Einträge und liefern Kopien. Einmal holen und dann mit den Ereignissen aktuell halten.
 - **Fenster** nur beim Öffnen befüllen; selbst auffrischen nur, solange es offen ist, und nur, was sich
