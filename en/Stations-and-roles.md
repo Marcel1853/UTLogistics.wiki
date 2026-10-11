@@ -147,3 +147,23 @@ in the station window.
 - **Current:** what the station provides (green) and needs (red) right now.
 - **In transit:** what is coming by train (blue) and what is reserved for trains, i.e. about to be
   picked up (yellow), plus the number of trains.
+
+## Status display at the station
+
+*New in 0.0.19.*
+
+Wire a normal **display panel** (red or green wire) directly to a UTL train stop or station combinator – the
+same wire as the chests is fine, the panel only reads. UTL takes it over and shows the state:
+
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-status-display.png" width="900" alt="Display panels at UTL stations: blue = train on its way, green = train stopped, cyan = train waiting in the depot, yellow = nothing going on, red = disabled">
+
+From left to right: **blue** = a train is on its way (here train #14), **green** = a train is stopped, **cyan** =
+a train waits in the depot (#20), **yellow** = nothing going on, **red** = train stop disabled. Above the panel
+you see the train and its number, for UTL deliveries also the goods.
+
+- The colors can be changed in the map settings (“Display: …”).
+- Panels with your own messages are left alone; remove the wire and UTL clears the panel again.
+- Optional: the startup setting “Colored train stop lamps” (off by default) colors the two small lamps on top of
+  UTL train stops the same way – best seen at night.
+- Without a panel at a station it costs nothing; with a panel at each of 880 stations the load test needed about
+  0.04 ms more per tick.

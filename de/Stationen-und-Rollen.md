@@ -150,3 +150,24 @@ sind dieselben wie im Stationsfenster.
 - **Aktuell:** was die Station gerade anbietet (grün) und braucht (rot).
 - **Unterwegs:** was per Zug kommt (blau) und was für Züge reserviert ist, also gleich abgeholt wird
   (gelb), dazu die Zahl der Züge.
+
+## Zustandsanzeige an der Station
+
+*Neu in 0.0.19.*
+
+Verbinde ein normales **Anzeigefeld** per Kabel (rot oder grün) direkt mit einer UTL-Haltestelle oder einem
+Stations-Kombinator – dasselbe Kabel wie für die Kisten geht auch, das Feld liest nur mit. UTL übernimmt es und
+zeigt den Zustand:
+
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-status-display.png" width="900" alt="Anzeigefelder an UTL-Stationen: blau = Zug kommt, grün = Zug steht da, türkis = Zug wartet im Depot, gelb = nichts los, rot = ausgeschaltet">
+
+Von links nach rechts: **blau** = ein Zug ist unterwegs hierher (hier Zug #14), **grün** = ein Zug steht da,
+**türkis** = ein Zug wartet im Depot (#20), **gelb** = nichts los, **rot** = Haltestelle ausgeschaltet. Über dem
+Feld stehen Zug und Nummer, bei UTL-Lieferungen auch die Ware.
+
+- Die Farben stellst du in den Karten-Einstellungen ein („Anzeige: …“).
+- Felder mit eigenen Nachrichten lässt UTL in Ruhe; Kabel ab, und UTL leert das Feld wieder.
+- Optional: Die Start-Einstellung „Farbige Haltestellen-Lampen“ (Standard aus) färbt die zwei kleinen Lampen oben
+  an UTL-Haltestellen genauso ein – am besten nachts zu sehen.
+- Ohne Feld an einer Station kostet es nichts; mit einem Feld an jedem von 880 Bahnhöfen brauchte der Lasttest
+  etwa 0,04 ms mehr pro Tick.
