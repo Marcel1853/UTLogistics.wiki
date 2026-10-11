@@ -62,4 +62,4 @@ Test-Werkzeuge für jede Factorio-Mod) – öffentlich: [factorio-modding-skill]
 
 License: [Apache 2.0](https://github.com/Marcel1853/UTLogistics/blob/main/LICENSE) – keep `LICENSE` and `NOTICE` and name the original when passing UTL on. · Lizenz: [Apache 2.0](https://github.com/Marcel1853/UTLogistics/blob/main/LICENSE) – bei Weitergabe `LICENSE` und `NOTICE` mitgeben und das Original nennen.
 
-This wiki describes version **0.0.18**. · Dieses Wiki beschreibt Version **0.0.18**.
+This wiki describes version **0.0.19**. · Dieses Wiki beschreibt Version **0.0.19**.
