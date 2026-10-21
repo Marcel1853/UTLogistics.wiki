@@ -38,7 +38,7 @@ sich Daten abfragen, Stationen einstellen, Ereignisse empfangen – und ganze Mo
 - Jede Funktion darf auch vor UTLs `on_init` aufgerufen werden (Szenario-Scripte starten zuerst).
 - **Stand der Schnittstelle:** `remote.call("utl", "api_version")` liefert eine Zahl, die steigt, wenn
   Funktionen oder Ereignisse dazukommen. Gibt es die Funktion nicht (`remote.interfaces.utl.api_version`
-  ist `nil`), hat UTL die Add-on-Schnittstelle noch nicht (vor der API-Beta).
+  ist `nil`), hat UTL die Add-on-Schnittstelle noch nicht (vor 0.0.20).
 
 > [!IMPORTANT]
 > Per Script gebaute Stationen mit **`raise_built = true`** setzen, sonst erfährt UTL nichts von

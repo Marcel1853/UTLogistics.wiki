@@ -34,7 +34,7 @@ The data has the same fields as `get_delivery` ([Queries](API-Queries#deliveries
 ## Trains
 
 > [!NOTE]
-> New in the API beta (pre-release on GitHub, not on the mod portal yet).
+> New in 0.0.20.
 
 | Event | When | Fields |
 |---|---|---|
@@ -49,7 +49,7 @@ Arrival and departure only come at **UTL stations**, not at other train stops.
 ## Stations, alerts, requests
 
 > [!NOTE]
-> New in the API beta (pre-release on GitHub, not on the mod portal yet).
+> New in 0.0.20.
 
 | Event | When | Fields |
 |---|---|---|

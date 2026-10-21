@@ -3,7 +3,7 @@
 # Add-ons: roles and data
 
 > [!NOTE]
-> New in the API beta (pre-release on GitHub, not on the mod portal yet).
+> New in 0.0.20.
 
 An **add-on** is a mod that builds on UTL: own station roles, own trips, own parts in the windows.
 Examples: shunting and coupling (wagons stay in loading bays, shunting locomotives fetch them), sidings

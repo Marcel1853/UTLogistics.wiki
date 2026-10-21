@@ -38,7 +38,7 @@ station roles, own trips, rebuilding trains, own parts in the windows).
 - Every function may also be called before UTL's `on_init` (scenario scripts start first).
 - **Interface level:** `remote.call("utl", "api_version")` returns a number that rises when functions
   or events are added. If the function does not exist (`remote.interfaces.utl.api_version` is `nil`),
-  UTL does not have the add-on interface yet (before the API beta).
+  UTL does not have the add-on interface yet (before 0.0.20).
 
 > [!IMPORTANT]
 > Build stations by script with **`raise_built = true`**, otherwise UTL does not learn about them.

@@ -3,7 +3,7 @@
 # Add-ons: Fahrten
 
 > [!NOTE]
-> Neu in der API-Beta (Pre-Release auf GitHub, noch nicht im Mod-Portal).
+> Neu in 0.0.20.
 
 Ein Add-on kann Züge selbst losschicken (Aufträge), normale UTL-Lieferungen anstoßen, Halte in
 laufende Lieferungen einfügen und bei der Zugwahl mitreden. **Geplant wird im Add-on** – UTL schreibt

@@ -3,7 +3,7 @@
 # Add-ons: Fenster und Manager
 
 > [!NOTE]
-> Neu in der API-Beta (Pre-Release auf GitHub, noch nicht im Mod-Portal).
+> Neu in 0.0.20.
 
 Ein Add-on kann im **Stationsfenster** einen eigenen Abschnitt und im **UTL-Manager** einen eigenen
 Reiter haben. UTL legt den Platz an, den Inhalt baut das Add-on.

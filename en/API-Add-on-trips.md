@@ -3,7 +3,7 @@
 # Add-ons: trips
 
 > [!NOTE]
-> New in the API beta (pre-release on GitHub, not on the mod portal yet).
+> New in 0.0.20.
 
 An add-on can send trains off itself (jobs), start normal UTL deliveries, insert stops into running
 deliveries and have a say in choosing the train. **The planning happens in the add-on** – UTL writes

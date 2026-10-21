@@ -35,7 +35,7 @@ Die Daten haben dieselben Felder wie `get_delivery` ([Abfragen](API-Abfragen#lie
 ## Züge
 
 > [!NOTE]
-> Neu in der API-Beta (Pre-Release auf GitHub, noch nicht im Mod-Portal).
+> Neu in 0.0.20.
 
 | Ereignis | Wann | Felder |
 |---|---|---|
@@ -50,7 +50,7 @@ Ankunft und Abfahrt kommen nur an **UTL-Stationen**, an fremden Haltestellen nic
 ## Stationen, Warnungen, Anfragen
 
 > [!NOTE]
-> Neu in der API-Beta (Pre-Release auf GitHub, noch nicht im Mod-Portal).
+> Neu in 0.0.20.
 
 | Ereignis | Wann | Felder |
 |---|---|---|

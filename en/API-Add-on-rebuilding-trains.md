@@ -3,7 +3,7 @@
 # Add-ons: rebuilding and holding trains
 
 > [!NOTE]
-> New in the API beta (pre-release on GitHub, not on the mod portal yet). `train_transfer_started`/`train_transfer_finished` exist since 0.0.10.
+> New in 0.0.20. `train_transfer_started`/`train_transfer_finished` exist since 0.0.10.
 
 ## Rebuilding trains
 
