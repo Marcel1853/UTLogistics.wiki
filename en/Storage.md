@@ -3,7 +3,7 @@
 # Storage (for advanced players)
 
 > [!NOTE]
-> New in 0.0.8. Needs the research **“UTL: Storage”** (after “UTL: Loading control”) and the map
+> Needs the research **“UTL: Storage”** (after “UTL: Loading control”) and the map
 > setting **“Allow storage stations”** (on by default).
 
 A **storage** is a station that takes in **and** gives out – a buffer close to the consumers. Instead

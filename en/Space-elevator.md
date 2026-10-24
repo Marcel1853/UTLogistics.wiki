@@ -3,7 +3,7 @@
 # Space elevator (Space Exploration)
 
 > [!NOTE]
-> New in 0.0.10. Only with the mod **Space Exploration**, which runs without Space Age. Without it,
+> Only with the mod **Space Exploration**, which runs without Space Age. Without it,
 > this part does not exist and the checkbox below stays hidden.
 
 UTL delivers through a finished **space elevator** between a planet and **its orbit** – in both

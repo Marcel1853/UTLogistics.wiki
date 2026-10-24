@@ -21,7 +21,7 @@ stop, chests to the input – done. As long as the output is not connected to a 
 
 ### Ports (Cargo Ships)
 
-Only with the [Cargo Ships](https://mods.factorio.com/mod/cargo-ships) mod, new in 0.0.9: ports
+Only with the [Cargo Ships](https://mods.factorio.com/mod/cargo-ships) mod: ports
 become UTL stations, and ships run deliveries like trains. The **UTL port** is unlocked by the
 research “Unified Train Logistics”; a normal port works with a station combinator next to it. Ports
 and train stops may share one network – UTL only sends a vehicle that can reach both provider and
@@ -164,6 +164,24 @@ you see the train and its number, for UTL deliveries also the goods.
 - The colors can be changed in the map settings (“Display: …”).
 - Panels with your own messages are left alone; remove the wire and UTL clears the panel again.
 - Optional: the startup setting “Colored train stop lamps” (off by default) colors the two small lamps on top of
-  UTL train stops the same way – best seen at night.
+  UTL train stops the same way – best seen at night. They sit where the vanilla train stop has them, so they go
+  with the Vanilla look.
 - Without a panel at a station it costs nothing; with a panel at each of 880 stations the load test needed about
   0.04 ms more per tick.
+
+
+## Train stop look
+
+*New in 0.0.21.*
+
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-stop-look.png" width="900" alt="The UTL look of the train stop in all four directions, on the right the order output (blue) and the depot output (green)">
+
+By default UTL train stops look like normal train stops. In the **startup settings** you can switch
+**“UTL train stop look”** to **UTL**: an own model with a lattice mast, a control cabinet with signal lamps and
+wire terminals, and braided cables into a cable duct next to the track.
+
+- The station color can still be chosen freely; the arm lies above the trains, they run underneath.
+- Red and green wires connect to the two terminals on the cabinet.
+- Needs a restart of the game; you can switch back to Vanilla at any time.
+- The order output and the depot output always have their own look: a small switch box, blue for the order
+  output and green for the depot output.

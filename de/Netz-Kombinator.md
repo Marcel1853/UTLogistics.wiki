@@ -3,7 +3,7 @@
 # Netz-Kombinator
 
 > [!NOTE]
-> Neu in 0.0.9. Braucht die Forschung **„UTL: Netz-Kombinator“** (nach „UTL: Ladesteuerung“, mit blauer Wissenschaft).
+> Braucht die Forschung **„UTL: Netz-Kombinator“** (nach „UTL: Ladesteuerung“, mit blauer Wissenschaft).
 
 Der **UTL-Netz-Kombinator** gibt den Zustand eines UTL-Netzes als Signale aus. Er steuert selbst
 nichts – was mit den Signalen passiert (Lampe, Anzeige, Frachtlandeplattform …), verdrahtest du.

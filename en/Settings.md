@@ -56,8 +56,10 @@ automatically.
 
 | Setting | Default | Effect |
 |---|---|---|
-| “Trains” tab | Automatic | **Automatic:** rails, elevated rails, signals, train stops, locomotives, wagons and train combinators – including other mods' – get their own tab in the crafting menu. If another mod already has its own train tab, the UTL items go there and UTL does not re-sort anything. **Always UTL tab:** UTL moves all train items into its tab. **Off:** nothing is re-sorted. Since 0.0.10; the former switch “Own tab” no longer counts. |
-| UTL signal style | Classic | **Classic:** the previous icons (vanilla picture with a small sign). **Flat:** own flat icons in the style of the vanilla signals. Only the look changes. Since 0.0.12. |
+| “Trains” tab | Automatic | **Automatic:** rails, elevated rails, signals, train stops, locomotives, wagons and train combinators – including other mods' – get their own tab in the crafting menu. If another mod already has its own train tab, the UTL items go there and UTL does not re-sort anything. **Always UTL tab:** UTL moves all train items into its tab. **Off:** nothing is re-sorted. The former switch “Own tab” no longer counts. |
+| UTL signal style | Classic | **Classic:** the previous icons (vanilla picture with a small sign). **Flat:** own flat icons in the style of the vanilla signals. Only the look changes. |
+| Colored train stop lamps | off | The two small lamps on top of UTL train stops light up in the color of the status display, see [Stations and roles](Stations-and-roles#status-display-at-the-station). They sit where the vanilla train stop has them, so they go with the Vanilla look. |
+| UTL train stop look | Vanilla | **Vanilla:** the graphics of the normal train stop. **UTL:** own model with lattice mast, control cabinet and cables, see [Stations and roles](Stations-and-roles#train-stop-look). The station color can still be chosen freely. |
 
 ## Loading values in the UTL Manager
 

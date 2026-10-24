@@ -21,7 +21,7 @@ ist, zeigt sein Fenster „Keine Haltestelle: Ausgang mit einer normalen Haltest
 
 ### Häfen (Cargo Ships)
 
-Nur mit der Mod [Cargo Ships](https://mods.factorio.com/mod/cargo-ships), neu in 0.0.9: Häfen
+Nur mit der Mod [Cargo Ships](https://mods.factorio.com/mod/cargo-ships): Häfen
 werden zu UTL-Stationen, Schiffe fahren Lieferungen wie Züge. Den **UTL-Hafen** schaltet die
 Forschung „Unified Train Logistics“ frei; ein normaler Hafen geht mit einem Stations-Kombinator
 daneben. Häfen und Haltestellen dürfen im selben Netz liegen – UTL schickt nur, wer Anbieter und
@@ -168,6 +168,24 @@ Feld stehen Zug und Nummer, bei UTL-Lieferungen auch die Ware.
 - Die Farben stellst du in den Karten-Einstellungen ein („Anzeige: …“).
 - Felder mit eigenen Nachrichten lässt UTL in Ruhe; Kabel ab, und UTL leert das Feld wieder.
 - Optional: Die Start-Einstellung „Farbige Haltestellen-Lampen“ (Standard aus) färbt die zwei kleinen Lampen oben
-  an UTL-Haltestellen genauso ein – am besten nachts zu sehen.
+  an UTL-Haltestellen genauso ein – am besten nachts zu sehen. Sie sitzen dort, wo die Vanilla-Haltestelle sie
+  hat, passen also zum Vanilla-Aussehen.
 - Ohne Feld an einer Station kostet es nichts; mit einem Feld an jedem von 880 Bahnhöfen brauchte der Lasttest
   etwa 0,04 ms mehr pro Tick.
+
+
+## Aussehen der Haltestelle
+
+*Neu in 0.0.21.*
+
+<img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-stop-look.png" width="900" alt="Das UTL-Aussehen der Haltestelle in allen vier Richtungen, rechts Auftrags-Ausgabe (blau) und Depot-Ausgabe (grün)">
+
+Standardmäßig sehen UTL-Haltestellen aus wie normale Haltestellen. In den **Start-Einstellungen** kannst du
+**„Aussehen der UTL-Haltestelle“** auf **UTL** stellen: ein eigenes Modell mit Gittermast, einem Steuerschrank
+mit Meldeleuchten und Anschlussklemmen und geflochtenen Kabeln in einen Kabelkanal neben dem Gleis.
+
+- Die Stationsfarbe ist weiter frei wählbar; der Ausleger liegt über den Zügen, sie fahren darunter durch.
+- Rote und grüne Kabel hängen an den zwei Klemmen auf dem Steuerschrank.
+- Braucht einen Neustart des Spiels; zurück auf Vanilla geht jederzeit.
+- Auftrags-Ausgabe und Depot-Ausgabe haben immer ein eigenes Aussehen: einen kleinen Schaltkasten, blau die
+  Auftrags-Ausgabe, grün die Depot-Ausgabe.

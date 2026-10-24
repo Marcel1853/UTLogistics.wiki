@@ -22,8 +22,7 @@ andere passt schlicht nicht hinein.
 
 - Standard: **an**. Abschaltbar je Station (Reiter „Werte“, Häkchen **„Nur den Auftrag laden“**)
   oder für die ganze Karte (Map-Einstellung „Nur den Auftrag laden (Wagenfilter)“).
-- Jeder Wagen bekommt Filter für die Waren des Auftrags (seit 0.0.12; vorher nur der erste Wagen,
-  Ware an den hinteren Wagen kam nicht in den Zug). Wie viel geladen wird, entscheidet die
+- Jeder Wagen bekommt Filter für die Waren des Auftrags. Wie viel geladen wird, entscheidet die
   Ladebedingung – laden alle Greifarme gleichzeitig, kann es am Ende etwas mehr sein als bestellt.
 - Wagen, an denen **du** selbst Filter gesetzt hast, fasst UTL nie an.
 - Nach der Lieferung gibt UTL die Slots wieder frei.
@@ -42,8 +41,9 @@ Auftrag über 1000 Kupfer → der Wagen nimmt nur Kupfer an, der Greifarm lädt 
 
 <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-station-output.png" width="40" height="40" alt="">
 
-Neben jeder Haltestelle steht eine kleine **Auftrags-Ausgabe**. UTL setzt und entfernt sie zusammen
-mit der Station; sie ist nicht baubar und nicht abbaubar. Dort liegen die laufenden Aufträge dieser
+Neben jeder Haltestelle steht eine kleine **Auftrags-Ausgabe**, seit 0.0.21 ein kleiner blauer Schaltkasten
+(die Depot-Ausgabe ist grün; ältere Bilder auf dieser Seite zeigen noch das alte Aussehen). UTL setzt und
+entfernt sie zusammen mit der Station; sie ist nicht baubar und nicht abbaubar. Dort liegen die laufenden Aufträge dieser
 Station als Signale an:
 
 | | Signal | Wann | Wert |
@@ -74,7 +74,7 @@ An Depots gibt es keine Lieferungen. Statt der Auftrags-Ausgabe steht dort die g
 | UTL: Züge frei im Depot | freie Züge aller Depots mit diesem Namen |
 | UTL: Züge unterwegs hierher | Züge auf dem Weg zu dieser Haltestelle |
 
-Die letzten beiden Signale der ersten Tabelle (neu in 0.0.8) schalten Greifarme, die an derselben Haltestelle laden **und**
+Die letzten beiden Signale der ersten Tabelle schalten Greifarme, die an derselben Haltestelle laden **und**
 entladen – zum Beispiel an einem [Lager](Lager#greifarme-in-beide-richtungen).
 
 Die Ausgabe lässt sich je Station (Reiter „Werte“, „Auftrags-Ausgabe“) oder für die ganze Karte

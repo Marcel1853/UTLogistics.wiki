@@ -96,9 +96,6 @@ der Zug lädt*. Zum Anschauen: Szenario „UTL-Nachladen“.
 
 ## Zweiter Anbieter (Standard aus)
 
-> [!NOTE]
-> Neu in 0.0.10.
-
 Hat der beste Anbieter **nicht genug** für den Bedarf, holt der Zug den Rest bei einem **zweiten
 Anbieter** im selben Netz: eine Fahrt mit zwei Ladehalten statt zwei Fahrten. Am ersten Halt lädt er
 dessen Anteil, am zweiten bis zur ganzen Menge.

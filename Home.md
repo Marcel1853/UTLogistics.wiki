@@ -15,6 +15,7 @@ und Übersichtsfenster in einem Mod, gebaut für hohe UPS.
 | [How trains run](How-trains-run) | [Wie die Züge fahren](Wie-die-Züge-fahren) |
 | [Fuel, cleanup and depots](Fuel-cleanup-and-depots) | [Tanken, Cleanup und Depots](Tanken-Cleanup-und-Depots) |
 | [Storage](Storage) | [Lager](Lager) |
+| [Blueprints with parameters](Blueprints-with-parameters) | [Blaupausen mit Parametern](Blaupausen-mit-Parametern) |
 | [Network combinator](Network-combinator) | [Netz-Kombinator](Netz-Kombinator) |
 | [UTL Manager and alerts](UTL-Manager-and-alerts) | [UTL-Manager und Warnungen](UTL-Manager-und-Warnungen) |
 | [Settings](Settings) | [Einstellungen](Einstellungen) |
@@ -36,7 +37,7 @@ Marcel started over with Claude Code. UTL is written with the help of AI (Claude
 code and most texts, this wiki included.
 Marcel decides what UTL should do and tests every release himself in the game (more than 60 bugs
 and findings reported so far, with about 35 screenshots), next to the automated
-tests (self test with 161 checks, tips & tricks scenes, load test with 384 trains, update test; the tools
+tests (self test with 214 checks, tips & tricks scenes, load test with 384 trains, update test; the tools
 are in [`tools/`](https://github.com/Marcel1853/UTLogistics/tree/main/tools)). Up to 27 September 2026 the
 self test ran about 270 times, the load test about 90 times, plus more than 300 other headless runs. His
 PC: AMD Ryzen 3 2200G, 14 GB usable RAM, no graphics card, Linux Mint. Ideas and bug reports from
@@ -51,7 +52,7 @@ Marcel mit Claude Code neu angefangen. UTL entsteht mit Hilfe von KI (Claude von
 und die meisten Texte, auch dieses Wiki.
 Marcel legt fest, was UTL können soll, und testet jede Version selbst im Spiel (bisher über 60
 gemeldete Fehler und Befunde, mit rund 35 Screenshots), zusätzlich zu den
-automatischen Tests (Selbsttest mit 161 Prüfungen, Szenen aus Tipps & Tricks, Lasttest mit 384
+automatischen Tests (Selbsttest mit 214 Prüfungen, Szenen aus Tipps & Tricks, Lasttest mit 384
 Zügen, Update-Test; die Werkzeuge liegen in [`tools/`](https://github.com/Marcel1853/UTLogistics/tree/main/tools)). Bis zum 27.
 September 2026 lief der Selbsttest rund 270-mal, der Lasttest rund 90-mal, dazu über 300 weitere
 headless-Läufe. Sein PC: AMD Ryzen 3 2200G, 14 GB nutzbarer Arbeitsspeicher, keine
@@ -62,4 +63,4 @@ Test-Werkzeuge für jede Factorio-Mod) – öffentlich: [factorio-modding-skill]
 
 License: [Apache 2.0](https://github.com/Marcel1853/UTLogistics/blob/main/LICENSE) – keep `LICENSE` and `NOTICE` and name the original when passing UTL on. · Lizenz: [Apache 2.0](https://github.com/Marcel1853/UTLogistics/blob/main/LICENSE) – bei Weitergabe `LICENSE` und `NOTICE` mitgeben und das Original nennen.
 
-This wiki describes version **0.0.20**. · Dieses Wiki beschreibt Version **0.0.20**.
+This wiki describes version **0.0.21**. · Dieses Wiki beschreibt Version **0.0.21**.

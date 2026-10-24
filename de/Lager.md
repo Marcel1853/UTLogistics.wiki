@@ -3,7 +3,7 @@
 # Lager (für Fortgeschrittene)
 
 > [!NOTE]
-> Neu in 0.0.8. Braucht die Forschung **„UTL: Lager“** (nach „UTL: Ladesteuerung“) und die
+> Braucht die Forschung **„UTL: Lager“** (nach „UTL: Ladesteuerung“) und die
 > Map-Einstellung **„Lager-Stationen erlauben“** (Standard: an).
 
 Ein **Lager** ist ein Bahnhof, der annimmt **und** abgibt – ein Puffer nahe bei den Verbrauchern.

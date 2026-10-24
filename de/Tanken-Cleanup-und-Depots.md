@@ -135,7 +135,7 @@ warnt UTL ebenfalls.
 
 ### Cleanup gibt zurück
 
-Was im Cleanup landet, muss dort nicht bleiben (neu in 0.0.8). Mit dem Häkchen **„Inhalt wieder
+Was im Cleanup landet, muss dort nicht bleiben. Mit dem Häkchen **„Inhalt wieder
 anbieten“** bietet eine Cleanup-Station ihren Kisteninhalt dem Netz an, wie ein Anbieter – die Kisten
 müssen an Haltestelle bzw. Kombinator hängen. Die Stufe wählst du:
 

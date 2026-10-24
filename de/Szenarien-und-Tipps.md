@@ -66,7 +66,7 @@ Ladeliste und über dem Abnehmer sein Bedarf; ein Zähler vergleicht die Fahrten
 
 <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/szenario-aktiver-anbieter.jpg" width="700" alt="UTL-Aktiver-Anbieter mit Erklärfenster">
 
-Neu in 0.0.12. Zeigt die Rolle **Aktiver Anbieter**: Der Anbieter bekommt 6000 Eisen und wird leer,
+Zeigt die Rolle **Aktiver Anbieter**: Der Anbieter bekommt 6000 Eisen und wird leer,
 obwohl niemand alles anfordert. Zuerst bekommt der Abnehmer seine 1000, dann füllt sich das Lager bis
 zum Höchstbestand (1000 → 2000, obwohl es schon über dem Mindest liegt), der Rest geht ins Cleanup.
 Ein Fenster erklärt jeden Schritt, über den Bahnhöfen steht, was gerade in den Kisten liegt; nach
@@ -74,7 +74,7 @@ Ein Fenster erklärt jeden Schritt, über den Bahnhöfen steht, was gerade in de
 
 ### UTL-Lager (zum Anschauen)
 
-Neu in 0.0.8. Ein Rundkurs mit zwei Zügen zeigt die Neuerungen nebeneinander, ein Fenster erklärt
+Ein Rundkurs mit zwei Zügen zeigt die Neuerungen nebeneinander, ein Fenster erklärt
 jeden Teil (ein Knopf wechselt zum nächsten, eine Kamera folgt dem beteiligten Zug):
 
 - ein **Lager** mit Lade- und Entlade-Greifarmen an der Auftrags-Ausgabe,

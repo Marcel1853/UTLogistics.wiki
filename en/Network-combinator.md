@@ -3,7 +3,7 @@
 # Network combinator
 
 > [!NOTE]
-> New in 0.0.9. Needs the research **"UTL: Network combinator"** (after "UTL: Loading control", with chemical science).
+> Needs the research **"UTL: Network combinator"** (after "UTL: Loading control", with chemical science).
 
 The **UTL network combinator** outputs the state of a UTL network as signals. It controls nothing
 itself – what the signals do (lamp, display, cargo landing pad …) is up to your own wiring.

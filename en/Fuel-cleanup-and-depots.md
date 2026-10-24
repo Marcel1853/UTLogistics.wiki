@@ -131,7 +131,7 @@ train still has cargo in the depot after the cleanup (chest full?), UTL warns as
 
 ### Cleanup gives back
 
-What ends up in a cleanup does not have to stay there (new in 0.0.8). Tick **“Offer contents
+What ends up in a cleanup does not have to stay there. Tick **“Offer contents
 again”** at a cleanup station and it offers its chest contents to the network, like a provider – the
 chests must be wired to the stop or combinator. Pick how:
 

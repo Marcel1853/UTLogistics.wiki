@@ -95,9 +95,6 @@ scenario “UTL top up”.
 
 ## Second provider (off by default)
 
-> [!NOTE]
-> New in 0.0.10.
-
 If the best provider does **not have enough** for the demand, the train picks up the rest at a
 **second provider** in the same network: one trip with two loading stops instead of two trips. At the
 first stop it loads that provider's share, at the second up to the full amount.

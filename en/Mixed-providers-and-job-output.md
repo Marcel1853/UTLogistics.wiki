@@ -22,8 +22,7 @@ fit.
 
 - Default: **on**. Can be switched off per station (“Values” tab, checkbox **“Load only the current
   job”**) or for the whole map (map setting “Load only the current job (wagon filters)”).
-- Every wagon gets filters for the goods of the job (since 0.0.12; before, only the first wagon did, and
-  goods at the rear wagons never got into the train). How much is loaded is decided by the load
+- Every wagon gets filters for the goods of the job. How much is loaded is decided by the load
   condition – if all inserters load at once, it can end up slightly more than ordered.
 - Wagons where **you** set filters yourself are never touched.
 - After the delivery UTL frees the slots again.
@@ -41,7 +40,8 @@ fit.
 
 <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-station-output.png" width="40" height="40" alt="">
 
-Next to every train stop sits a small **job output**. UTL places and removes it together with the
+Next to every train stop sits a small **job output**, since 0.0.21 a small blue switch box (the depot output
+is green; older pictures on this page still show the old look). UTL places and removes it together with the
 station; it cannot be built or mined. It carries the running jobs of this station as signals:
 
 | | Signal | When | Value |
@@ -72,7 +72,7 @@ Depots have no deliveries. Instead of the job output they get the green **depot 
 | UTL: Trains free in depot | free trains of all depots with this name |
 | UTL: Trains on their way here | trains heading to this stop |
 
-The last two signals of the first table (new in 0.0.8) switch inserters that load **and** unload at the same stop – for
+The last two signals of the first table switch inserters that load **and** unload at the same stop – for
 example at a [storage](Storage#inserters-in-both-directions).
 
 The output can be switched off per station (“Values” tab, “Job output”) or for the whole map (map

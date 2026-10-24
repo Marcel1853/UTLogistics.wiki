@@ -3,7 +3,7 @@
 # Weltraumaufzug (Space Exploration)
 
 > [!NOTE]
-> Neu in 0.0.10. Nur mit der Mod **Space Exploration**, die ohne Space Age läuft. Ohne sie gibt es
+> Nur mit der Mod **Space Exploration**, die ohne Space Age läuft. Ohne sie gibt es
 > diesen Teil nicht, und das Häkchen unten bleibt unsichtbar.
 
 UTL liefert durch einen fertigen **Weltraumaufzug** zwischen einem Planeten und **seinem Orbit** –
