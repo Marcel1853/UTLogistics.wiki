@@ -32,11 +32,16 @@
 **Bedienung:**
 
 - Die **Lupe** sucht nach Stationsnamen.
+- Der **Waren-Knopf** links neben der Lupe filtert nach einer Ware (Gegenstand oder Flüssigkeit, jede Qualität): Stationen, Depot-Züge, Inventar, Verlauf und Statistik zeigen dann nur noch, was mit dieser Ware zu tun hat. Rechtsklick auf den Knopf leert den Filter. Er gilt zusammen mit Suche und Planeten-Auswahl.
 - Ein Klick auf einen **Stationsnamen** zeigt die Station auf der Karte.
 - Ein Klick auf einen **Zug** verfolgt ihn.
 - Die **Nadel** oben rechts heftet den Manager an: Er bleibt offen, auch wenn du ein anderes Fenster öffnest.
 - Lange Listen werden ab 200 Zeilen **geblättert** (Knöpfe unter der Liste).
 - Das Netzwerk steht in eckigen Klammern hinter dem Stationsnamen, sobald es nicht `default` ist.
+
+![Waren-Filter auf Kupferplatte: Der Reiter Stationen zeigt nur die zwei Stationen mit Kupferplatten](https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-manager-ware-filter.png)
+
+![Waren-Filter auf Kupferplatte: Das Inventar zeigt nur diese Ware, die Details sind gleich offen](https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-manager-ware-filter-inventory.png)
 
 ### Zustände eines Zugs
 

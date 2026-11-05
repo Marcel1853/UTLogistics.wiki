@@ -32,11 +32,16 @@
 **Usage:**
 
 - The **magnifier** searches station names.
+- The **ware button** left of the magnifier filters by one good (item or fluid, any quality): stations, depot trains, inventory, history and statistics then only show what has to do with that good. Right-click the button to clear the filter. It works together with the search and the planet selection.
 - Clicking a **station name** shows the station on the map.
 - Clicking a **train** follows it.
 - The **pin** at the top right keeps the manager open when you open another window.
 - Long lists are split into **pages** of 200 rows (buttons below the list).
 - The network is shown in brackets behind the station name when it is not `default`.
+
+![Ware filter set to copper plate: the Stations tab only shows the two stations with copper plates](https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-manager-ware-filter.png)
+
+![Ware filter set to copper plate: the inventory only shows this good, with its details already open](https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-manager-ware-filter-inventory.png)
 
 ### Train states
 
