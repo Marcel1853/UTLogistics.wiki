@@ -37,8 +37,8 @@ the YouTuber fiftyshadesofgames was fed up with the existing ones, so I started 
 Claude Code. The code and most of the texts, this wiki too, are written with AI (Claude by Anthropic).
 I decide what UTL should do and test every version myself in the game before it goes online. On top of
 that there are automated tests: a self test, the tips & tricks scenes, a load test with 384 trains and
-an update test. They are in [`tools/`](https://github.com/Marcel1853/UTLogistics/tree/main/tools). My
-PC is a Ryzen 3 2200G with no graphics card, so if UTL runs well here it should run well for you.
+an update test. They are in [`tools/`](https://github.com/Marcel1853/UTLogistics/tree/main/tools). I
+play and test on a Ryzen 7 5700G with no graphics card.
 Ideas and bug reports help a lot, please post them in the
 [discussion](https://mods.factorio.com/mod/UTLogistics/discussion).
 
@@ -48,8 +48,8 @@ noch einmal angefangen, diesmal mit Claude Code. Der Code und die meisten Texte,
 entstehen mit KI (Claude von Anthropic). Ich lege fest, was UTL können soll, und teste jede Version
 selbst im Spiel, bevor sie online geht. Dazu kommen automatische Tests: ein Selbsttest, die Szenen
 aus Tipps & Tricks, ein Lasttest mit 384 Zügen und ein Update-Test. Sie liegen in
-[`tools/`](https://github.com/Marcel1853/UTLogistics/tree/main/tools). Mein PC ist ein Ryzen 3 2200G
-ohne Grafikkarte – was hier gut läuft, sollte bei dir auch laufen. Ideen und Fehlerberichte helfen
+[`tools/`](https://github.com/Marcel1853/UTLogistics/tree/main/tools). Ich spiele und teste auf einem Ryzen 7
+5700G ohne Grafikkarte. Ideen und Fehlerberichte helfen
 sehr, am besten in der [Diskussion](https://mods.factorio.com/mod/UTLogistics/discussion).
 
 ### License · Lizenz
