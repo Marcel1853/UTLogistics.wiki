@@ -3,38 +3,39 @@
 # Netz-Kombinator
 
 > [!NOTE]
-> Braucht die Forschung **„UTL: Netz-Kombinator“** (nach „UTL: Ladesteuerung“, mit blauer Wissenschaft).
+> Braucht die Forschung „UTL: Netz-Kombinator“ (nach „UTL: Ladesteuerung“, mit blauer Wissenschaft).
 
-Der **UTL-Netz-Kombinator** gibt den Zustand eines UTL-Netzes als Signale aus. Er steuert selbst
-nichts – was mit den Signalen passiert (Lampe, Anzeige, Frachtlandeplattform …), verdrahtest du.
+Der UTL-Netz-Kombinator gibt den Zustand eines UTL-Netzes als Signale aus. Er selbst steuert nichts; was
+mit den Signalen passiert (Lampe, Anzeige, Frachtlandeplattform …), bestimmst du mit deiner Verkabelung.
 
 <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/netz-kombinator.jpg" width="760" alt="Fenster des Netz-Kombinators, Modus Bedarf">
 
 ## Einstellen
 
-Klick auf den Kombinator öffnet sein Fenster:
+Ein Klick auf den Kombinator öffnet sein Fenster:
 
-| Feld | Wirkung |
+| Feld | Was es macht |
 |---|---|
-| **Netz** | welches Netz er ausliest – auf seiner Oberfläche und für sein Team |
-| **Mit verbundenen Netzen** | verbundene Netze (Stern) mitzählen, siehe [Netzwerke](Netzwerke) |
-| **Ausgabe** | einer der vier Modi unten |
-| **Unterwegs mitzählen** | beim Bestand auch Ware zählen, die gerade in Zügen zu Abnehmern fährt |
+| **Netz** | welches Netz er ausliest, auf seiner eigenen Oberfläche und für sein eigenes Team |
+| **Mit verbundenen Netzen** | zählt verbundene Netze (Stern) mit, siehe [Netzwerke](Netzwerke) |
+| **Ausgabe** | einer der fünf Modi unten |
+| **Unterwegs mitzählen** | beim Bestand auch Ware mitzählen, die gerade in Zügen zu Abnehmern fährt |
 
 Unten zeigt das Fenster, was er gerade ausgibt.
 
-## Die vier Modi
+## Die fünf Modi
 
 | Modus | Signale |
 |---|---|
 | **Bestand** | je Ware, was Anbieter im Netz anbieten (bei Lagern: was über Mindest liegt) |
 | **Lagerbestand** | je Ware, was in den [Lagern](Lager) des Netzes liegt |
-| **Fehlmenge** | je Ware, was Abnehmer brauchen und im Netz niemand anbietet |
-| **Züge** | eigene UTL-Signale, siehe unten |
+| **Bedarf** | je Ware, was Abnehmer im Netz gerade anfordern, egal ob es angeboten wird |
+| **Fehlmenge** | je Ware, was Abnehmer brauchen und im Netz keiner anbietet |
+| **Züge** | UTL-Signale, siehe unten |
 
-Im Modus **Züge** zählen die Züge, deren Heimatdepot in diesem Netz liegt:
+Im Modus Züge zählt er die Züge, deren Heimatdepot in diesem Netz liegt:
 
-| Signal | Bedeutung |
+| Signal | Was es heißt |
 |---|---|
 | UTL: Züge gesamt | alle Züge des Netzes |
 | UTL: Züge frei im Depot | warten auf einen Auftrag |
@@ -42,22 +43,23 @@ Im Modus **Züge** zählen die Züge, deren Heimatdepot in diesem Netz liegt:
 | UTL: laufende Lieferungen | Aufträge im Netz |
 | UTL: Züge knapp an Treibstoff | sollten bald tanken |
 | UTL: Züge ohne Weg | finden keinen Weg |
-| UTL: Züge aus verbundenen Netzen hier im Einsatz | fremde Züge helfen hier aus |
-| UTL: Züge dieses Netzes in anderen Netzen | eigene Züge helfen anderswo aus |
+| UTL: Züge aus verbundenen Netzen hier im Einsatz | Züge anderer Netze helfen hier aus |
+| UTL: Züge dieses Netzes in anderen Netzen | eigene Züge helfen woanders aus |
 
-Die Werte frischen sich etwa einmal pro Sekunde auf.
+Die Werte werden etwa einmal pro Sekunde neu berechnet.
 
 ## Beispiele
 
-- **Lampe:** Modus „Fehlmenge“, Lampe mit Bedingung **[Kupferplatte] > 0** – sie leuchtet, sobald
-  Kupfer fehlt.
-- **Zu wenige Züge:** Modus „Züge“, Bedingung **[UTL: Züge frei im Depot] = 0** – Zeit für mehr Züge.
-- **Space Age:** Modus „Fehlmenge“ per Kabel an die **Frachtlandeplattform** und dort
-  „Anforderungen setzen“ einschalten – was im Schienennetz fehlt, wird aus dem Orbit angefordert.
-  UTL selbst schickt nichts an Plattformen.
+- **Lampe:** Modus „Fehlmenge“ und eine Lampe mit der Bedingung **[Kupferplatte] > 0**. Sie leuchtet,
+  sobald Kupfer fehlt.
+- **Zu wenige Züge:** Modus „Züge“ mit der Bedingung **[UTL: Züge frei im Depot] = 0**. Zeit für mehr
+  Züge.
+- **Space Age:** Modus „Fehlmenge“ per Kabel an eine Frachtlandeplattform und dort „Anforderungen
+  setzen“ einschalten. Was im Schienennetz fehlt, wird dann aus dem Orbit angefordert. UTL selbst
+  schickt nie etwas an Plattformen.
 
 ## Zum Anschauen
 
-- Szenario **„UTL-Beispiele“**: am Startplatz ein Netz-Kombinator im Modus „Züge“ mit Lampe – sie
+- Szenario „UTL-Beispiele“: Am Start steht ein Netz-Kombinator im Modus Züge mit einer Lampe. Sie
   leuchtet, solange ein Zug einen Auftrag fährt.
-- Tipps & Tricks: **„Netz-Kombinator“**.
+- Tipps & Tricks: „Netz-Kombinator“.

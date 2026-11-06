@@ -4,28 +4,27 @@
 
 ## Scenarios
 
-Found under **New game → Scenarios**. In all scenarios everything is researched and cheat mode is on –
-for watching and trying things out. Next to the stations there are **display panels** with short
-explanations in your game language. All scenarios also run **without Space Age** – only the planet
-test needs it.
+You find them under New game → Scenarios. Everything is researched and cheat mode is on, so you can
+just watch and try things. Display panels next to the stations explain what's going on, in your game
+language. All scenarios run without Space Age, except the planet test.
 
-The scenarios are practice and test maps, not game content. If they pile up, older ones are removed
-again – only what demonstrates or checks a feature is kept.
+The scenarios are practice and test maps, not game content. If there get to be too many, older ones are
+removed; only the ones that show or test a feature stay.
 
 ### UTL examples (mixed provider)
 
 <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/welt-mischlager.jpg" width="700" alt="UTL examples: mixed storage">
 
-A small practice network on a ring with sidings, two trains:
+A small network on a ring with sidings and two trains:
 
-- A **mixed storage** keeps iron plates, copper plates and gears in three chests with three
-  inserters; the **job output** only enables the inserter whose good is ordered.
-- A **workshop** needs iron **and** copper and gets both in **one** trip.
-- A **tank farm** with two tanks; oil and water have their own requesters, and the pumps are switched
-  by the job output.
-- Plus two depots, a fuel station and a cleanup.
-- At the start a **network combinator** in mode “Trains” with a lamp: it lights up while a train is
-  on a delivery.
+- A mixed storage keeps iron plates, copper plates and gears in three chests with three inserters. The
+  job output only turns on the inserter whose good is ordered.
+- A workshop needs iron and copper and gets both in one trip.
+- A tank farm with two tanks: oil and water have their own requesters, and the job output switches the
+  pumps.
+- Two depots, a fuel station and a cleanup.
+- At the start, a network combinator in Trains mode with a lamp that lights up while a train is on a
+  delivery.
 
 ### UTL network links (2 × 2 city blocks)
 
@@ -33,55 +32,54 @@ A small practice network on a ring with sidings, two trains:
 
 Four networks, each in its own part of the map:
 
-- `Eisen` (iron, middle) is the **center** of a star with a depot (4 trains), fuel station and
+- `Eisen` (iron, in the middle) is the center of a star, with a depot (4 trains), a fuel station and a
   cleanup.
-- `Kupfer` (copper) is a partner and has **no trains of its own** – the iron trains run its jobs.
-- `Kohle` (coal) is a partner with its own depot (2 trains); they help iron but **never** copper,
-  because partners do not help each other.
-- `Stein` (stone) is linked to nobody.
+- `Kupfer` (copper) is a partner with no trains of its own. The iron trains do its jobs.
+- `Kohle` (coal) is a partner with its own depot (2 trains). Its trains help iron but never copper,
+  because partners don't help each other.
+- `Stein` (stone) isn't linked to anything.
 
-In the UTL Manager, **Networks** tab, remove a link or add `Stein`, and watch in **History** who goes
-where.
+In the UTL Manager's Networks tab, remove a link or add `Stein`, then watch in History who goes where.
 
 ### UTL teams (four teams, 2 × 2 city blocks each)
 
 <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/szenario-teams.jpg" width="700" alt="UTL teams">
 
-Four teams – Standard, Rot, Blau and Grün (red, blue, green) – each with its own grid. The grids stand
-apart, no track connects them. All use **the same station names** and the same network name `Eisen` –
-exactly the situation where trains could serve the wrong team. Switch teams with `/utl-team rot` (also
-`blau`, `gruen` or `standard`), single player too. In the UTL Manager each team only sees itself.
+Four teams, Standard, Rot, Blau and Grün (red, blue, green), each with its own grid. The grids are
+separate and no track connects them. They all use the same station names and the same network name
+`Eisen`, which is exactly where trains could end up serving the wrong team. Switch teams with
+`/utl-team rot` (or `blau`, `gruen`, `standard`), in single player too. In the UTL Manager each team only
+sees itself.
 
 ### UTL top up (to watch)
 
 <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/szenario-nachladen.jpg" width="700" alt="UTL top up with its explanation window">
 
-Shows what **topping up** does: a train sets off to fetch 1000 iron – on its way the demand rises to
-3000. With topping up, the extra amount goes onto the load list of the same train; without it, the
-rest needs a second trip. The rounds alternate (a button also allows “always on” or “always off”). A
-window explains every step, a camera follows the train, the load list floats above the train and the
-demand above the requester; a counter compares the trips.
+Shows what topping up does. A train sets off to fetch 1000 iron, and on its way the demand goes up to
+3000. With topping up, the extra goes onto the same train's load list; without it, the rest needs a
+second trip. The rounds alternate, and a button lets you keep it always on or always off. A window
+explains each step and a camera follows the train. The load list floats above the train, the demand
+above the requester, and a counter compares the trips.
 
 ### UTL active provider (to watch)
 
 <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/szenario-aktiver-anbieter.jpg" width="700" alt="UTL active provider with its explanation window">
 
-Shows the role **Active provider**: the provider gets 6000 iron and is emptied, although
-nobody requests all of it. First the requester gets its 1000, then the storage fills up to its maximum
-(1000 → 2000, although it is already above its minimum), the rest goes to the cleanup. A window
-explains every step, and above the stations you see what is in their chests right now; after 20 seconds
-the next round starts.
+Shows the Active provider role. The provider gets 6000 iron and is emptied, although nobody requests
+all of it. The requester gets its 1000 first, then the storage fills up to its maximum (1000 → 2000,
+even though it's already above its minimum), and the rest goes to the cleanup. A window explains each
+step, and above the stations you see what's in their chests. After 20 seconds the next round starts.
 
 ### UTL storage (to watch)
 
-A ring with two trains shows the new features side by side, and a window explains each
-part (a button switches to the next one, a camera follows the train involved):
+A ring with two trains shows these features side by side. A window explains each part; a button moves to
+the next one, and a camera follows the train involved:
 
-- a **storage** with loading and unloading inserters switched by the job output,
-- taking in and giving out at the **same station**,
-- a **cleanup that gives back**,
-- four small example lines below the ring: two storages, a storage taking leftovers, the three
-  cleanup levels side by side, a storage with two goods in one trip.
+- a storage with loading and unloading inserters switched by the job output,
+- taking in and giving out at the same station,
+- a cleanup that gives back,
+- four small example lines below the ring: two storages, a storage taking leftovers, the three cleanup
+  levels side by side, and a storage with two goods in one trip.
 
 See [Storage](Storage) and [cleanup gives back](Fuel-cleanup-and-depots#cleanup-gives-back).
 
@@ -89,68 +87,68 @@ See [Storage](Storage) and [cleanup gives back](Fuel-cleanup-and-depots#cleanup-
 
 <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/vulcanus.jpg" width="700" alt="UTL planet test on Vulcanus">
 
-The network from “UTL network links” on Nauvis, Vulcanus and Gleba, with the same names everywhere –
-for trying out the **planet selection** in the UTL Manager. Needs Space Age; without it the scenario
-builds nothing and says so.
+The network from “UTL network links” on Nauvis, Vulcanus and Gleba, with the same names everywhere, to
+try the planet selection in the UTL Manager. Needs Space Age; without it the scenario builds nothing and
+tells you so.
 
 ### UTL load test (384 trains)
 
 <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/szenario-lasttest.jpg" width="700" alt="UTL load test">
 
-A ready-made city-block grid (12 × 12, 4 tracks per corridor, chain-signalled crossings):
+A ready-made city-block grid, 12 × 12, with 4 tracks per corridor and chain-signalled crossings:
 
-- 5 depots of 72 trains, plus “Depot Flüssig” with 24 fluid trains,
-- 496 stations with room for 3 trains each, providers and requesters mixed, crude oil and petroleum
-  gas with pumps and tanks,
-- 16 fuel stations, 9 cleanups (they offer their contents again) and 8 storages, each spread evenly
-  over the map,
-- three networks by column – West, Mitte, Ost – with Mitte linked to both; topping up is on,
-- two requesters per good stay full for a while: steel chests with a drain switched by an SR latch
-  (a decider combinator with feedback), so they only request again when nearly empty,
-- some requesters only take trains of **one length** (2, 3, 4 or 5 parts, see the name) and have
-  just as many wagon bays,
-- signals: a chain signal into every junction, a rail signal out, blocks long enough for a
+- 5 depots with 72 trains, plus “Depot Flüssig” with 24 fluid trains,
+- 496 stations with room for 3 trains each, providers and requesters mixed, crude oil and petroleum gas
+  with pumps and tanks,
+- 16 fuel stations, 9 cleanups (they offer their contents again) and 8 storages, spread evenly over the
+  map,
+- three networks by column, West, Mitte and Ost, with Mitte linked to both others; topping up is on,
+- two requesters per good stay full for a while: steel chests with a drain switched by an SR latch (a
+  decider combinator with feedback), so they only request again when nearly empty,
+- some requesters only take trains of one length (2, 3, 4 or 5 parts, see the name) and have that many
+  wagon bays,
+- signals: a chain signal into every junction, a rail signal out, and blocks long enough for a
   locomotive with 4 wagons,
-- every fourth station is a normal stop with a **UTL station combinator**,
+- every fourth station is a normal stop with a UTL station combinator,
 - map tags (M) mark storages, cleanups, SR latch requesters and stations with a fixed train length.
 
-The track network is part of the map, so the start only places stations and trains – a few seconds.
-No other mods needed.
+The track network is part of the map, so at the start UTL only places stations and trains, which takes a
+few seconds. No other mods needed.
 
-## In-game tips & tricks
+## Tips & tricks in the game
 
-The **Tips & tricks** menu has its own **Unified Train Logistics** category with 19 entries in four groups: basics,
-special stations, networks and manager. Each has a running example scene, some with an open UTL window:
+The Tips & tricks menu has its own Unified Train Logistics category with 19 entries in four groups:
+basics, special stations, networks and manager. Each has a running example scene, some with a UTL
+window open:
 
 | Entry | Scene |
 |---|---|
 | Unified Train Logistics | UTL stops with provider, requester and depot, real deliveries |
-| New in UTL | the most important news of the current version (the chat line after an update links here) |
+| New in UTL | the main news of the current version (the chat line after an update links here) |
 | UTL train stop | plus the station window at the requester |
 | UTL station combinator | the same line with normal stops and combinators, wires visible |
 | Roles | all roles side by side, storage included |
 | Requests | target stock, two goods in one train |
 | Values and network | the “Values” tab at the provider |
-| Copying settings and blueprints | shift-click copies the settings |
+| Copying settings and blueprints | Shift-click copies the settings |
 | Depots | a train at a stop with a depot's name but no depot role moves to the real depot |
-| Refueling | a low train refuels first, then delivers |
+| Refueling | a train low on fuel refuels first, then delivers |
 | Cleanup (leftover cargo) | a train with leftover cargo is emptied at the cleanup first |
 | Cleanup gives back | a train drops iron and copper at the cleanup; a delivery picks up only the copper again |
-| Storage (advanced) | a storage (minimum 200, maximum 600) supplies the requester next to it; the other one gets its goods from the nearer provider |
-| Networks (several transport systems) | two separate networks side by side with a camera tour |
+| Storage (advanced) | a storage (minimum 200, maximum 600) supplies the requester next to it; the other requester gets its goods from the closer provider |
+| Networks (several transport systems) | two separate networks side by side, with a camera tour |
 | Linking networks | linking two networks in the station window |
-| Network combinator | mode “Shortage”: nobody offers copper, the lamp on it lights up |
-| Manager and alerts | the manager tab by tab |
+| Network combinator | Shortage mode: nobody offers copper, so the lamp lights up |
+| Manager and alerts | the manager, tab by tab |
 | Manager: Networks | a new link in the manager |
-| Manager: Inventory | clicking a good lists stations and trains |
+| Manager: Inventory | clicking a good lists its stations and trains |
 
 ## Tips for your own network
 
-- Put **stations on sidings** so waiting trains do not block the main line.
-- Add **waiting bays** in front of busy stations and set **“max. trains”** accordingly.
-- A **chain signal** before every junction, room for a whole train behind every merge.
-- **Bundle depots** in a train yard, all with the Depot role and the same name.
-- **Trains of equal length** make many things easier; otherwise set train lengths at stations and
+- Put stations on sidings so waiting trains don't block the main line.
+- Add waiting bays in front of busy stations and set “max. trains” to match.
+- Put a chain signal before every junction and leave room for a whole train after every merge.
+- Keep depots together in a train yard, all with the Depot role and the same name.
+- Trains of the same length make a lot of things easier. Otherwise set train lengths at stations and
   depots.
-- Choose **target stocks** so a train gets well filled – and avoid tiny trips with the stack
-  thresholds.
+- Pick target stocks so trains go out well filled, and use the stack thresholds to avoid tiny trips.

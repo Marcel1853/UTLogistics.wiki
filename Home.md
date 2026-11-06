@@ -1,10 +1,11 @@
 # Unified Train Logistics (UTL)
 
-**Automatic train logistics for Factorio 2.1** – providers, requesters, depots, fuel stations,
-cleanup and an overview window in one mod, built for high UPS.
+A train dispatcher for Factorio 2.1. Your stations say what they have and what they need, and UTL
+sends the trains. Depots, fuel stops, cleanup of leftover cargo and an overview window are built in.
 
-**Automatischer Zugverkehr für Factorio 2.1** – Anbieter, Abnehmer, Depots, Tankstellen, Cleanup
-und Übersichtsfenster in einem Mod, gebaut für hohe UPS.
+Ein Zug-Dispatcher für Factorio 2.1. Deine Stationen sagen, was sie haben und was sie brauchen, und
+UTL schickt die Züge. Depots, Tankstellen, das Leeren von Restladung und ein Übersichtsfenster sind
+schon dabei.
 
 | 🇬🇧 English | 🇩🇪 Deutsch |
 |---|---|
@@ -25,42 +26,37 @@ und Übersichtsfenster in einem Mod, gebaut für hohe UPS.
 | [FAQ and troubleshooting](FAQ-and-troubleshooting) | [Häufige Fragen und Fehlersuche](Häufige-Fragen-und-Fehlersuche) |
 | [For mod authors](For-mod-authors) | [Für Mod-Autoren](Für-Mod-Autoren) |
 
-**Download:** [mods.factorio.com/mod/UTLogistics](https://mods.factorio.com/mod/UTLogistics) ·
-**Source / Quelltext:** [github.com/Marcel1853/UTLogistics](https://github.com/Marcel1853/UTLogistics) ·
-**Bugs / Fehler melden:** [discussion](https://mods.factorio.com/mod/UTLogistics/discussion)
+Download: [mods.factorio.com/mod/UTLogistics](https://mods.factorio.com/mod/UTLogistics) ·
+Source / Quelltext: [github.com/Marcel1853/UTLogistics](https://github.com/Marcel1853/UTLogistics) ·
+Bugs / Fehler melden: [discussion](https://mods.factorio.com/mod/UTLogistics/discussion)
 
 ### How UTL is made · Wie UTL entsteht
 
-After several attempts of his own that never quite worked out – and a YouTuber,
-**fiftyshadesofgames**, who was a bit frustrated with the other train dispatchers 😄 –
-Marcel started over with Claude Code. UTL is written with the help of AI (Claude by Anthropic) –
-code and most texts, this wiki included.
-Marcel decides what UTL should do and tests every release himself in the game (more than 60 bugs
-and findings reported so far, with about 35 screenshots), next to the automated
-tests (self test with 214 checks, tips & tricks scenes, load test with 384 trains, update test; the tools
-are in [`tools/`](https://github.com/Marcel1853/UTLogistics/tree/main/tools)). Up to 27 September 2026 the
-self test ran about 270 times, the load test about 90 times, plus more than 300 other headless runs. His
-PC: AMD Ryzen 3 2200G, 14 GB usable RAM, no graphics card, Linux Mint. Ideas and bug reports from
-other players make UTL better – please post them in the
+I'm Marcel. I tried to build a train dispatcher a few times on my own and it never quite worked. Then
+the YouTuber fiftyshadesofgames was fed up with the existing ones, so I started again, this time with
+Claude Code. The code and most of the texts, this wiki too, are written with AI (Claude by Anthropic).
+I decide what UTL should do and test every version myself in the game before it goes online. On top of
+that there are automated tests: a self test, the tips & tricks scenes, a load test with 384 trains and
+an update test. They are in [`tools/`](https://github.com/Marcel1853/UTLogistics/tree/main/tools). My
+PC is a Ryzen 3 2200G with no graphics card, so if UTL runs well here it should run well for you.
+Ideas and bug reports help a lot, please post them in the
 [discussion](https://mods.factorio.com/mod/UTLogistics/discussion).
-Along the way a **Factorio modding skill** for Claude came out of UTL (checked knowledge and test
-tools for any Factorio mod) – public: [factorio-modding-skill](https://github.com/Marcel1853/MySkillsAi-s/tree/main/factorio-modding-skill).
 
-Nach mehreren eigenen Versuchen, die nie ganz geklappt haben – und einem YouTuber,
-**fiftyshadesofgames**, der ein bisschen frustriert von den anderen Zug-Dispatchern war 😄 – hat
-Marcel mit Claude Code neu angefangen. UTL entsteht mit Hilfe von KI (Claude von Anthropic) – Code
-und die meisten Texte, auch dieses Wiki.
-Marcel legt fest, was UTL können soll, und testet jede Version selbst im Spiel (bisher über 60
-gemeldete Fehler und Befunde, mit rund 35 Screenshots), zusätzlich zu den
-automatischen Tests (Selbsttest mit 214 Prüfungen, Szenen aus Tipps & Tricks, Lasttest mit 384
-Zügen, Update-Test; die Werkzeuge liegen in [`tools/`](https://github.com/Marcel1853/UTLogistics/tree/main/tools)). Bis zum 27.
-September 2026 lief der Selbsttest rund 270-mal, der Lasttest rund 90-mal, dazu über 300 weitere
-headless-Läufe. Sein PC: AMD Ryzen 3 2200G, 14 GB nutzbarer Arbeitsspeicher, keine
-Grafikkarte, Linux Mint. Ideen und Fehlerberichte anderer Spieler machen UTL besser – bitte in der
-[Diskussion](https://mods.factorio.com/mod/UTLogistics/discussion) melden.
-Nebenbei ist dabei ein **Factorio-Modding-Skill** für Claude entstanden (geprüftes Wissen und
-Test-Werkzeuge für jede Factorio-Mod) – öffentlich: [factorio-modding-skill](https://github.com/Marcel1853/MySkillsAi-s/tree/main/factorio-modding-skill).
+Ich bin Marcel. Ich hatte ein paarmal versucht, selbst einen Zug-Dispatcher zu bauen, und es hat nie
+richtig geklappt. Dann war der YouTuber fiftyshadesofgames von den vorhandenen genervt, also habe ich
+noch einmal angefangen, diesmal mit Claude Code. Der Code und die meisten Texte, auch dieses Wiki,
+entstehen mit KI (Claude von Anthropic). Ich lege fest, was UTL können soll, und teste jede Version
+selbst im Spiel, bevor sie online geht. Dazu kommen automatische Tests: ein Selbsttest, die Szenen
+aus Tipps & Tricks, ein Lasttest mit 384 Zügen und ein Update-Test. Sie liegen in
+[`tools/`](https://github.com/Marcel1853/UTLogistics/tree/main/tools). Mein PC ist ein Ryzen 3 2200G
+ohne Grafikkarte – was hier gut läuft, sollte bei dir auch laufen. Ideen und Fehlerberichte helfen
+sehr, am besten in der [Diskussion](https://mods.factorio.com/mod/UTLogistics/discussion).
 
-License: [Apache 2.0](https://github.com/Marcel1853/UTLogistics/blob/main/LICENSE) – keep `LICENSE` and `NOTICE` and name the original when passing UTL on. · Lizenz: [Apache 2.0](https://github.com/Marcel1853/UTLogistics/blob/main/LICENSE) – bei Weitergabe `LICENSE` und `NOTICE` mitgeben und das Original nennen.
+### License · Lizenz
 
-This wiki describes version **0.0.27**. · Dieses Wiki beschreibt Version **0.0.27**.
+[Apache 2.0](https://github.com/Marcel1853/UTLogistics/blob/main/LICENSE). If you pass UTL on, keep `LICENSE` and `NOTICE` and name the original.
+
+[Apache 2.0](https://github.com/Marcel1853/UTLogistics/blob/main/LICENSE). Wenn du UTL weitergibst, gib `LICENSE` und `NOTICE` mit und nenne das Original.
+
+This wiki describes version **0.0.27**.
+Dieses Wiki beschreibt Version **0.0.27**.
