@@ -32,10 +32,12 @@
 So bedienst du ihn:
 
 - Die Lupe sucht nach Stationsnamen.
-- Der kleine Knopf links neben der Lupe filtert nach einer Ware (Gegenstand oder Flüssigkeit, jede
+- Der Filter-Knopf links neben der Lupe filtert nach einer Ware (Gegenstand oder Flüssigkeit, jede
   Qualität). Stationen, Depot-Züge, Inventar, Verlauf und Statistik zeigen dann nur noch, was mit dieser
   Ware zu tun hat. Rechtsklick auf den Knopf leert den Filter. Er gilt zusammen mit Suche und
   Planeten-Auswahl.
+- Die Fenstergröße stellst du unter Einstellungen → Mod-Einstellungen → Spieler ein („UTL-Manager:
+  Breite“ und „Höhe“). Passt das Fenster nicht auf den Bildschirm, wird es kleiner.
 - Klick auf einen Stationsnamen zeigt die Station auf der Karte.
 - Klick auf einen Zug verfolgt ihn.
 - Die Nadel oben rechts heftet den Manager an. Dann bleibt er offen, auch wenn du ein anderes Fenster

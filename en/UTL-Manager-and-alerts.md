@@ -32,10 +32,12 @@
 How to use it:
 
 - The magnifier searches station names.
-- The small button left of the magnifier filters by one good (item or fluid, any quality). Stations,
+- The Filter button left of the magnifier filters by one good (item or fluid, any quality). Stations,
   depot trains, inventory, history and statistics then only show what has to do with that good.
   Right-click the button to clear the filter. It works together with the search and the planet
   selection.
+- The window size can be set in Settings → Mod settings → Per player (“UTL Manager: width” and
+  “height”). If the window doesn't fit on the screen, it gets smaller.
 - Click a station name to see the station on the map.
 - Click a train to follow it.
 - The pin at the top right keeps the manager open when you open another window.
