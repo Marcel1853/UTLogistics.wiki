@@ -29,7 +29,7 @@ All settings are under Settings → Mod settings. Most apply to the whole map (�
 | Unloading inactivity (s) | 30 | The same at the requester. |
 | Cargo and/or inactivity | or | “or”: the train also leaves when nothing has happened for that long, with what it has. “and”: it only leaves when it's full (or empty) and nothing has happened for that long. |
 | Top up while loading | off | see [How trains run](How-trains-run#topping-up-off-by-default) |
-| Minimum load per trip (% of train) | 0 | A train only leaves if at least this share of its cargo space gets filled; everything the same provider hands over counts. That stops trips for small leftovers. 0 = off. |
+| Minimum load per trip (% of train) | 0 | A train only leaves if at least this share of its cargo space gets filled; everything the same provider hands over counts. That stops trips for small leftovers. Each station also has its own, separate value (see [Stations and roles](Stations-and-roles)). 0 = off. |
 | Second provider | off | If one provider doesn't have enough, the train picks up the rest at a second one, see [How trains run](How-trains-run#second-provider-off-by-default). |
 | Second provider: maximum detour (%) | 50 | Only if the detour through the second provider is at most this share of the direct distance (straight line). 0 = any detour. |
 | Cleanup may offer its contents again | on | Allows “Offer contents again” at cleanups, see [cleanup gives back](Fuel-cleanup-and-depots#cleanup-gives-back). Off: no cleanup offers anything. |

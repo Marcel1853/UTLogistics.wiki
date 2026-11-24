@@ -29,7 +29,7 @@ Karte („Karte“), ein paar nur für dich („Spieler“), und einige nur beim
 | Inaktivität beim Entladen (s) | 30 | Dasselbe beim Abnehmer. |
 | Fracht und/oder Inaktivität | oder | „oder“: Der Zug fährt auch, wenn so lange nichts passiert ist, mit dem, was drin ist. „und“: Er fährt erst, wenn er voll (oder leer) ist und so lange nichts passiert ist. |
 | Nachladen, während der Zug lädt | aus | siehe [Wie die Züge fahren](Wie-die-Züge-fahren#nachladen-standard-aus) |
-| Mindestladung je Fahrt (% des Zugs) | 0 | Ein Zug fährt erst, wenn mindestens dieser Anteil seines Laderaums voll wird; alles, was derselbe Anbieter mitgibt, zählt mit. So gibt es keine Fahrten für kleine Reste. 0 = aus. |
+| Mindestladung je Fahrt (% des Zugs) | 0 | Ein Zug fährt erst, wenn mindestens dieser Anteil seines Laderaums voll wird; alles, was derselbe Anbieter mitgibt, zählt mit. So gibt es keine Fahrten für kleine Reste. Zusätzlich hat jeder Bahnhof einen eigenen, getrennten Wert (siehe [Stationen und Rollen](Stationen-und-Rollen)). 0 = aus. |
 | Zweiter Anbieter | aus | Hat ein Anbieter nicht genug, holt der Zug den Rest bei einem zweiten, siehe [Wie die Züge fahren](Wie-die-Züge-fahren#zweiter-anbieter-standard-aus). |
 | Zweiter Anbieter: höchster Umweg (%) | 50 | Nur wenn der Umweg über den zweiten Anbieter höchstens dieser Anteil der direkten Strecke ist (Luftlinie). 0 = jeder Umweg. |
 | Cleanup darf Inhalt wieder anbieten | an | Erlaubt „Inhalt wieder anbieten“ an Cleanups, siehe [Cleanup gibt zurück](Tanken-Cleanup-und-Depots#cleanup-gibt-zurück). Aus: Kein Cleanup bietet etwas an. |
