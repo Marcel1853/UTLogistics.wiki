@@ -23,6 +23,14 @@
 6. **Hat der Zug wenig Brennstoff?** Gibt es im Netz eine UTL-Tankstelle, schickt UTL solche Züge erst
    dorthin. Erreicht der Zug die Tankstelle nicht oder passt die Länge nicht, wartet er.
 
+Zwei Warnungen sagen dir genauer, was los ist:
+
+- **„… hat nur …, weniger als die Bedarfs-Schwelle …“:** Züge wären frei, aber kein Anbieter hat genug für eine
+  Fahrt. Ein Zug fährt erst ab der Bedarfs-Schwelle oder wenn er ganz voll wird. Senk die Schwelle, wenn kleinere
+  Fahrten in Ordnung sind (oft bei seltenen Qualitäten).
+- **„… die freien Züge finden keinen Weg zu …“:** Die Station ist vom Depot aus nicht erreichbar. Prüf dort Gleise und
+  Signale.
+
 ## Es fährt nur ein Zug
 
 Wahrscheinlich reicht einer. Der Zielbestand ist ein Bestand, keine Bestellung: Schafft ein Zug den

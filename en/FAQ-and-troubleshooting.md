@@ -23,6 +23,14 @@
 6. **Is the train low on fuel?** If the network has a UTL fuel station, UTL sends trains low on fuel
    there first. If it can't reach the fuel station or the length doesn't fit, the train waits.
 
+Two alerts tell you more precisely what's wrong:
+
+- **"… only has …, below the request threshold …":** trains are free, but no provider has enough for a trip. A
+  train only goes once the request threshold is reached or it can be filled completely. Lower the threshold if
+  smaller trips are fine (common with rare qualities).
+- **"… the free trains find no path to …":** the station can't be reached from the depot. Check tracks and signals
+  there.
+
 ## Only one train runs
 
 Probably one is enough. The target stock is a stock, not an order: if one train can carry the whole
