@@ -1,1 +1,1 @@
-Unified Train Logistics · version / Version 0.0.29 · made with AI help, tested by Marcel / mit KI-Hilfe erstellt, von Marcel getestet · [Mod portal](https://mods.factorio.com/mod/UTLogistics) · [GitHub](https://github.com/Marcel1853/UTLogistics)
+Unified Train Logistics · version / Version 0.0.30 · made with AI help, tested by Marcel / mit KI-Hilfe erstellt, von Marcel getestet · [Mod portal](https://mods.factorio.com/mod/UTLogistics) · [GitHub](https://github.com/Marcel1853/UTLogistics)
