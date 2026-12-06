@@ -18,6 +18,7 @@ All queries return copies. The basics (stations, trains, goods keys) are on the 
 
 | Function | Result |
 |---|---|
+| `get_waiting_reasons(unit)` | why requests of this requester are waiting, as in the station window: list of `{ key, reason, a, b, c, tick }`; `reason` is `no_train`, `no_provider`, `below`, `unreachable`, `min_load`, `no_fit` or `requester_full` |
 | `get_station(unit)` | copy of the station data: `unit`, `kind`, `stop_name`, `config`, `provide`, `request`, `version`; `nil` if unknown. `config` holds all settings, among them `mode`, `roles`, `network`, `addon_role` and `ext` (data of add-ons). |
 | `get_stations(filter?)` | list: `unit`, `stop`, `stop_name`, `network`, `roles`, `addon_role`, `surface`, `force`. `filter` = `{ surface = index, force = name, network = name, role = …, addon_role = "mod/name" }`; `role`: `"provider"`, `"requester"`, `"depot"`, `"fuel"`, `"cleanup"`, `"storage"`. |
 | `get_trains_at_station(unit)` | `{ here = { ids of trains waiting there }, coming = { ids of trains whose delivery goes there next } }`; `nil` if unknown |

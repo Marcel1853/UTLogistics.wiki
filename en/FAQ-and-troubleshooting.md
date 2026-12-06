@@ -23,6 +23,11 @@
 6. **Is the train low on fuel?** If the network has a UTL fuel station, UTL sends trains low on fuel
    there first. If it can't reach the fuel station or the length doesn't fit, the train waits.
 
+The quickest help is the station window of the requester: under the status line it shows **why** a good is
+waiting (no provider, offer below the request threshold, no path, no free train, minimum load not reached …), and
+a **next step** while something basic is missing (no role, chests not wired, nothing requested, no depot in the
+network). The next steps can be turned off: Settings → Mod settings → Per player → “Show hints”.
+
 Two alerts tell you more precisely what's wrong:
 
 - **"… only has …, below the request threshold …":** trains are free, but no provider has enough for a trip. A
@@ -101,6 +106,24 @@ temporary stops. Make a backup first.
 
 ## Reporting bugs
 
-Please use the [discussion on the mod portal](https://mods.factorio.com/mod/UTLogistics/discussion),
-ideally with the save, your mod list and what you did. The file `factorio-current.log` helps too; with
-the map setting “Debug log” on, UTL writes extra messages into it.
+In the game: UTL Manager → tab **Alerts** → **Report a problem**, or type `/utl-report`.
+
+1. The window first lists what is often just a setting (missing wire, request below the threshold, no path,
+   network without a depot …). Please check these first.
+2. Tick “I checked the hints and the FAQ”. Then the report appears, already selected – Ctrl + C copies it. Only
+   what you tick goes into it, never player names or paths.
+3. Copy the link below it into your browser. It opens a GitHub issue form; paste the report there.
+4. Attach `factorio-current.log` and, if you can, your save (the .zip from the `saves` folder).
+
+No GitHub account? The [discussion on the mod portal](https://mods.factorio.com/mod/UTLogistics/discussion)
+works too. With the map setting “Debug log” on, UTL writes extra messages into the log.
+
+### After a crash
+
+If the game stops with an error that mentions UTL, UTL itself can't do anything anymore. Then:
+
+- Copy the error text from the Factorio window.
+- After restarting, the crash is in **`factorio-previous.log`** (not `factorio-current.log`).
+- Folders: Windows `%APPDATA%\Factorio`, Linux `~/.factorio`, macOS `~/Library/Application Support/factorio`.
+- Use the [crash form](https://github.com/Marcel1853/UTLogistics/issues/new?template=crash_report.yml) and attach
+  the log and, if possible, a save from shortly before the crash.

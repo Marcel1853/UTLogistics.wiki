@@ -142,6 +142,10 @@ station window.
 ## The station window
 
 - **Header:** the station's state, for example “Ready”, “No task”, or a hint what's missing.
+- **Next step** (yellow, can be turned off with “Show hints”): what's still missing, e.g. a wire to the chests or a
+  depot in the network.
+- **Why a good waits:** up to three lines with the reason, e.g. “provider “Mine” only has 1200, request threshold
+  10000”.
 - **Network:** the home network and linked networks, see [Networks](Networks).
 - **Role** and the values for that role.
 - **Current:** what the station offers (green) and needs (red) right now.

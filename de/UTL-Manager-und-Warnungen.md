@@ -38,7 +38,13 @@ So bedienst du ihn:
   Planeten-Auswahl.
 - Die Fenstergröße stellst du unter Einstellungen → Mod-Einstellungen → Spieler ein („UTL-Manager:
   Breite“ und „Höhe“). Passt das Fenster nicht auf den Bildschirm, wird es kleiner.
-- Klick auf einen Stationsnamen zeigt die Station auf der Karte.
+- Klick auf ein Waren-Symbol (Stationen, Depots, Verlauf, Statistik) filtert nach dieser Ware.
+- Reiter, Filter und Suche bleiben beim Schließen gemerkt.
+- Klick auf einen Stationsnamen zeigt die Station auf der Karte. Der Tooltip zeigt ihre Koordinaten, im Reiter
+  Stationen stehen sie unter dem Namen.
+- Im Reiter Netzwerke markiert ein Warnzeichen Netze ohne Depot, ohne Züge oder mit angeforderten Waren, die
+  niemand anbietet; der Kasten oben rechts sagt, was fehlt (abschaltbar über „Hilfen anzeigen“).
+- Im Reiter Alarme hilft **Fehler melden** beim Melden eines Fehlers, siehe [Häufige Fragen](Häufige-Fragen-und-Fehlersuche#fehler-melden).
 - Klick auf einen Zug verfolgt ihn.
 - Die Nadel oben rechts heftet den Manager an. Dann bleibt er offen, auch wenn du ein anderes Fenster
   öffnest.

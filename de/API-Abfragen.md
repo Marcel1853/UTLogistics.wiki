@@ -18,6 +18,7 @@ Alle Abfragen liefern Kopien. Grundlagen (Stationen, Züge, Waren-Schlüssel) st
 
 | Funktion | Ergebnis |
 |---|---|
+| `get_waiting_reasons(unit)` | warum Bedarfe dieses Abnehmers warten, wie im Stationsfenster: Liste aus `{ key, reason, a, b, c, tick }`; `reason` ist `no_train`, `no_provider`, `below`, `unreachable`, `min_load`, `no_fit` oder `requester_full` |
 | `get_station(unit)` | Kopie der Stationsdaten: `unit`, `kind`, `stop_name`, `config`, `provide`, `request`, `version`; `nil`, wenn unbekannt. In `config` stehen alle Einstellungen, darunter `mode`, `roles`, `network`, `addon_role` und `ext` (Daten von Add-ons). |
 | `get_stations(filter?)` | Liste: `unit`, `stop`, `stop_name`, `network`, `roles`, `addon_role`, `surface`, `force`. `filter` = `{ surface = Index, force = Name, network = Name, role = …, addon_role = "mod/name" }`; `role`: `"provider"`, `"requester"`, `"depot"`, `"fuel"`, `"cleanup"`, `"storage"`. |
 | `get_trains_at_station(unit)` | `{ here = { Zug-IDs, die dort warten }, coming = { Zug-IDs, deren Lieferung als Nächstes dorthin fährt } }`; `nil`, wenn unbekannt |

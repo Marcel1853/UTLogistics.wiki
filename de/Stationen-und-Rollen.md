@@ -144,6 +144,10 @@ wie im Stationsfenster.
 
 - **Kopfzeile:** der Zustand der Station, zum Beispiel „Bereit“, „Keine Aufgabe“ oder ein Hinweis, was
   fehlt.
+- **Nächster Schritt** (gelb, abschaltbar über „Hilfen anzeigen“): was noch fehlt, zum Beispiel ein Kabel zu den
+  Kisten oder ein Depot im Netz.
+- **Warum eine Ware wartet:** bis zu drei Zeilen mit dem Grund, zum Beispiel „Anbieter „Mine“ hat nur 1200,
+  Bedarfs-Schwelle 10000“.
 - **Netzwerk:** das Heimatnetz und die verbundenen Netze, siehe [Netzwerke](Netzwerke).
 - **Rolle** und die Werte dieser Rolle.
 - **Aktuell:** was die Station gerade anbietet (grün) und braucht (rot).

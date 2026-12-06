@@ -23,6 +23,12 @@
 6. **Hat der Zug wenig Brennstoff?** Gibt es im Netz eine UTL-Tankstelle, schickt UTL solche Züge erst
    dorthin. Erreicht der Zug die Tankstelle nicht oder passt die Länge nicht, wartet er.
 
+Am schnellsten hilft das Stationsfenster des Abnehmers: Unter der Zustandszeile steht, **warum** eine Ware wartet
+(kein Anbieter, Angebot unter der Bedarfs-Schwelle, kein Weg, kein freier Zug, Mindestladung nicht erreicht …),
+und ein **nächster Schritt**, solange etwas Grundlegendes fehlt (keine Rolle, Kisten ohne Kabel, nichts
+angefordert, kein Depot im Netz). Die nächsten Schritte lassen sich abschalten: Einstellungen →
+Mod-Einstellungen → Pro Spieler → „Hilfen anzeigen“.
+
 Zwei Warnungen sagen dir genauer, was los ist:
 
 - **„… hat nur …, weniger als die Bedarfs-Schwelle …“:** Züge wären frei, aber kein Anbieter hat genug für eine
@@ -103,6 +109,24 @@ ihre vorübergehenden Halte. Mach vorher eine Sicherung.
 
 ## Fehler melden
 
-Am besten in der [Diskussion auf dem Mod-Portal](https://mods.factorio.com/mod/UTLogistics/discussion),
-mit Spielstand, Mod-Liste und dem, was du gemacht hast. Die Datei `factorio-current.log` hilft auch; mit
-der Map-Einstellung „Debug-Protokoll“ schreibt UTL zusätzliche Meldungen hinein.
+Im Spiel: UTL-Manager → Reiter **Alarme** → **Fehler melden**, oder `/utl-report` tippen.
+
+1. Das Fenster zeigt zuerst, was oft nur eine Einstellung ist (fehlendes Kabel, Bedarf unter der Schwelle, kein
+   Weg, Netz ohne Depot …). Bitte das zuerst prüfen.
+2. Häkchen „Ich habe die Hinweise und das FAQ geprüft“ setzen. Dann erscheint der Bericht, schon markiert –
+   Strg + C kopiert ihn. Hinein kommt nur, was du anhakst, nie Spielernamen oder Pfade.
+3. Den Link darunter in den Browser kopieren. Er öffnet ein GitHub-Formular; dort den Bericht einfügen.
+4. `factorio-current.log` und wenn möglich den Spielstand (die .zip aus dem Ordner `saves`) anhängen.
+
+Kein GitHub-Konto? Die [Diskussion auf dem Mod-Portal](https://mods.factorio.com/mod/UTLogistics/discussion)
+geht auch. Mit der Map-Einstellung „Debug-Protokoll“ schreibt UTL zusätzliche Meldungen ins Log.
+
+### Nach einem Absturz
+
+Hält das Spiel mit einem Fehler an, in dem UTL vorkommt, kann UTL selbst nichts mehr tun. Dann:
+
+- Den Fehlertext aus dem Factorio-Fenster kopieren.
+- Nach dem Neustart steht der Absturz in **`factorio-previous.log`** (nicht in `factorio-current.log`).
+- Ordner: Windows `%APPDATA%\Factorio`, Linux `~/.factorio`, macOS `~/Library/Application Support/factorio`.
+- Das [Absturz-Formular](https://github.com/Marcel1853/UTLogistics/issues/new?template=crash_report.yml) nehmen
+  und das Log und wenn möglich einen Spielstand von kurz vor dem Absturz anhängen.

@@ -50,6 +50,7 @@ In saves where “Unified Train Logistics” is already researched, new UTL rese
 | Alert: leftover and missing cargo | on | A train with leftover cargo in the depot, not empty at the requester, or loaded less at the provider. |
 | Alert: train problems | on | No path, no free depot, refueling failed, delivery cancelled, train stuck. |
 | Update notes in chat | on | After a UTL update, one short chat line about what's new, with a link to the tips & tricks page “New in UTL”. |
+| Show hints | on | “Next step” hints in the station window and warning signs in the manager's Networks tab. Why a train doesn't come is always shown. |
 | UTL Manager: width | 1040 | Width of the UTL Manager in pixels (at 100 % UI scale). Smaller if it doesn't fit on the screen. |
 | UTL Manager: height | 620 | Height of the UTL Manager in pixels (at 100 % UI scale). Smaller if it doesn't fit on the screen. |
 
@@ -105,6 +106,7 @@ values, for when a team is stuck.
 |---|---|---|
 | `/utl-status` | everyone | version, heartbeat, stations, trains in depots, running deliveries |
 | `/utl-admin` | admins | window for team leaders and team values |
+| `/utl-report` | everyone | window “Report a problem” |
 
 ## Performance
 

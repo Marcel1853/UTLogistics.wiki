@@ -38,7 +38,13 @@ How to use it:
   selection.
 - The window size can be set in Settings → Mod settings → Per player (“UTL Manager: width” and
   “height”). If the window doesn't fit on the screen, it gets smaller.
-- Click a station name to see the station on the map.
+- Click a good's icon (Stations, Depots, History, Statistics) to filter by that good.
+- The manager remembers tab, filter and search when you close it.
+- Click a station name to see the station on the map. Hover over it to see its coordinates; the Stations tab
+  shows them under the name.
+- In the Networks tab, a warning sign marks networks without a depot, without trains or with requested goods
+  nobody offers; the box at the top right says what's missing (can be turned off with “Show hints”).
+- In the Alerts tab, **Report a problem** helps you report a bug, see [FAQ](FAQ-and-troubleshooting#reporting-bugs).
 - Click a train to follow it.
 - The pin at the top right keeps the manager open when you open another window.
 - Long lists are split into pages of 200 rows, with buttons below the list.

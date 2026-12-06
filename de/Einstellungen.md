@@ -51,6 +51,7 @@ automatisch dazu.
 | Warnung: Restladung und Fehlmenge | an | Ein Zug mit Restladung im Depot, beim Abnehmer nicht leer oder beim Anbieter weniger geladen. |
 | Warnung: Zugprobleme | an | Kein Weg, kein freies Depot, Tanken fehlgeschlagen, Lieferung abgebrochen, Zug steckt fest. |
 | Update-Hinweise im Chat | an | Nach einem UTL-Update eine kurze Chat-Zeile, was neu ist, mit Link auf die Tipps-&-Tricks-Seite „Neu in UTL“. |
+| Hilfen anzeigen | an | Hinweise „Nächster Schritt“ im Stationsfenster und Warnzeichen im Reiter Netzwerke des Managers. Warum ein Zug nicht kommt, steht immer da. |
 | UTL-Manager: Breite | 1040 | Breite des UTL-Managers in Pixeln (bei 100 % UI-Skalierung). Kleiner, wenn er nicht auf den Bildschirm passt. |
 | UTL-Manager: Höhe | 620 | Höhe des UTL-Managers in Pixeln (bei 100 % UI-Skalierung). Kleiner, wenn er nicht auf den Bildschirm passt. |
 
@@ -107,6 +108,7 @@ Werte ändern kann, falls ein Team mal festhängt.
 |---|---|---|
 | `/utl-status` | alle | Version, Takt, Stationen, Züge in Depots, laufende Lieferungen |
 | `/utl-admin` | Admins | Fenster für Team-Leiter und Team-Werte |
+| `/utl-report` | alle | Fenster „Fehler melden“ |
 
 ## Leistung
 
