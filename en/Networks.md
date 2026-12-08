@@ -109,6 +109,21 @@ look like `[Iron ↔ Copper, Coal]` for a center and `[Copper → Iron]` for a p
 | “A network cannot be linked with itself.” | – |
 | “No free network – create one with “New”.” | All other networks are already in stars. |
 
+## Pausing
+
+Before rebuilding, it helps to let a network or a station run empty. There are three switches:
+
+- **Everything:** <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-pause-all.png" width="24" height="24" alt=""> the pause button in the shortcut bar (UTL logo with a red pause sign). One click pauses all
+  networks, a second click resumes. The UTL Manager then shows “ALL PAUSED” in its title bar.
+- **One network:** UTL Manager, tab “Networks”, select the network and click “Pause network”. The button turns
+  red (“Resume network”), and the list marks the network as paused.
+- **One station:** switch “Station paused” in the station window, “Values” tab. It also works with the signal
+  “UTL: Station paused” on a settings combinator or in a blueprint.
+
+Paused means: no new deliveries. Running deliveries finish, then the trains go to the depot and wait there.
+Trains from a paused depot don't get new jobs either. The station window shows why a station is paused, and
+the job output carries the signal “UTL: Paused” (1), for example for a lamp.
+
 ## Through the space elevator (Space Exploration)
 
 With Space Exploration, a network can also deliver through a finished space elevator. The network with

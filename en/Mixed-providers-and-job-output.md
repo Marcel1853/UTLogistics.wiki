@@ -53,6 +53,7 @@ with the station; you can't build or mine it yourself. It carries the station's 
 | | UTL: train loading here | same, at the provider | 1 |
 | | UTL: train unloading here | same, at the requester | 1 |
 | | UTL: Trains on their way here | while delivery trains are heading here (to the provider before loading, to the requester after) | number of trains |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-paused.png" width="24" height="24" alt=""> | UTL: Paused | while the station is paused – itself, its network or everything (see [Networks](Networks#pausing)) | 1 |
 
 ### Depot output
 
@@ -69,6 +70,7 @@ and off with “Depot output” in the “Values” tab. It carries:
 | UTL: Trains low on fuel | 1 if the train here should refuel, for example for a coal inserter that only runs when needed |
 | UTL: Trains free in depot | free trains in all depots with this name |
 | UTL: Trains on their way here | trains heading to this stop |
+| UTL: Paused | 1 while the depot, its network or everything is paused |
 
 The “loading here” and “unloading here” signals from the first table are for inserters that load and
 unload at the same stop, for example at a [storage](Storage#inserters-in-both-directions).

@@ -17,6 +17,10 @@ Freie Züge warten leer an Haltestellen mit der Rolle Depot.
 - Im Fahrplan des Zugs steht nur der Depot-Halt (Wartebedingung egal). Mehrere Depots dürfen gleich
   heißen. Ein Abstellbahnhof mit vielen gleichnamigen Depot-Gleisen ist der übliche Aufbau.
 - Ein Zug ist frei, wenn er an einem Depot hält, leer ist und auf Automatik steht.
+- Kommt ein Zug im Depot an, entfernt UTL alle anderen Halte aus seinem Fahrplan, zum Beispiel einen, den du
+  von Hand eingetragen hast. Unterbrechungen bleiben.
+- Du kannst an Depot-Haltestellen in Factorio ein Zuglimit setzen, zum Beispiel 2 für ein Depot mit Wartegleis.
+  Die Züge fahren dann nach Stationsnamen heim, und das Spiel sucht ein Depot, das noch Platz hat.
 - Das Netz des Depots legt fest, für welches Netz seine Züge fahren (siehe [Netzwerke](Netzwerke)).
 
 ### Haltestelle mit Depot-Namen, aber ohne Rolle
@@ -89,7 +93,9 @@ Auftrag oder zurück ins Depot. Das passiert, wenn
 - eine Lieferung abgebrochen wurde, zum Beispiel weil die Station abgerissen wurde,
 - ein Zug beim Abnehmer nicht leer wurde (die Entlade-Inaktivität ist abgelaufen).
 
-Ein Zug mit Ladung bekommt keinen neuen Auftrag, bis er leer ist.
+Ein Zug mit Ladung bekommt keinen neuen Auftrag, bis er leer ist. Eine Ausnahme: Ist die Restladung eine einzige
+Ware und wird genau diese Ware irgendwo gebraucht, bleibt der Zug im Depot und liefert sie mit seinem nächsten
+Auftrag.
 
 ### Was ein Cleanup annimmt
 

@@ -56,6 +56,7 @@ gibt die laufenden Aufträge der Station als Signale aus:
 | | UTL: Zug lädt hier | ebenso, beim Anbieter | 1 |
 | | UTL: Zug entlädt hier | ebenso, beim Abnehmer | 1 |
 | | UTL: Züge unterwegs hierher | solange Lieferzüge hierher fahren (zum Anbieter vor dem Laden, zum Abnehmer danach) | Anzahl Züge |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-paused.png" width="24" height="24" alt=""> | UTL: Pausiert | solange die Station pausiert ist – selbst, über ihr Netz oder alles (siehe [Netzwerke](Netzwerke#pausieren)) | 1 |
 
 ### Depot-Ausgabe
 
@@ -72,6 +73,7 @@ im Reiter „Werte“ mit „Depot-Ausgabe“ an- und ausschaltest. Sie gibt aus
 | UTL: Züge knapp an Treibstoff | 1, wenn der Zug hier tanken sollte, zum Beispiel für einen Kohle-Greifarm, der nur bei Bedarf läuft |
 | UTL: Züge frei im Depot | freie Züge in allen Depots mit diesem Namen |
 | UTL: Züge unterwegs hierher | Züge auf dem Weg zu dieser Haltestelle |
+| UTL: Pausiert | 1, solange das Depot, sein Netz oder alles pausiert ist |
 
 Die Signale „Zug lädt hier“ und „Zug entlädt hier“ aus der ersten Tabelle sind für Greifarme, die an
 derselben Haltestelle laden und entladen, zum Beispiel an einem [Lager](Lager#greifarme-in-beide-richtungen).

@@ -16,6 +16,10 @@ Free trains wait empty at stops with the Depot role.
 - The train's schedule only has the depot stop (any wait condition). Several depots can share a name.
   A train yard with lots of depot tracks of the same name is the usual setup.
 - A train is free when it's stopped at a depot, empty and in automatic mode.
+- When a train arrives at the depot, UTL removes all other stops from its schedule, for example a stop you
+  added by hand. Interrupts stay.
+- You can set a train limit on depot stops in Factorio, for example 2 for a depot with a waiting track. The
+  trains then drive home by station name, and the game picks a depot that still has room.
 - The depot's network decides which network its trains work for (see [Networks](Networks)).
 
 ### A stop with a depot's name but without the role
@@ -88,7 +92,8 @@ job or back to the depot. That happens when
 - a delivery was cancelled, for example because the station was removed,
 - a train didn't get empty at the requester (the unloading inactivity ran out).
 
-A train with cargo gets no new job until it's empty.
+A train with cargo gets no new job until it's empty. One exception: if the leftover is a single good and
+exactly this good is requested somewhere, the train stays in the depot and delivers it with its next job.
 
 ### What a cleanup accepts
 

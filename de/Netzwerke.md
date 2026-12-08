@@ -111,6 +111,22 @@ Partner.
 | „Ein Netz kann nicht mit sich selbst verbunden werden.“ | – |
 | „Kein freies Netz vorhanden – mit „Neu“ eins anlegen.“ | Alle anderen Netze sind schon in Sternen. |
 
+## Pausieren
+
+Vor einem Umbau hilft es, ein Netz oder eine Station leerlaufen zu lassen. Dafür gibt es drei Schalter:
+
+- **Alles:** <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-pause-all.png" width="24" height="24" alt=""> der Pause-Knopf in der Shortcut-Leiste (UTL-Logo mit rotem Pause-Zeichen). Ein Klick pausiert alle
+  Netze, ein zweiter setzt sie fort. Im UTL-Manager steht dann „ALLES PAUSIERT“ in der Titelleiste.
+- **Ein Netz:** UTL-Manager, Reiter „Netzwerke“, Netz auswählen und „Netz pausieren“ klicken. Der Knopf wird rot
+  („Netz fortsetzen“), und die Liste zeigt das Netz als pausiert.
+- **Eine Station:** Schalter „Station pausiert“ im Stationsfenster, Reiter „Werte“. Das geht auch mit dem Signal
+  „UTL: Station pausiert“ am Einstellungs-Kombinator oder in einer Blaupause.
+
+Pausiert heißt: keine neuen Lieferungen. Laufende Lieferungen fahren zu Ende, danach fahren die Züge ins Depot
+und warten dort. Züge aus einem pausierten Depot bekommen ebenfalls keine Aufträge. Das Stationsfenster zeigt,
+warum eine Station pausiert ist, und an der Auftrags-Ausgabe liegt das Signal „UTL: Pausiert“ (1), zum Beispiel
+für eine Lampe.
+
 ## Über den Weltraumaufzug (Space Exploration)
 
 Mit Space Exploration kann ein Netz auch durch einen fertigen Weltraumaufzug liefern. Das gleichnamige
