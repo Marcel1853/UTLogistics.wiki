@@ -50,7 +50,10 @@ zur nächsten passenden Tankstelle:
 - nur im eigenen Netz (oder Stern),
 - nur zu Tankstellen, deren Zuglänge passt.
 
-Dort wartet er, bis alle Loks voll sind, höchstens 30 s, und fährt dann weiter.
+Dort wartet er, bis alle Loks voll sind, höchstens 30 s ohne Nachschub, und fährt dann weiter. Mit der
+Map-Einstellung „Tanken bis (%)“ fährt er weiter, sobald seine leerste Lok diesen Stand erreicht, zum Beispiel
+70 %. Das spart Zeit an langsamen Tankstellen. UTL hält immer mindestens „Tanken unter“ + 10 ein, damit ein Zug
+nicht knapp unter der Grenze im Depot ankommt und gleich wieder tanken muss.
 
 Ist keine Tankstelle frei oder erreicht der Zug keine (zum Beispiel, weil das Netz nur eine Tankstelle
 für Schiffe hat), fährt er seinen Auftrag trotzdem. Erst unter dem Mindest-Treibstoff (Map-Einstellung
@@ -63,7 +66,7 @@ So baust du eine: Rolle Tankstelle, dazu Greifarme aus einer Kiste mit Brennstof
 
 > [!TIP]
 > Denk an jede Lok im Zug, auch an eine hinten, die nach vorn schaut, denn die verbraucht auch
-> Brennstoff. Der Zug wartet, bis alle Loks voll sind.
+> Brennstoff. Der Zug wartet, bis alle Loks voll sind (oder „Tanken bis (%)“ erreicht ist).
 
 - Ist gerade keine Tankstelle frei, bekommt ein Zug mit wenig Brennstoff keinen Auftrag und wartet im
   Depot. UTL versucht es alle 10 Sekunden neu.

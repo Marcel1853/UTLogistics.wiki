@@ -45,6 +45,22 @@ station roles, own trips, rebuilding trains, own parts in the windows).
 > UTL assigns a **station combinator** to its train stop through the wire on its output – so build it
 > without `raise_built`, connect the wire, then `script.raise_script_built({ entity = combinator })`.
 
+## What stays stable
+
+Other mods build on these things. UTL won't change them without a note in the changelog and on this page:
+
+- **Crafting tab:** item group `utl-trains` with order `"ab"`. Its rows (subgroups) can change; place your own
+  tab relative to the group, not to the rows. The group is missing only if the setting “Trains” tab is
+  *Automatic* and another mod already has a train tab – then the UTL items are in that tab. So check
+  `data.raw["item-group"]["utl-trains"]` in `data-final-fixes` before using it.
+- **Fuel stop:** UTL adds the fuel station as a *temporary* stop with the wait conditions `fuel_full` OR
+  `inactivity` 30 s (1800 ticks). For partial refuelling, use the map setting `utl-fuel-target`
+  (“Refuel up to (%)”) instead of changing the wait condition yourself.
+- **Settings and values:** `get_team_config(force, key)` for `fuel_threshold`, `fuel_minimum` and
+  `fuel_target` (map values, the same for every team), `get_station(unit).config.mode` (`"station"`,
+  `"depot"`, `"fuel"`, `"cleanup"` …), the setting names `utl-…` and the signal names `utl-…`.
+- Everything in [All functions](#all-functions) and the events, see `api_version`.
+
 ## All functions
 
 | Function | Short | Page |

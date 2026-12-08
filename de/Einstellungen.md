@@ -20,6 +20,7 @@ Karte („Karte“), ein paar nur für dich („Spieler“), und einige nur beim
 | Auftrags-Ausgabe an der Haltestelle | an | Die kleine Ausgabe neben jeder Haltestelle. Aus: Sie verschwindet. |
 | UTL-Funktionen brauchen Forschung | an | Ladesteuerung, Netzverbund und Lager brauchen erst Forschung. Aus: alles sofort frei, mit bis zu 3 Partnern je Netz. |
 | Tanken unter (%) | 40 | Fällt eine Lok darunter, fährt der Zug zur Tankstelle. 0 = aus. |
+| Tanken bis (%) | 100 | An der Tankstelle fährt der Zug weiter, sobald seine leerste Lok so viel hat. 100 = volltanken. Immer mindestens „Tanken unter“ + 10. |
 | Mindest-Treibstoff (%) | 10 | Darunter nimmt ein Zug keinen Auftrag mehr an (außer er kann unterwegs tanken) und bleibt mit einer Warnung im Depot. 0 = aus. |
 | Warnung „kein Zug“ nach (Minuten) | 5 | So lange darf eine Anfrage warten, bevor eine Warnung kommt. 0 = sofort. |
 | Warnung „Zug steckt fest“ nach (Minuten) | 5 | Steht ein Lieferzug so lange, ohne weiterzukommen (Signal, kein Weg, Ziel voll), kommt eine Warnung. UTL bricht nichts ab. 0 = aus. |

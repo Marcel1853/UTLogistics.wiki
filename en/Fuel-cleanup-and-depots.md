@@ -49,7 +49,10 @@ to the nearest fitting fuel station:
 - only in its own network (or linked star),
 - only to fuel stations whose train length fits.
 
-There it waits until all locomotives are full, at most 30 s, and then moves on.
+There it waits until all locomotives are full, at most 30 s without fuel coming in, and then moves on.
+With the map setting “Refuel up to (%)” it moves on as soon as its emptiest locomotive reaches that level,
+for example 70 %. That saves time at slow fuel stations. UTL always keeps at least “Refuel below” + 10, so a
+train doesn't arrive at the depot just below the limit and get sent back right away.
 
 If no fuel station is free or the train can't reach one (for example, the network only has a fuel
 station for ships), it does its job anyway. Only below the minimum fuel (map setting “Minimum fuel (%)”,
@@ -62,7 +65,7 @@ To build one: give a stop the role Fuel station and put inserters from a fuel ch
 
 > [!TIP]
 > Remember every locomotive in the train, including one at the back that faces forward, since it burns
-> fuel too. The train waits until all locomotives are full.
+> fuel too. The train waits until all locomotives are full (or “Refuel up to (%)” is reached).
 
 - If no fuel station is free right now, a train low on fuel gets no job and waits in the depot. UTL
   tries again every 10 seconds.

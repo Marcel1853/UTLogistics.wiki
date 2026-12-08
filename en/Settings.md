@@ -20,6 +20,7 @@ All settings are under Settings → Mod settings. Most apply to the whole map (�
 | Job output at the train stop | on | The small output next to every stop. Off: it disappears. |
 | UTL features need research | on | Loading control, network links and storage need research first. Off: everything is available right away, with up to 3 partners per network. |
 | Refuel below (%) | 40 | If a locomotive drops below this, the train goes to a fuel station. 0 = off. |
+| Refuel up to (%) | 100 | At the fuel station the train moves on once its emptiest locomotive has this much. 100 = fill up. Always at least “Refuel below” + 10. |
 | Minimum fuel (%) | 10 | Below this, a train takes no more jobs (unless it can stop for fuel on the way) and stays in the depot with an alert. 0 = off. |
 | “No train” alert after (minutes) | 5 | How long a request can wait before you get an alert. 0 = right away. |
 | “Train stuck” alert after (minutes) | 5 | If a delivery train stands this long without getting anywhere (signal, no path, destination full), you get an alert. UTL doesn't cancel anything. 0 = off. |

@@ -45,6 +45,22 @@ sich Daten abfragen, Stationen einstellen, Ereignisse empfangen – und ganze Mo
 > ihnen. Einen **Stations-Kombinator** ordnet UTL über das Kabel an seinem Ausgang der Haltestelle
 > zu – also ohne `raise_built` setzen, verkabeln, dann `script.raise_script_built({ entity = combinator })`.
 
+## Was stabil bleibt
+
+Andere Mods bauen auf diese Dinge. UTL ändert sie nicht ohne Hinweis im Changelog und auf dieser Seite:
+
+- **Crafting-Registerkarte:** Item-Gruppe `utl-trains` mit Sortierung `"ab"`. Ihre Zeilen (Untergruppen) können
+  sich ändern; richte eine eigene Registerkarte an der Gruppe aus, nicht an den Zeilen. Mit der Einstellung
+  Registerkarte „Züge“ = *Automatisch* fehlt die Gruppe nur, wenn eine andere Mod schon eine Zug-Registerkarte hat –
+  dann liegen die UTL-Sachen dort. Also in `data-final-fixes` erst `data.raw["item-group"]["utl-trains"]` prüfen.
+- **Tankhalt:** UTL setzt die Tankstelle als *temporären* Halt mit den Wartebedingungen `fuel_full` ODER
+  `inactivity` 30 s (1800 Ticks). Für Teil-Tanken die Karteneinstellung `utl-fuel-target` („Tanken bis (%)“)
+  nehmen, statt die Wartebedingung selbst zu ändern.
+- **Einstellungen und Werte:** `get_team_config(force, key)` für `fuel_threshold`, `fuel_minimum` und
+  `fuel_target` (Kartenwerte, für jedes Team gleich), `get_station(unit).config.mode` (`"station"`, `"depot"`,
+  `"fuel"`, `"cleanup"` …), die Einstellungsnamen `utl-…` und die Signalnamen `utl-…`.
+- Alles unter [Alle Funktionen](#alle-funktionen) und die Ereignisse, siehe `api_version`.
+
 ## Alle Funktionen
 
 | Funktion | Kurz | Seite |
