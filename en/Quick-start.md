@@ -12,6 +12,11 @@ and [Networks](Networks).
   “Circuit network” and unlocks the UTL train stop and the UTL station combinator.
 - A train, a chest with goods and a chest to deliver into.
 
+> [!TIP]
+> The UTL items are in the **“Trains” tab** of the crafting menu, together with rails, signals, locomotives
+> and wagons (also from other mods). You can turn this sorting off: Settings → Mod settings → Startup →
+> “Trains” tab → Off, see [Settings](Settings).
+
 > [!NOTE]
 > The later research (“UTL: Loading control”, “UTL: Network links I–III”) isn't needed to get started.
 > If you turn off the map setting “UTL features need research”, everything is available right away,

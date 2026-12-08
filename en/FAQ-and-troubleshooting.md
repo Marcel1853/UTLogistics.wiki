@@ -89,6 +89,19 @@ same network that accepts this good (section “Cleanup: what may come here”),
 These need research: “UTL: Loading control” for wagon filters and the job output, “UTL: Network links
 I–III” for partners. Or turn off the map setting “UTL features need research”.
 
+## The “Trains” tab in the crafting menu
+
+UTL sorts rails, signals, train stops, locomotives, wagons and train combinators, also from other mods,
+into its own “Trains” tab. If another mod already has a train tab, the UTL items go there and UTL doesn't
+re-sort anything else. You don't want the tab or another mod sorts things differently? Settings → Mod
+settings → Startup → **“Trains” tab**:
+
+- **Automatic** (default): as described above.
+- **Always UTL tab:** UTL moves all train items into its tab, even if another mod has one.
+- **Off:** nothing is re-sorted; only the UTL items themselves are in the UTL tab.
+
+It's a startup setting, so the game restarts after changing it. Details: [Settings](Settings).
+
 ## Ctrl + Shift + U doesn't work
 
 On Linux, IBus sometimes grabs it. Use Ctrl + Alt + U or the locomotive button in the shortcut bar

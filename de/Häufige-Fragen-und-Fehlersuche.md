@@ -92,6 +92,19 @@ volles Cleanup.
 Die brauchen Forschung: „UTL: Ladesteuerung“ für Wagenfilter und Auftrags-Ausgabe, „UTL: Netzverbund
 I–III“ für Partner. Oder du schaltest die Map-Einstellung „UTL-Funktionen brauchen Forschung“ aus.
 
+## Die Registerkarte „Züge“ im Crafting-Menü
+
+UTL sortiert Schienen, Signale, Haltestellen, Loks, Wagen und Zug-Kombinatoren, auch aus anderen Mods, in eine
+eigene Registerkarte „Züge“. Hat eine andere Mod schon eine Zug-Registerkarte, kommen die UTL-Sachen dort hinein,
+und UTL sortiert sonst nichts um. Du willst die Registerkarte nicht, oder eine andere Mod sortiert anders?
+Einstellungen → Mod-Einstellungen → Start → **Registerkarte „Züge“**:
+
+- **Automatisch** (Standard): wie oben beschrieben.
+- **Immer UTL-Registerkarte:** UTL holt alle Zug-Sachen in seine Registerkarte, auch wenn eine andere Mod eine hat.
+- **Aus:** nichts wird umsortiert, nur die UTL-Sachen selbst liegen in der UTL-Registerkarte.
+
+Es ist eine Start-Einstellung, das Spiel startet nach dem Ändern neu. Mehr: [Einstellungen](Einstellungen).
+
 ## Strg + Umschalt + U geht nicht
 
 Unter Linux fängt IBus die Taste manchmal ab. Nimm dann Strg + Alt + U oder den Lok-Knopf in der

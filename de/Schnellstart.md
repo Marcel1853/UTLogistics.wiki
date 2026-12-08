@@ -12,6 +12,11 @@ In fünf Schritten zum ersten automatischen Zug. Danach geht es weiter mit
   „Schaltungsnetze“ und schaltet die UTL-Haltestelle und den UTL-Stations-Kombinator frei.
 - Einen Zug, eine Kiste mit Ware und eine Kiste, in die geliefert werden soll.
 
+> [!TIP]
+> Die UTL-Sachen findest du in der **Registerkarte „Züge“** im Crafting-Menü, zusammen mit Schienen, Signalen,
+> Loks und Wagen (auch aus anderen Mods). Das Umsortieren lässt sich abschalten: Einstellungen →
+> Mod-Einstellungen → Start → Registerkarte „Züge“ → Aus, siehe [Einstellungen](Einstellungen).
+
 > [!NOTE]
 > Die späteren Forschungen („UTL: Ladesteuerung“, „UTL: Netzverbund I–III“) brauchst du für den
 > Anfang nicht. Schaltest du die Map-Einstellung „UTL-Funktionen brauchen Forschung“ aus, ist alles
