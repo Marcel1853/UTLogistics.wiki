@@ -96,6 +96,7 @@ Andere Mods bauen auf diese Dinge. UTL ändert sie nicht ohne Hinweis im Changel
 | `get_stations` | Stationen nach Filter | [Abfragen](API-Abfragen) |
 | `get_statistics` | Statistik | [Abfragen](API-Abfragen) |
 | `get_team_config` | Team-Wert | [Abfragen](API-Abfragen) |
+| `get_rights` | Rechte eines Spielers | [Abfragen](API-Abfragen) |
 | `get_train` | was UTL über einen Zug weiß | [Abfragen](API-Abfragen) |
 | `get_trains_at_station` | Züge an bzw. unterwegs zu einer Station | [Abfragen](API-Abfragen) |
 | `hold_train` | Zug festhalten | [Add-ons: Züge umbauen](API-Add-on-Züge-umbauen) |
@@ -126,6 +127,7 @@ Andere Mods bauen auf diese Dinge. UTL ändert sie nicht ohne Hinweis im Changel
 | `tag_blueprint` | UTL-Einstellungen in eine Blaupause schreiben | [Einstellen](API-Einstellen) |
 | `train_transfer_started` / `train_transfer_finished` | Zug zieht um (ältere Form von `begin`/`end_train_change`) | [Add-ons: Züge umbauen](API-Add-on-Züge-umbauen) |
 | `unlink_networks` | Netzverbindung lösen | [Einstellen](API-Einstellen) |
+| `set_rights` | Recht geben oder entziehen | [Einstellen](API-Einstellen) |
 
 > [!NOTE]
 > Der Quelltext steht auf [GitHub](https://github.com/Marcel1853/UTLogistics) in `scripts/api/`

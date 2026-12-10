@@ -120,6 +120,9 @@ Before rebuilding, it helps to let a network or a station run empty. There are t
 - **One station:** switch “Station paused” in the station window, “Values” tab. It also works with the signal
   “UTL: Station paused” on a settings combinator or in a blueprint.
 
+Pausing a network or everything is for admins, team leaders and members with the right (UTL Manager, tab
+[Rights](UTL-Manager-and-alerts#rights)); “everything” means everything of your own team.
+
 Paused means: no new deliveries. Running deliveries finish, then the trains go to the depot and wait there.
 Trains from a paused depot don't get new jobs either. The station window shows why a station is paused, and
 the job output carries the signal “UTL: Paused” (1), for example for a lamp.

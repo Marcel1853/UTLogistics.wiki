@@ -96,6 +96,7 @@ Other mods build on these things. UTL won't change them without a note in the ch
 | `get_stations` | stations by filter | [Queries](API-Queries) |
 | `get_statistics` | statistics | [Queries](API-Queries) |
 | `get_team_config` | team value | [Queries](API-Queries) |
+| `get_rights` | rights of a player | [Queries](API-Queries) |
 | `get_train` | what UTL knows about a train | [Queries](API-Queries) |
 | `get_trains_at_station` | trains at or heading to a station | [Queries](API-Queries) |
 | `hold_train` | hold a train | [Add-ons: rebuilding trains](API-Add-on-rebuilding-trains) |
@@ -126,6 +127,7 @@ Other mods build on these things. UTL won't change them without a note in the ch
 | `tag_blueprint` | write UTL settings into a blueprint | [Configuring](API-Configuring) |
 | `train_transfer_started` / `train_transfer_finished` | a train moves (older form of `begin`/`end_train_change`) | [Add-ons: rebuilding trains](API-Add-on-rebuilding-trains) |
 | `unlink_networks` | unlink networks | [Configuring](API-Configuring) |
+| `set_rights` | give or take a right | [Configuring](API-Configuring) |
 
 > [!NOTE]
 > The source is on [GitHub](https://github.com/Marcel1853/UTLogistics) in `scripts/api/`

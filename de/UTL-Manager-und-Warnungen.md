@@ -28,6 +28,7 @@
 | **Statistik** | Durchsatz je Ware (geliefert in den letzten 10 Minuten und der letzten Stunde) und je Zug die Lieferungen und die Auslastung (Anteil der Zeit mit Auftrag); „Statistik zurücksetzen“ fängt neu an |
 | **Alarme** | die letzten 100 Warnungen, gleiche zusammengefasst („×3“); „Zeigen“ springt zur Stelle, auch bei Warnungen, die du als Factorio-Alarm ausgeschaltet hast |
 | **Einstellungen** | die Lade-Werte (Inaktivität, Verknüpfung, Nachladen); Admins sehen darunter alle Kartenwerte, siehe [Einstellungen](Einstellungen) |
+| **Rechte** | nur für Admins und Team-Leiter: die Team-Leiter, und welche Mitglieder pausieren, Netze verbinden oder Team-Werte ändern dürfen, siehe [unten](#rechte) |
 
 So bedienst du ihn:
 
@@ -83,6 +84,26 @@ Eine Auswahl neben der Lupe legt fest, was du siehst:
 
 Gleichnamige Depots auf verschiedenen Planeten bleiben getrennt, und das Inventar zählt nur den gewählten
 Planeten. Ohne Space Age ist die Auswahl ausgeblendet.
+
+### Rechte
+
+Admins und Team-Leiter („Verwalter“) dürfen alles. Alle anderen nutzen die normalen UTL-Funktionen, bis ein
+Verwalter ihnen ein Recht gibt. Den Reiter **Rechte** sehen nur Verwalter:
+
+- **Team-Leiter:** hier ernennen und entfernen (stand früher im Reiter Einstellungen). Leiter gibt es nur mit
+  Teams; ohne Teams verwalten nur Admins.
+- **Team** (nur Admins): auswählen, welches Team verwaltet wird.
+- **Mitglieder:** links ein Mitglied wählen, rechts die Rechte setzen:
+
+| Recht | Bedeutung |
+|---|---|
+| Netze pausieren | Netze pausieren und fortsetzen – alle Netze oder bestimmte |
+| Alle Lieferungen pausieren | den Pause-Knopf in der Shortcut-Leiste für das ganze Team benutzen |
+| Netze verbinden | Netze im Manager und im Stationsfenster verbinden und trennen – alle oder bestimmte |
+| Team-Werte ändern | die Lade-Werte im Reiter Einstellungen ändern |
+
+Rechte gehören zu einem Team: Sie verfallen, wenn ein Spieler das Team wechselt oder das Spiel verlässt.
+Stationseinstellungen sind nicht betroffen; wer welches Fenster öffnen darf, regeln Factorios Berechtigungsgruppen.
 
 ### Teams
 

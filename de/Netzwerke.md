@@ -122,6 +122,9 @@ Vor einem Umbau hilft es, ein Netz oder eine Station leerlaufen zu lassen. Dafü
 - **Eine Station:** Schalter „Station pausiert“ im Stationsfenster, Reiter „Werte“. Das geht auch mit dem Signal
   „UTL: Station pausiert“ am Einstellungs-Kombinator oder in einer Blaupause.
 
+Netze oder alles pausieren dürfen Admins, Team-Leiter und Mitglieder mit dem Recht (UTL-Manager, Reiter
+[Rechte](UTL-Manager-und-Warnungen#rechte)); „alles“ heißt alles im eigenen Team.
+
 Pausiert heißt: keine neuen Lieferungen. Laufende Lieferungen fahren zu Ende, danach fahren die Züge ins Depot
 und warten dort. Züge aus einem pausierten Depot bekommen ebenfalls keine Aufträge. Das Stationsfenster zeigt,
 warum eine Station pausiert ist, und an der Auftrags-Ausgabe liegt das Signal „UTL: Pausiert“ (1), zum Beispiel

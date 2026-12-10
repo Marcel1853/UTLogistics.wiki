@@ -32,6 +32,7 @@ remote.call("utl", "configure_station", unit, { mode = "storage", storage = {
 | `link_networks(surface_index, center, partner, force?)` | link two networks to a star; limit as in the game from research. Returns `true` or the reason as text. |
 | `unlink_networks(surface_index, a, b, force?)` | remove a link |
 | `set_team_config(force_name, key, value)` | set a team value: `load_timeout`, `unload_timeout` (seconds), `timeout_mode` (`"and"`/`"or"`); `nil` = map value. Team values only count when there are teams. |
+| `set_rights(force_name, player_index, key, value)` | give or take a right (`key` = `"pause"`, `"pause_all"`, `"links"`, `"team_values"`; `value` = `nil`, `true` or for pause/links a list of network names). Returns `true` or `false`. Since `api_version` 2. |
 | `set_map_config(setting, value)` | set a map value as in the UTL Manager, e.g. `set_map_config("utl-load-timeout", 10)` or `set_map_config("utl-debug-log", true)`; `nil` = back to the mod settings value. Checks type and limits, returns `true` or `false`. |
 | `set_elevator_network(force_name, network, on)` | set the switch "deliver via the space elevator" for a network (only with Space Exploration) |
 

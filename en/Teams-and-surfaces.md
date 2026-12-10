@@ -17,6 +17,8 @@ Each team works on its own:
   matters because schedules in the game only know names, not teams.
 - A train that ends up at another team's depot doesn't count as free there. It moves to a depot of its
   own team.
+- Team leaders give members rights (pause, link networks, team values) in the manager’s Rights tab, see
+  [UTL Manager](UTL-Manager-and-alerts#rights). Pausing everything applies to your own team only.
 - Each team can have its own loading values, managed by its team leaders, see
   [Settings](Settings#with-teams).
 

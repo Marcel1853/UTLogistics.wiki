@@ -32,6 +32,7 @@ remote.call("utl", "configure_station", unit, { mode = "storage", storage = {
 | `link_networks(surface_index, center, partner, force?)` | zwei Netze zu einem Stern verbinden; Grenze wie im Spiel aus der Forschung. Liefert `true` oder den Grund als Text. |
 | `unlink_networks(surface_index, a, b, force?)` | Verbindung lösen |
 | `set_team_config(force_name, key, value)` | Team-Wert setzen: `load_timeout`, `unload_timeout` (Sekunden), `timeout_mode` (`"and"`/`"or"`); `nil` = Kartenwert. Team-Werte zählen nur, wenn es Teams gibt. |
+| `set_rights(force_name, player_index, key, value)` | Recht geben oder entziehen (`key` = `"pause"`, `"pause_all"`, `"links"`, `"team_values"`; `value` = `nil`, `true` oder bei pause/links eine Liste von Netznamen). Liefert `true` oder `false`. Seit `api_version` 2. |
 | `set_map_config(setting, value)` | Kartenwert setzen wie im UTL-Manager, z. B. `set_map_config("utl-load-timeout", 10)` oder `set_map_config("utl-debug-log", true)`; `nil` = wieder der Wert aus den Mod-Einstellungen. Prüft Typ und Grenzen, liefert `true` oder `false`. |
 | `set_elevator_network(force_name, network, on)` | Schalter „Über den Weltraumaufzug liefern“ für ein Netz setzen (nur mit Space Exploration wirksam) |
 

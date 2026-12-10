@@ -46,7 +46,8 @@ All queries return copies. The basics (stations, trains, goods keys) are on the 
 |---|---|
 | `get_networks(surface_index, force?)` | network names on a surface for a team, sorted |
 | `get_network_star(surface_index, name, force?)` | star of a network: `role`, `center`, `partners` |
-| `get_team_config(force_name, key)` | effective team value (own value or map value): `load_timeout`, `unload_timeout`, `timeout_mode` |
+| `get_team_config(force_name, key)` | effective team value (own value or map value): `load_timeout`, `unload_timeout`, `timeout_mode`; other keys give the map value, e.g. `fuel_threshold`, `fuel_minimum`, `fuel_target` |
+| `get_rights(force_name, player_index)` | rights given to a player: `{ pause = true \| { [network] = true }, pause_all = true, links = …, team_values = true }`, empty if none (admins and leaders may do everything anyway) |
 | `get_elevators()` | space elevators (Space Exploration only): per side `unit`, `stop`, `opposite`, `surface`, `ok` (finished and powered) |
 
 ## Network combinator, statistics, alerts

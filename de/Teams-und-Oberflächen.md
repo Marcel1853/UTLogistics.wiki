@@ -17,6 +17,8 @@ Jedes Team arbeitet für sich:
   weil Fahrpläne im Spiel nur Namen kennen, keine Teams.
 - Ein Zug, der am Depot eines anderen Teams landet, gilt dort nicht als frei. Er fährt zu einem Depot
   seines eigenen Teams.
+- Team-Leiter geben Mitgliedern Rechte (pausieren, Netze verbinden, Team-Werte) im Reiter Rechte des Managers,
+  siehe [UTL-Manager](UTL-Manager-und-Warnungen#rechte). „Alles pausieren“ gilt nur fürs eigene Team.
 - Jedes Team kann eigene Lade-Werte haben, verwaltet von seinen Team-Leitern, siehe
   [Einstellungen](Einstellungen#mit-teams).
 

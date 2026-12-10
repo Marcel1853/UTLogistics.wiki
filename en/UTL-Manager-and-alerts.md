@@ -28,6 +28,7 @@
 | **Statistics** | throughput per good (delivered in the last 10 minutes and the last hour), and per train its deliveries and utilization (share of time with a job); “Reset statistics” starts over |
 | **Alerts** | the last 100 alerts, with repeats merged (“×3”); “Show” jumps to the spot, also for alerts you turned off as Factorio alerts |
 | **Settings** | the loading values (inactivity, how they combine, topping up); admins also see all map values below, see [Settings](Settings) |
+| **Rights** | only for admins and team leaders: the team leaders, and which members may pause, link networks or change team values, see [below](#rights) |
 
 How to use it:
 
@@ -82,6 +83,26 @@ A drop-down next to the magnifier picks what's shown:
 
 Depots with the same name on different planets stay separate, and the inventory only counts the chosen
 planet. Without Space Age the drop-down is hidden.
+
+### Rights
+
+Admins and team leaders (“managers”) may do everything. Everyone else may only use the normal UTL features
+until a manager gives them a right. The **Rights** tab is only visible to managers:
+
+- **Team leaders:** add and remove them here (before, this was in the Settings tab). Leaders only exist with
+  teams; without teams only admins manage.
+- **Team** (admins only): choose which team to manage.
+- **Members:** pick a member on the left, set the rights on the right:
+
+| Right | Meaning |
+|---|---|
+| Pause networks | pause and resume networks – for all networks or certain ones |
+| Pause all deliveries | use the pause button in the shortcut bar for the whole team |
+| Link networks | link and unlink networks in the manager and the station window – all or certain ones |
+| Change team values | change the loading values in the Settings tab |
+
+Rights belong to a team: they are gone when a player changes team or leaves the game. Station settings are
+not affected; who may open which window is up to Factorio's permission groups.
 
 ### Teams
 

@@ -46,7 +46,8 @@ Alle Abfragen liefern Kopien. Grundlagen (Stationen, Züge, Waren-Schlüssel) st
 |---|---|
 | `get_networks(surface_index, force?)` | Netznamen auf einer Oberfläche für ein Team, sortiert |
 | `get_network_star(surface_index, name, force?)` | Stern eines Netzes: `role`, `center`, `partners` |
-| `get_team_config(force_name, key)` | gültiger Team-Wert (eigener Wert oder Kartenwert): `load_timeout`, `unload_timeout`, `timeout_mode` |
+| `get_team_config(force_name, key)` | gültiger Team-Wert (eigener Wert oder Kartenwert): `load_timeout`, `unload_timeout`, `timeout_mode`; andere Schlüssel liefern den Kartenwert, z. B. `fuel_threshold`, `fuel_minimum`, `fuel_target` |
+| `get_rights(force_name, player_index)` | zugeteilte Rechte eines Spielers: `{ pause = true \| { [netz] = true }, pause_all = true, links = …, team_values = true }`, leer ohne Rechte (Admins und Leiter dürfen ohnehin alles) |
 | `get_elevators()` | Weltraumaufzüge (nur mit Space Exploration): je Seite `unit`, `stop`, `opposite`, `surface`, `ok` (fertig und mit Strom) |
 
 ## Netz-Kombinator, Statistik, Warnungen
