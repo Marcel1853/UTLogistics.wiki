@@ -58,5 +58,5 @@ sehr, am besten in der [Diskussion](https://mods.factorio.com/mod/UTLogistics/di
 
 [Apache 2.0](https://github.com/Marcel1853/UTLogistics/blob/main/LICENSE). Wenn du UTL weitergibst, gib `LICENSE` und `NOTICE` mit und nenne das Original.
 
-This wiki describes version **0.0.33**.
-Dieses Wiki beschreibt Version **0.0.33**.
+This wiki describes version **0.0.34**.
+Dieses Wiki beschreibt Version **0.0.34**.
