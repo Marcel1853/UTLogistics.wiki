@@ -17,7 +17,7 @@ UTL hat zwei Bauteile, die dasselbe können. Nimm, was dir besser gefällt.
 
 Der Kombinator ist praktisch für Bahnhöfe, die du schon hast: daneben stellen, den Ausgang mit der
 Haltestelle verbinden und die Kisten an den Eingang. Solange der Ausgang an keiner Haltestelle hängt,
-steht im Fenster „Keine Haltestelle: Ausgang mit einer normalen Haltestelle verkabeln“.
+steht im Fenster „Keine Haltestelle: Ausgang mit einer normalen Haltestelle verkabeln“. Er öffnet sich wie eine Haltestelle auch von weitem per Klick.
 
 ### Häfen (Cargo Ships)
 
@@ -82,6 +82,11 @@ einem Konstant-Kombinator oder einer eigenen Schaltung.
 Der Abschnitt Anforderungen hat 20 Slots. Linksklick wählt die Ware oder ändert die Menge (in Stück
 oder Stapeln), Rechtsklick leert den Slot. Das wirkt wie ein Konstant-Kombinator mit negativen Werten
 am Eingang, nur ohne Kabel.
+
+Mit der Pipette (Q) nimmst du die Ware eines gefüllten Slots in die Hand. Andersherum geht es auch: Klick mit
+einer Ware in der Hand auf einen leeren Slot, und sie ist eingetragen.
+
+![Pipette im Stationsfenster: Maus auf die Ware, Q drücken, und sie ist in der Hand](https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-pipette.png)
 
 Die Menge ist der Bestand, den du haben willst, und geliefert wird nur, was fehlt:
 

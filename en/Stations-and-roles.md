@@ -17,7 +17,7 @@ UTL has two building blocks that do the same thing. Use whichever you like.
 
 The combinator is handy for stations you already have: put it next to the stop, wire its output to the
 stop and the chests to its input. Until the output is connected to a stop, its window says “No train
-stop: wire the output to a normal train stop”.
+stop: wire the output to a normal train stop”. Like a train stop, it opens with a click from far away.
 
 ### Ports (Cargo Ships)
 
@@ -82,6 +82,11 @@ combinator or your own circuit.
 The Requests section has 20 slots. Left-click picks the good or changes the amount (in items or
 stacks), right-click clears the slot. It works like a constant combinator with negative values on the
 input, without the wires.
+
+The pipette (Q) puts the good of a filled slot in your hand. It works the other way round too: click an empty
+slot while holding a good, and it's entered there.
+
+![Pipette in the station window: hover over a good, press Q, and it's in your hand](https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-pipette.png)
 
 The amount is the stock you want to have, and only what's missing gets delivered:
 

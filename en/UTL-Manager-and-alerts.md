@@ -40,6 +40,11 @@ How to use it:
 - The window size can be set in Settings → Mod settings → Per player (“UTL Manager: width” and
   “height”). If the window doesn't fit on the screen, it gets smaller.
 - Click a good's icon (Stations, Depots, History, Statistics) to filter by that good.
+- The pipette (Q) on a good's icon puts that good in your hand. Click the Filter button with it, and the manager
+  filters by it. If you're already holding something, Q puts that away first. If you
+  don't carry the good, you get a ghost as usual, and for fluids just the icon – both are enough for filters and
+  request slots. It also works in the station window
+  and the network combinator.
 - The manager remembers tab, filter and search when you close it.
 - Click a station name to see the station on the map. Hover over it to see its coordinates; the Stations tab
   shows them under the name.
@@ -54,6 +59,8 @@ How to use it:
 ![Ware filter set to copper plate: the Stations tab only shows the two stations with copper plates](https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-manager-ware-filter.png)
 
 ![Ware filter set to copper plate: the inventory only shows this good, with its details already open](https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-manager-ware-filter-inventory.png)
+
+![Pipette in the manager: Q on the train's iron plate, then a click on the filter – only this train stays in the list](https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-pipette-filter.png)
 
 ### Train states
 

@@ -40,6 +40,11 @@ So bedienst du ihn:
 - Die Fenstergröße stellst du unter Einstellungen → Mod-Einstellungen → Spieler ein („UTL-Manager:
   Breite“ und „Höhe“). Passt das Fenster nicht auf den Bildschirm, wird es kleiner.
 - Klick auf ein Waren-Symbol (Stationen, Depots, Verlauf, Statistik) filtert nach dieser Ware.
+- Die Pipette (Q) auf einem Waren-Symbol gibt dir die Ware in die Hand. Klick damit auf den Filter-Knopf, und der
+  Manager filtert danach. Hast du schon etwas in der Hand, legt Q es erst ab.
+  Hast du die Ware nicht dabei, bekommst du wie sonst auch einen Geist in die Hand, bei Flüssigkeiten nur das
+  Symbol – für Filter und Anforderungs-Slots reicht beides. Das geht auch im Stationsfenster
+  und im Netz-Kombinator.
 - Reiter, Filter und Suche bleiben beim Schließen gemerkt.
 - Klick auf einen Stationsnamen zeigt die Station auf der Karte. Der Tooltip zeigt ihre Koordinaten, im Reiter
   Stationen stehen sie unter dem Namen.
@@ -55,6 +60,8 @@ So bedienst du ihn:
 ![Waren-Filter auf Kupferplatte: Der Reiter Stationen zeigt nur die zwei Stationen mit Kupferplatten](https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-manager-ware-filter.png)
 
 ![Waren-Filter auf Kupferplatte: Das Inventar zeigt nur diese Ware, die Details sind gleich offen](https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-manager-ware-filter-inventory.png)
+
+![Pipette im Manager: Q auf die Eisenplatte beim Zug, dann Klick auf den Filter – nur dieser Zug bleibt in der Liste](https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-pipette-filter.png)
 
 ### Zustände eines Zugs
 
