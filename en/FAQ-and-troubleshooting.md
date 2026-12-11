@@ -117,6 +117,12 @@ one. Give your trains a schedule with only the depot. Make a backup first.
 Yes, but the UTL train stops and combinators disappear along with their settings, and trains lose their
 temporary stops. Make a backup first.
 
+## Can I contribute or suggest something?
+
+Yes, please! Anyone may open a pull request or an issue on [GitHub](https://github.com/Marcel1853/UTLogistics), or
+write in the [discussion](https://mods.factorio.com/mod/UTLogistics/discussion) on the mod page. I keep thinking about
+what could be changed, made simpler or added to UTL, but I don't see everything myself.
+
 ## Reporting bugs
 
 In the game: UTL Manager → tab **Alerts** → **Report a problem**, or type `/utl-report`.

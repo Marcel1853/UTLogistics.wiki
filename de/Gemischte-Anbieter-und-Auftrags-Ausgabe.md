@@ -43,12 +43,13 @@ einem Auftrag über 1000 Kupfer nimmt der Wagen nur Kupfer, also lädt der Greif
 Neben jeder Haltestelle steht eine kleine Auftrags-Ausgabe, ein kleiner blauer Schaltkasten (die
 Depot-Ausgabe ist grün; ein paar ältere Bilder auf dieser Seite zeigen noch das alte Aussehen). UTL
 setzt und entfernt sie zusammen mit der Station; selbst bauen oder abbauen kannst du sie nicht. Sie
-gibt die laufenden Aufträge der Station als Signale aus:
+gibt den Auftrag des Zugs, der gerade an der Station steht, als Signale aus. Fahren mehrere Züge hierher,
+zählt immer nur der am Bahnsteig:
 
 | | Signal | Wann | Wert |
 |---|---|---|---|
-| | Ware (Gegenstand oder Flüssigkeit) | beim Anbieter, solange Lieferungen offen sind | positiv: so viel soll hier geladen werden |
-| | Ware (Gegenstand oder Flüssigkeit) | beim Abnehmer, solange Lieferungen unterwegs sind | negativ: so viel kommt hier an |
+| | Ware (Gegenstand oder Flüssigkeit) | beim Anbieter, solange ein Zug hier lädt | positiv: so viel soll dieser Zug hier laden |
+| | Ware (Gegenstand oder Flüssigkeit) | beim Abnehmer, solange ein Zug hier entlädt | negativ: so viel bringt dieser Zug |
 | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-train-id.png" width="24" height="24" alt=""> | UTL: Zug-Nummer | solange ein Lieferzug am Bahnsteig steht | die Nummer des Zugs |
 | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-train-length.png" width="24" height="24" alt=""> | UTL: Zuglänge (Teile) | ebenso | Loks + Wagen |
 | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-train-locos.png" width="24" height="24" alt=""> | UTL: Loks im Zug | ebenso | Anzahl Loks |
@@ -114,4 +115,8 @@ läuft.
 <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-locked-slots.png" width="40" height="40" alt="">
 
 Mit „Gesperrte Slots pro Wagen“ (Reiter „Werte“, beim Anbieter) bleiben beim Beladen so viele Slots je
-Wagen frei. UTL rechnet den Zug entsprechend kleiner.
+Wagen und je Ware frei. UTL rechnet den Zug entsprechend kleiner. Dort legt ein Greifarm ab, was er noch in der
+Hand hat.
+
+Beispiel: ein Wagen mit 40 Slots, 2 gesperrt. Mit einer Ware bestellt UTL höchstens 38 Slots, mit zwei Waren
+höchstens 36.

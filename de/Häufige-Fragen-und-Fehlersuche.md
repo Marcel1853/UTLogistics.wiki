@@ -120,6 +120,12 @@ alte. Gib deinen Zügen einen Fahrplan nur mit dem Depot. Mach vorher eine Siche
 Ja, aber die UTL-Haltestellen und -Kombinatoren verschwinden dann samt Einstellungen, und Züge verlieren
 ihre vorübergehenden Halte. Mach vorher eine Sicherung.
 
+## Darf ich mitmachen oder etwas vorschlagen?
+
+Ja, gerne! Jeder darf auf [GitHub](https://github.com/Marcel1853/UTLogistics) einen Pull-Request oder ein Issue
+aufmachen oder in die [Diskussion](https://mods.factorio.com/mod/UTLogistics/discussion) auf der Mod-Seite schreiben.
+Ich überlege ständig, was man an UTL ändern, vereinfachen oder ergänzen kann, sehe aber selbst nicht alles.
+
 ## Fehler melden
 
 Im Spiel: UTL-Manager → Reiter **Alarme** → **Fehler melden**, oder `/utl-report` tippen.

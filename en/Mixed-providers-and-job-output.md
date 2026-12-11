@@ -40,12 +40,13 @@ of 1000 copper, the wagon only takes copper, so the inserter only loads copper.
 
 Next to every train stop there is a small job output, a small blue switch box (the depot output is
 green; some older pictures on this page still show the old look). UTL places and removes it together
-with the station; you can't build or mine it yourself. It carries the station's current jobs as signals:
+with the station; you can't build or mine it yourself. It carries the job of the train standing at the
+station as signals. If several trains are heading here, only the one at the platform counts:
 
 | | Signal | When | Value |
 |---|---|---|---|
-| | Good (item or fluid) | at the provider, while deliveries are open | positive: this much is to be loaded here |
-| | Good (item or fluid) | at the requester, while deliveries are on the way | negative: this much is coming here |
+| | Good (item or fluid) | at the provider, while a train is loading here | positive: this much is to be loaded by this train |
+| | Good (item or fluid) | at the requester, while a train is unloading here | negative: this much this train brings |
 | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-train-id.png" width="24" height="24" alt=""> | UTL: Train number | while a delivery train is at the stop | the train's number |
 | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-train-length.png" width="24" height="24" alt=""> | UTL: Train length (carriages) | same | locomotives + wagons |
 | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-train-locos.png" width="24" height="24" alt=""> | UTL: Locomotives in the train | same | number of locomotives |
@@ -108,5 +109,8 @@ platform. Or use the train length to run only some of the inserters for short tr
 
 <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-locked-slots.png" width="40" height="40" alt="">
 
-With “Locked slots per wagon” (“Values” tab, at the provider), this many slots per wagon stay empty
-when loading. UTL counts the train as that much smaller.
+With “Locked slots per wagon” (“Values” tab, at the provider), this many slots per wagon and per good
+stay empty when loading. UTL counts the train as that much smaller. Inserters use them to empty their hands.
+
+Example: a wagon with 40 slots, 2 of them locked. With one good UTL orders at most 38 slots, with two goods at
+most 36.
