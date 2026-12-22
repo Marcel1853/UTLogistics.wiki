@@ -59,7 +59,7 @@ station as signals. If several trains are heading here, only the one at the plat
 ### Depot output
 
 Depots have no deliveries. Instead of the job output they get the green depot output, which you turn on
-and off with “Depot output” in the “Values” tab. It carries:
+and off with “Depot output” in the “Options” tab. It carries:
 
 <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/en/depot-ausgabe.jpg" width="600" alt="Green depot output next to the depot">
 
@@ -76,8 +76,9 @@ and off with “Depot output” in the “Values” tab. It carries:
 The “loading here” and “unloading here” signals from the first table are for inserters that load and
 unload at the same stop, for example at a [storage](Storage#inserters-in-both-directions).
 
-You can turn the output off per station (“Values” tab, “Job output”) or for the whole map (map setting
-“Job output at the train stop”). It then disappears.
+You can turn the output off per station (“Options” tab, “Job output”) or for the whole map (map setting
+“Job output at the train stop”). It then disappears. In the same tab you choose its position: beside the
+train stop, or behind it (second tile from the rail, or directly at the rail). The wires stay connected.
 
 > [!CAUTION]
 > Don't wire the output to the station's input. The job would feed back into the station as stock.

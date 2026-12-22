@@ -30,7 +30,7 @@ sign):
    hand and in the clipboard (Ctrl + V).
 3. Place it. The blueprint leaves your hand and a small window opens with the tabs General, Goods and
    Values. It only shows what belongs to the chosen role; if you change the role, the window adjusts.
-4. Click “Apply”. It applies to every station placed with this blueprint.
+4. Click “Apply”. It applies to every station placed with this blueprint. The train stops keep their names.
 
 You can ask for: role, network (existing or new), requests (several goods with + / −, amount pre-filled
 with one stack), train lengths, max. trains, job/depot output, thresholds, priorities, locked slots,

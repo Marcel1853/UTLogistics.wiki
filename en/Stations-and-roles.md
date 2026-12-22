@@ -12,7 +12,7 @@ UTL has two building blocks that do the same thing. Use whichever you like.
 |---|---|---|
 | Setup | replaces the normal train stop; you can build it over an existing one | stands next to a normal train stop |
 | Wires | chests and tanks to the stop | chests and tanks to the input, the output (red or green) to the stop |
-| Window | UTL panel next to the train stop window, tabs “Station” and “Values” | own window |
+| Window | own window like Factorio's train stop window, tabs “Goods”, “Values”, “Options” and “Trains” | own window, tabs “Station”, “Values” and “Options” |
 | Power | none | none |
 
 The combinator is handy for stations you already have: put it next to the stop, wire its output to the
@@ -63,7 +63,10 @@ or to clear something out. The goods go in this order:
    providers only fill a storage that is below its minimum),
 3. to cleanup stations that accept the goods.
 
-The provide threshold and “Minimum load per trip” still count. The scenario
+Small rests go too: for an active provider its own provide threshold counts, not the request threshold
+of the requester. Lower it (for example to 1) if the station should really get empty. A rest only goes to a
+storage once the stock has not changed for 5 minutes, so a running mine still sends full trains.
+“Minimum load per trip” still counts; a rest below it stays, but the next provider still delivers. The scenario
 [UTL active provider](Scenarios-and-tips) shows it round by round.
 
 ### What a station sees
@@ -110,7 +113,7 @@ Which values you see depends on the role. The grey ⟲ button resets a value.
 |---|---|---|
 | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-min-train-length.png" width="24" height="24" alt=""> <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-max-train-length.png" width="24" height="24" alt=""> | Min./max. train length | Only trains with this many carriages, locomotives included. 0 = any. Works for provider, requester, fuel station, cleanup and depot. |
 | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-max-trains.png" width="24" height="24" alt=""> | Max. trains | At most this many trains at the station or on the way at the same time. Works for every role. 0 = no limit (depot: one train). The vanilla train limit of the stop counts as well; use one or both. |
-| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-station-output.png" width="24" height="24" alt=""> | Job output | Turns the small output next to the stop on or off (see [job output](Mixed-providers-and-job-output)). |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-station-output.png" width="24" height="24" alt=""> | Job output | Turns the small output next to the stop on or off (see [job output](Mixed-providers-and-job-output)). Now in the “Options” tab, see below. |
 | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-provide-threshold.png" width="24" height="24" alt=""> | Provide threshold | A good is only offered from this amount on. |
 | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-provide-stack-threshold.png" width="24" height="24" alt=""> | Provide stack threshold | The same in stacks (items only). Counts when it's higher than the provide threshold. 0 = off. |
 | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-provide-priority.png" width="24" height="24" alt=""> | Provide priority | Providers with a higher priority are used first. |
@@ -138,6 +141,14 @@ station window.
   offer at all.
 - **Important requester first:** request priority 10 for research, 0 for everything else.
 
+## Options (“Options” tab)
+
+- **Job output** (depot: **Depot output**) on or off, see [job output](Mixed-providers-and-job-output).
+- **Position of the output:** beside the train stop (as before), or behind it – on the second tile from the
+  rail or directly at the rail, so the platform can stay two tiles wide. The wires stay connected when you
+  change it. If the new spot is taken, the output stays where it is and you get a hint.
+- **Station paused:** no new deliveries from or to this station, see [Networks](Networks#pausing).
+
 ## Copying settings and blueprints
 
 - Shift + right-click a station, then Shift + left-click another one to copy all UTL settings (stop to
@@ -145,6 +156,16 @@ station window.
 - Blueprints and Ctrl + C / Ctrl + V keep the UTL settings, including role, network and requests.
 
 ## The station window
+
+The UTL train stop has its own window instead of Factorio's. It is laid out like the original: name,
+colour, preview, train limit and priority on the left, next to it network, roles and the tabs “Goods”,
+“Values”, “Options” and “Trains” (the trains heading here, with their next stop). The button with the arrow in the
+title bar still opens Factorio's own window. Other train stops keep Factorio's window.
+
+- **Circuit connection** (button in the title bar): Factorio's switches for the stop, plus the wire
+  colours. **R** and **G** at the input say which wire UTL reads as stock; a colour that is not ticked
+  doesn't count. At the output they say which wire gets the signals (for example the train contents).
+- **Logistic connection:** like in Factorio.
 
 - **Header:** the station's state, for example “Ready”, “No task”, or a hint what's missing.
 - **Next step** (yellow, can be turned off with “Show hints”): what's still missing, e.g. a wire to the chests or a

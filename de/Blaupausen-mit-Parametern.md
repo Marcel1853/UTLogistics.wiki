@@ -31,7 +31,7 @@ Parameter-Zeichen):
 3. Platzier sie. Die Blaupause verschwindet aus der Hand, und ein kleines Fenster mit den Reitern
    Allgemein, Waren und Werte geht auf. Es zeigt nur, was zur gewählten Rolle gehört; stellst du die
    Rolle um, passt sich das Fenster an.
-4. Klick „Übernehmen“. Das gilt für alle Stationen, die mit dieser Blaupause gesetzt wurden.
+4. Klick „Übernehmen“. Das gilt für alle Stationen, die mit dieser Blaupause gesetzt wurden. Die Haltestellen behalten ihre Namen.
 
 Abfragen kannst du: Rolle, Netzwerk (vorhanden oder neu), Anforderungen (mehrere Waren mit + / −, Menge
 mit einem Stapel vorbelegt), Zuglängen, max. Züge, Auftrags-/Depot-Ausgabe, Schwellen, Prioritäten,

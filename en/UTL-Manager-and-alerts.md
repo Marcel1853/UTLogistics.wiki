@@ -21,10 +21,10 @@
 | Tab | What it shows |
 |---|---|
 | **Depots** | every depot with free and total trains; for each train its makeup (e.g. `<LCCL>` = locomotive, two wagons, locomotive), what it's doing and its cargo |
-| **Stations** | for each station its role, what it offers (green) and requests (red), what's on the way (blue = coming in, yellow = being picked up) and the number of trains |
+| **Stations** | buttons at the top show only certain roles (provider, requester, depot …); for each station its role, “(paused)” if it is paused, what it offers (green) and requests (red), what's on the way (blue = coming in, yellow = being picked up) and the number of trains |
 | **Networks** | every network on the map with its station count, free trains and running deliveries; on the right the partners of the selected network (add, remove) and the stations in its star |
 | **Inventory** | everything offered, requested and on the way in the network; click a good to see its stations and trains |
-| **History** | the last 100 deliveries and how long they took; cancelled ones in red with the reason |
+| **History** | the last 500 deliveries and how long they took, 100 per page; cancelled ones in red with the reason. If the filter or the search hides entries, the tab says so (“Filter active”) and “Clear filter” removes both |
 | **Statistics** | throughput per good (delivered in the last 10 minutes and the last hour), and per train its deliveries and utilization (share of time with a job); “Reset statistics” starts over |
 | **Alerts** | the last 100 alerts, with repeats merged (“×3”); “Show” jumps to the spot, also for alerts you turned off as Factorio alerts |
 | **Settings** | the loading values (inactivity, how they combine, topping up); admins also see all map values below, see [Settings](Settings) |
@@ -53,7 +53,7 @@ How to use it:
 - In the Alerts tab, **Report a problem** helps you report a bug, see [FAQ](FAQ-and-troubleshooting#reporting-bugs).
 - Click a train to follow it.
 - The pin at the top right keeps the manager open when you open another window.
-- Long lists are split into pages of 200 rows, with buttons below the list.
+- Long lists are split into pages of 200 rows (History: 100), with buttons below the list.
 - If a station's network isn't `default`, it's shown in brackets after the name.
 
 ![Ware filter set to copper plate: the Stations tab only shows the two stations with copper plates](https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-manager-ware-filter.png)

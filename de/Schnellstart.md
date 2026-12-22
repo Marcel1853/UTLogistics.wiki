@@ -8,8 +8,10 @@ In fünf Schritten zum ersten automatischen Zug. Danach geht es weiter mit
 ## Was du brauchst
 
 - Factorio 2.1 und die Mod [flib](https://mods.factorio.com/mod/flib). Space Age geht, ist aber nicht nötig.
-- Die Forschung „Unified Train Logistics“. Sie kommt nach „Automatisierter Schienenverkehr“ und
-  „Schaltungsnetze“ und schaltet die UTL-Haltestelle und den UTL-Stations-Kombinator frei.
+- Die Forschung „UTL: Stations-Kombinator“. Sie kommt nach „Automatisierter Schienenverkehr“ und
+  „Schaltungsnetze“ und schaltet den UTL-Stations-Kombinator frei (75 rote und grüne Forschungspakete). Die
+  UTL-Haltestelle kommt danach mit „Unified Train Logistics“, die auch blaue Forschung braucht (150 Pakete).
+  Für den Start ohne Blau: normale Haltestelle mit einem Stations-Kombinator daneben.
 - Einen Zug, eine Kiste mit Ware und eine Kiste, in die geliefert werden soll.
 
 > [!TIP]
@@ -27,7 +29,7 @@ In fünf Schritten zum ersten automatischen Zug. Danach geht es weiter mit
 <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-train-stop.png" width="48" height="48" alt="">
 
 Setze eine **UTL-Haltestelle** an ein Gleis, auf dem Züge warten können. Öffne sie und wähle im
-UTL-Fenster neben dem Haltestellenfenster die Rolle **Depot**. Der Name ist egal, zum Beispiel „Depot“.
+Stationsfenster die Rolle **Depot**. Der Name ist egal, zum Beispiel „Depot“.
 
 ## 2. Zug vorbereiten
 

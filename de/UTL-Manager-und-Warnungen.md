@@ -21,10 +21,10 @@
 | Reiter | Was er zeigt |
 |---|---|
 | **Depots** | alle Depots mit freien und gesamten Zügen; je Zug seine Zusammensetzung (z. B. `<LCCL>` = Lok, zwei Wagen, Lok), was er gerade macht und seine Ladung |
-| **Stationen** | je Station die Rolle, was sie anbietet (grün) und anfordert (rot), was unterwegs ist (blau = kommt, gelb = wird abgeholt) und die Zahl der Züge |
+| **Stationen** | Knöpfe oben zeigen nur bestimmte Rollen (Anbieter, Abnehmer, Depot …); je Station die Rolle, was sie anbietet (grün) und anfordert (rot), was unterwegs ist (blau = kommt, gelb = wird abgeholt) und die Zahl der Züge |
 | **Netzwerke** | alle Netze der Karte mit Stationszahl, freien Zügen und laufenden Lieferungen; rechts die Partner des gewählten Netzes (hinzufügen, lösen) und die Stationen seines Sterns |
 | **Inventar** | alles, was im Netz angeboten, angefordert und unterwegs ist; Klick auf eine Ware zeigt ihre Stationen und Züge |
-| **Verlauf** | die letzten 100 Lieferungen und wie lange sie gedauert haben; abgebrochene rot mit Grund |
+| **Verlauf** | die letzten 500 Lieferungen und wie lange sie gedauert haben, 100 je Seite; abgebrochene rot mit Grund. Blenden Filter oder Suche Einträge aus, steht das im Reiter („Filter aktiv“), und „Filter löschen“ entfernt beides |
 | **Statistik** | Durchsatz je Ware (geliefert in den letzten 10 Minuten und der letzten Stunde) und je Zug die Lieferungen und die Auslastung (Anteil der Zeit mit Auftrag); „Statistik zurücksetzen“ fängt neu an |
 | **Alarme** | die letzten 100 Warnungen, gleiche zusammengefasst („×3“); „Zeigen“ springt zur Stelle, auch bei Warnungen, die du als Factorio-Alarm ausgeschaltet hast |
 | **Einstellungen** | die Lade-Werte (Inaktivität, Verknüpfung, Nachladen); Admins sehen darunter alle Kartenwerte, siehe [Einstellungen](Einstellungen) |
@@ -54,7 +54,7 @@ So bedienst du ihn:
 - Klick auf einen Zug verfolgt ihn.
 - Die Nadel oben rechts heftet den Manager an. Dann bleibt er offen, auch wenn du ein anderes Fenster
   öffnest.
-- Lange Listen werden in Seiten zu 200 Zeilen geteilt, mit Knöpfen unter der Liste.
+- Lange Listen werden in Seiten zu 200 Zeilen geteilt (Verlauf: 100), mit Knöpfen unter der Liste.
 - Ist das Netz einer Station nicht `default`, steht es in eckigen Klammern hinter dem Namen.
 
 ![Waren-Filter auf Kupferplatte: Der Reiter Stationen zeigt nur die zwei Stationen mit Kupferplatten](https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-manager-ware-filter.png)

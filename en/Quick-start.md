@@ -8,8 +8,10 @@ and [Networks](Networks).
 ## What you need
 
 - Factorio 2.1 and the mod [flib](https://mods.factorio.com/mod/flib). Space Age works but isn't needed.
-- The research “Unified Train Logistics”. It comes after “Automated rail transportation” and
-  “Circuit network” and unlocks the UTL train stop and the UTL station combinator.
+- The research “UTL: Station combinator”. It comes after “Automated rail transportation” and
+  “Circuit network” and unlocks the UTL station combinator (75 red and green science packs). The UTL
+  train stop comes with “Unified Train Logistics” after it, which also needs blue science (150 packs).
+  For a start without blue science, use a normal train stop with a station combinator next to it.
 - A train, a chest with goods and a chest to deliver into.
 
 > [!TIP]
@@ -27,7 +29,7 @@ and [Networks](Networks).
 <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-train-stop.png" width="48" height="48" alt="">
 
 Place a **UTL train stop** on a track where trains can wait. Open it and pick the role **Depot** in
-the UTL panel next to the train stop window. The name can be anything, for example “Depot”.
+the station window. The name can be anything, for example “Depot”.
 
 ## 2. Prepare the train
 

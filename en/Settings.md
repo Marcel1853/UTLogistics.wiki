@@ -36,6 +36,8 @@ All settings are under Settings → Mod settings. Most apply to the whole map (�
 | Cleanup may offer its contents again | on | Allows “Offer contents again” at cleanups, see [cleanup gives back](Fuel-cleanup-and-depots#cleanup-gives-back). Off: no cleanup offers anything. |
 | Allow storage stations | on | Allows the [Storage](Storage) role. Off: storages neither offer nor request anything. |
 | Drop team leaders after … days offline | 3 | A leader who hasn't been online this long loses the rights. 0 = never. |
+| Lower the order to the stock on arrival | off | When a train arrives at the provider and there is less than ordered, it takes what is there instead of waiting for the rest; the requester orders the rest again. Nothing is lowered if no good would reach the request threshold or the minimum load would be missed. |
+| Alert when wagons are loaded unevenly | off | When a train leaves a provider and one cargo wagon got more than one slot less of a good than another although it still had room, the station raises an alert – usually a missing inserter or a chest that ran empty. |
 | Debug log | off | Extra messages in `factorio-current.log`. Only for troubleshooting. |
 
 How inactivity works is explained under
@@ -108,6 +110,8 @@ values, for when a team is stuck.
 | `/utl-status` | everyone | version, heartbeat, stations, trains in depots, running deliveries |
 | `/utl-admin` | admins | window for team leaders and team values |
 | `/utl-report` | everyone | window “Report a problem” |
+| `/utl-log` | everyone | writes all trains with a job of your team to a file for a GitHub issue, see [FAQ](FAQ-and-troubleshooting#reporting-bugs) |
+| `/utl-debug` | admins | window “Debug log”: the same live in the game, stuck and waiting trains first |
 
 ## Performance
 

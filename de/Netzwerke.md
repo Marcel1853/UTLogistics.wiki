@@ -119,7 +119,7 @@ Vor einem Umbau hilft es, ein Netz oder eine Station leerlaufen zu lassen. Dafü
   Netze, ein zweiter setzt sie fort. Im UTL-Manager steht dann „ALLES PAUSIERT“ in der Titelleiste.
 - **Ein Netz:** UTL-Manager, Reiter „Netzwerke“, Netz auswählen und „Netz pausieren“ klicken. Der Knopf wird rot
   („Netz fortsetzen“), und die Liste zeigt das Netz als pausiert.
-- **Eine Station:** Schalter „Station pausiert“ im Stationsfenster, Reiter „Werte“. Das geht auch mit dem Signal
+- **Eine Station:** Schalter „Station pausiert“ im Stationsfenster, Reiter „Optionen“. Das geht auch mit dem Signal
   „UTL: Station pausiert“ am Einstellungs-Kombinator oder in einer Blaupause.
 
 Netze oder alles pausieren dürfen Admins, Team-Leiter und Mitglieder mit dem Recht (UTL-Manager, Reiter

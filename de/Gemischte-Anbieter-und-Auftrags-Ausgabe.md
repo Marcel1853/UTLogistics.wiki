@@ -62,7 +62,7 @@ zählt immer nur der am Bahnsteig:
 ### Depot-Ausgabe
 
 Depots haben keine Lieferungen. Statt der Auftrags-Ausgabe steht dort die grüne Depot-Ausgabe, die du
-im Reiter „Werte“ mit „Depot-Ausgabe“ an- und ausschaltest. Sie gibt aus:
+im Reiter „Optionen“ mit „Depot-Ausgabe“ an- und ausschaltest. Sie gibt aus:
 
 <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/shots/de/depot-ausgabe.jpg" width="600" alt="Grüne Depot-Ausgabe neben dem Depot">
 
@@ -79,8 +79,9 @@ im Reiter „Werte“ mit „Depot-Ausgabe“ an- und ausschaltest. Sie gibt aus
 Die Signale „Zug lädt hier“ und „Zug entlädt hier“ aus der ersten Tabelle sind für Greifarme, die an
 derselben Haltestelle laden und entladen, zum Beispiel an einem [Lager](Lager#greifarme-in-beide-richtungen).
 
-Die Ausgabe lässt sich je Station (Reiter „Werte“, „Auftrags-Ausgabe“) oder für die ganze Karte
-(Map-Einstellung „Auftrags-Ausgabe an der Haltestelle“) abschalten. Dann verschwindet sie.
+Die Ausgabe lässt sich je Station (Reiter „Optionen“, „Auftrags-Ausgabe“) oder für die ganze Karte
+(Map-Einstellung „Auftrags-Ausgabe an der Haltestelle“) abschalten. Dann verschwindet sie. Im selben Reiter wählst du ihren Platz: neben der
+Haltestelle oder dahinter (zweites Feld vom Gleis oder direkt am Gleis). Die Kabel bleiben dran.
 
 > [!CAUTION]
 > Verbinde die Ausgabe nicht mit dem Eingang der Station. Sonst liefe der Auftrag als Bestand zurück in

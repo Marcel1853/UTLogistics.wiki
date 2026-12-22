@@ -136,6 +136,9 @@ Im Spiel: UTL-Manager → Reiter **Alarme** → **Fehler melden**, oder `/utl-re
    Strg + C kopiert ihn. Hinein kommt nur, was du anhakst, nie Spielernamen oder Pfade.
 3. Den Link darunter in den Browser kopieren. Er öffnet ein GitHub-Formular; dort den Bericht einfügen.
 4. `factorio-current.log` und wenn möglich den Spielstand (die .zip aus dem Ordner `saves`) anhängen.
+5. Züge warten oder hängen? `/utl-log` tippen (oder im selben Fenster „Log schreiben“). UTL schreibt alle Züge mit
+   Auftrag in eine Datei in `script-output` – worauf sie warten, ihre Ladung und was der Anbieter hat. Die bitte auch
+   anhängen. Darin stehen Haltestellennamen, aber keine Spielernamen.
 
 Kein GitHub-Konto? Die [Diskussion auf dem Mod-Portal](https://mods.factorio.com/mod/UTLogistics/discussion)
 geht auch. Mit der Map-Einstellung „Debug-Protokoll“ schreibt UTL zusätzliche Meldungen ins Log.

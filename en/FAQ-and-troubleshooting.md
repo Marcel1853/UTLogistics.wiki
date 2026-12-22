@@ -133,6 +133,9 @@ In the game: UTL Manager → tab **Alerts** → **Report a problem**, or type `/
    what you tick goes into it, never player names or paths.
 3. Copy the link below it into your browser. It opens a GitHub issue form; paste the report there.
 4. Attach `factorio-current.log` and, if you can, your save (the .zip from the `saves` folder).
+5. Trains waiting or stuck? Type `/utl-log` (or click “Write log” in the same window). UTL writes all trains
+   with a job to a file in `script-output` – what they wait for, their cargo and what the provider has. Attach
+   it too. It contains station names, but no player names.
 
 No GitHub account? The [discussion on the mod portal](https://mods.factorio.com/mod/UTLogistics/discussion)
 works too. With the map setting “Debug log” on, UTL writes extra messages into the log.

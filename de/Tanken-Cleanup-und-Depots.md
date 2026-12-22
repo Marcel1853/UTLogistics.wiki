@@ -87,6 +87,13 @@ Bedarfs-Schwelle und -Priorität gelten. Wählen kannst du nur, was Loks verbren
 Uran-Brennelemente). Zum Aufbau stellst du Entlade-Greifarme in eine Kiste, aus der die Tank-Greifarme
 nehmen, und verbindest die Kiste mit der Haltestelle, damit UTL den Bestand sieht.
 
+### Tankstelle bietet Treibstoff an
+
+„Treibstoff anbieten“ (ab Werk aus) lässt andere Züge an der Tankstelle Lok-Treibstoff abholen, wie bei einem
+Anbieter, während dort weiter Züge tanken. Angebots-Schwelle und Priorität zählen, angeboten wird nur, was Loks
+verbrennen. Ist auch „Treibstoff anfordern“ an, bleibt die angeforderte Menge an der Station. Die Wagen eines
+tankenden Zugs sind solange gesperrt, und „Max. Züge“ zählt beide Arten von Zügen.
+
 ## Cleanup (Restladung)
 
 Ein Zug mit Restladung fährt zur nächsten passenden Cleanup-Station und danach weiter, zum nächsten

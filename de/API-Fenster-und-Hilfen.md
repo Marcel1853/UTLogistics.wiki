@@ -8,7 +8,7 @@ Gedacht für Szenarien, Tipps-Szenen, Tests und die Konsole.
 
 | Funktion | Wirkung |
 |---|---|
-| `open_station(player_index, unit, tab?, standalone?)` | Stationsfenster öffnen. `tab` 2 = Reiter „Werte“ (nur UTL-Haltestelle). Bei der Haltestelle öffnet sich das Vanilla-Fenster mit UTL-Panel, mit `standalone` nur das UTL-Panel als eigenes Fenster. |
+| `open_station(player_index, unit, tab?, standalone?)` | Stationsfenster öffnen. `tab` 2 = Reiter „Werte“ (nur UTL-Haltestelle). Bei der Haltestelle öffnet sich ihr eigenes Fenster (aufgebaut wie das von Vanilla), mit `standalone` das kompakte Stationsfenster ohne den Haltestellen-Teil. |
 | `open_manager(player_index, tab?, select?)` | UTL-Manager öffnen, optional mit Reiter: `"depots"`, `"stations"`, `"networks"`, `"inventory"`, `"history"`, `"statistics"`, `"alerts"`, `"settings"`. `select` wählt etwas aus wie ein Klick: `{ network = "<oberfläche>|<name>" }` im Reiter „Netzwerke“, `{ ware = "item|iron-plate|normal" }` im Reiter „Inventar“. |
 | `open_readout(player_index, unit)` | Fenster eines Netz-Kombinators öffnen (ohne Reichweite) |
 | `open_report(player_index, confirmed?)` | Fenster „Fehler melden“ öffnen; `confirmed` = Häkchen „geprüft“ gleich setzen |

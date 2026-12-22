@@ -12,7 +12,7 @@ UTL hat zwei Bauteile, die dasselbe können. Nimm, was dir besser gefällt.
 |---|---|---|
 | Aufbau | ersetzt die normale Haltestelle; lässt sich über eine vorhandene bauen | steht neben einer normalen Haltestelle |
 | Kabel | Kisten und Tanks an die Haltestelle | Kisten und Tanks an den Eingang, der Ausgang (rot oder grün) an die Haltestelle |
-| Fenster | UTL-Fenster neben dem Haltestellenfenster, Reiter „Station“ und „Werte“ | eigenes Fenster |
+| Fenster | eigenes Fenster wie Factorios Haltestellenfenster, Reiter „Waren“, „Werte“, „Optionen“ und „Züge“ | eigenes Fenster, Reiter „Station“, „Werte“ und „Optionen“ |
 | Strom | keiner | keiner |
 
 Der Kombinator ist praktisch für Bahnhöfe, die du schon hast: daneben stellen, den Ausgang mit der
@@ -63,7 +63,11 @@ leer oder räumst etwas aus. Die Ware geht in dieser Reihenfolge:
    ein Lager nur, solange es unter dem Minimum ist),
 3. an Cleanup-Stationen, die die Ware annehmen.
 
-Angebots-Schwelle und „Mindestladung je Fahrt“ gelten weiter. Das Szenario
+Auch kleine Reste gehen weg: Beim aktiven Anbieter zählt seine eigene Angebots-Schwelle, nicht die
+Bedarfs-Schwelle des Abnehmers. Stell sie niedrig (zum Beispiel 1), wenn die Station wirklich leer werden
+soll. Ins Lager fährt ein Rest erst, wenn sich der Bestand 5 Minuten nicht geändert hat; eine laufende Mine
+schickt also weiter volle Züge. „Mindestladung je Fahrt“ gilt weiter; ein Rest darunter bleibt, der nächste
+Anbieter liefert trotzdem. Das Szenario
 [UTL-Aktiver-Anbieter](Szenarien-und-Tipps) zeigt es Runde für Runde.
 
 ### Was die Station sieht
@@ -110,7 +114,7 @@ Welche Werte du siehst, hängt von der Rolle ab. Der graue ⟲-Knopf setzt einen
 |---|---|---|
 | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-min-train-length.png" width="24" height="24" alt=""> <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-max-train-length.png" width="24" height="24" alt=""> | Min./max. Zuglänge | Nur Züge mit so vielen Teilen, Loks mitgezählt. 0 = egal. Gilt für Anbieter, Abnehmer, Tankstelle, Cleanup und Depot. |
 | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-max-trains.png" width="24" height="24" alt=""> | Max. Züge | Höchstens so viele Züge gleichzeitig an der Station oder auf dem Weg dorthin. Gilt für jede Rolle. 0 = unbegrenzt (Depot: ein Zug). Das Vanilla-Zuglimit der Haltestelle gilt auch; nimm eins davon oder beide. |
-| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-station-output.png" width="24" height="24" alt=""> | Auftrags-Ausgabe | Schaltet die kleine Ausgabe neben der Haltestelle an oder aus (siehe [Auftrags-Ausgabe](Gemischte-Anbieter-und-Auftrags-Ausgabe)). |
+| <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-station-output.png" width="24" height="24" alt=""> | Auftrags-Ausgabe | Schaltet die kleine Ausgabe neben der Haltestelle an oder aus (siehe [Auftrags-Ausgabe](Gemischte-Anbieter-und-Auftrags-Ausgabe)).  Jetzt im Reiter „Optionen“, siehe unten. |
 | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-provide-threshold.png" width="24" height="24" alt=""> | Angebots-Schwelle | Eine Ware wird erst ab dieser Menge angeboten. |
 | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-provide-stack-threshold.png" width="24" height="24" alt=""> | Angebots-Stack-Schwelle | Dasselbe in Stapeln (nur Gegenstände). Zählt, wenn sie höher ist als die Angebots-Schwelle. 0 = aus. |
 | <img src="https://raw.githubusercontent.com/wiki/Marcel1853/UTLogistics/images/utl-provide-priority.png" width="24" height="24" alt=""> | Angebots-Priorität | Anbieter mit höherer Priorität kommen zuerst dran. |
@@ -138,6 +142,14 @@ wie im Stationsfenster.
   erst als Angebot auf.
 - **Wichtiger Abnehmer zuerst:** Bedarfs-Priorität 10 für die Forschung, 0 für alles andere.
 
+## Optionen (Reiter „Optionen“)
+
+- **Auftrags-Ausgabe** (Depot: **Depot-Ausgabe**) an oder aus, siehe [Auftrags-Ausgabe](Gemischte-Anbieter-und-Auftrags-Ausgabe).
+- **Platz der Ausgabe:** neben der Haltestelle (wie bisher) oder dahinter – auf dem zweiten Feld vom Gleis oder
+  direkt am Gleis, damit der Bahnsteig zwei Felder breit bleiben kann. Die Kabel bleiben beim Umstellen dran. Ist
+  der neue Platz belegt, bleibt die Ausgabe stehen und du bekommst einen Hinweis.
+- **Station pausiert:** keine neuen Lieferungen von oder zu dieser Station, siehe [Netzwerke](Netzwerke).
+
 ## Einstellungen kopieren und Blaupausen
 
 - Umschalt + Rechtsklick auf eine Station, dann Umschalt + Linksklick auf eine andere kopiert alle
@@ -146,6 +158,16 @@ wie im Stationsfenster.
   Anforderungen.
 
 ## Das Stationsfenster
+
+Die UTL-Haltestelle hat ein eigenes Fenster statt des Fensters von Factorio. Es ist aufgebaut wie das
+Original: links Name, Farbe, Vorschau, Zuglimit und Priorität, daneben Netzwerk, Rollen und die Reiter
+„Waren“, „Werte“, „Optionen“ und „Züge“ (die Züge auf dem Weg hierher, mit ihrem nächsten Halt). Der Knopf mit dem
+Pfeil in der Titelleiste öffnet weiter das Fenster von Factorio. Andere Haltestellen behalten Factorios Fenster.
+
+- **Schaltungsnetz** (Knopf in der Titelleiste): die Schalter von Factorio für die Haltestelle und dazu die
+  Kabelfarben. **R** und **G** am Eingang sagen, welches Kabel UTL als Bestand liest; eine Farbe ohne Haken
+  zählt nicht. Am Ausgang sagen sie, auf welches Kabel die Signale gehen (zum Beispiel der Zuginhalt).
+- **Logistiknetz:** wie in Factorio.
 
 - **Kopfzeile:** der Zustand der Station, zum Beispiel „Bereit“, „Keine Aufgabe“ oder ein Hinweis, was
   fehlt.

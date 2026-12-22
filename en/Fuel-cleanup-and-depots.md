@@ -86,6 +86,13 @@ priority count. You can only pick things locomotives can burn (no uranium fuel c
 unloading inserters into a chest that the refuel inserters take from, and wire the chest to the stop so
 UTL sees the stock.
 
+### Fuel station offers fuel
+
+“Offer fuel” (off by default) lets other trains pick up locomotive fuel at the fuel station, like at a
+provider, while trains still refuel there. Provide threshold and priority count, and only fuel that
+locomotives burn is offered. With “Request fuel” also on, the requested amount stays at the station. The
+wagons of a refuelling train are locked meanwhile, and “Max. trains” counts both kinds of trains.
+
 ## Cleanup (leftover cargo)
 
 A train with leftover cargo goes to the nearest fitting cleanup station and then moves on, to the next

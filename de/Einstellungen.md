@@ -36,6 +36,8 @@ Karte („Karte“), ein paar nur für dich („Spieler“), und einige nur beim
 | Cleanup darf Inhalt wieder anbieten | an | Erlaubt „Inhalt wieder anbieten“ an Cleanups, siehe [Cleanup gibt zurück](Tanken-Cleanup-und-Depots#cleanup-gibt-zurück). Aus: Kein Cleanup bietet etwas an. |
 | Lager-Stationen erlauben | an | Erlaubt die Rolle [Lager](Lager). Aus: Lager bieten nichts an und fordern nichts an. |
 | Team-Leiter abgeben nach … Tagen offline | 3 | Ein Leiter, der so lange nicht online war, verliert die Rechte. 0 = nie. |
+| Bestellung bei Ankunft auf den Bestand senken | aus | Kommt ein Zug beim Anbieter an und ist weniger da als bestellt, nimmt er, was da ist, statt auf den Rest zu warten; der Abnehmer bestellt den Rest neu. Gesenkt wird nicht, wenn keine Ware mehr die Bedarfs-Schwelle erreicht oder die Mindestladung fehlt. |
+| Warnung bei ungleich beladenen Wagen | aus | Fährt ein Zug beim Anbieter ab und hat ein Güterwagen mehr als einen Slot weniger von einer Ware als ein anderer, obwohl er noch Platz hatte, warnt die Station – meist fehlt ein Greifarm oder eine Kiste ist leer. |
 | Debug-Protokoll | aus | Zusätzliche Meldungen in `factorio-current.log`. Nur zur Fehlersuche. |
 
 Wie die Inaktivität genau funktioniert, steht unter
@@ -110,6 +112,8 @@ Werte ändern kann, falls ein Team mal festhängt.
 | `/utl-status` | alle | Version, Takt, Stationen, Züge in Depots, laufende Lieferungen |
 | `/utl-admin` | Admins | Fenster für Team-Leiter und Team-Werte |
 | `/utl-report` | alle | Fenster „Fehler melden“ |
+| `/utl-log` | alle | schreibt alle Züge deines Teams mit Auftrag in eine Datei für ein GitHub-Issue, siehe [FAQ](Häufige-Fragen-und-Fehlersuche#fehler-melden) |
+| `/utl-debug` | Admins | Fenster „Debug-Log“: dasselbe live im Spiel, hängende und wartende Züge zuerst |
 
 ## Leistung
 

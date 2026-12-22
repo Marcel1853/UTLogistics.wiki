@@ -117,7 +117,7 @@ Before rebuilding, it helps to let a network or a station run empty. There are t
   networks, a second click resumes. The UTL Manager then shows “ALL PAUSED” in its title bar.
 - **One network:** UTL Manager, tab “Networks”, select the network and click “Pause network”. The button turns
   red (“Resume network”), and the list marks the network as paused.
-- **One station:** switch “Station paused” in the station window, “Values” tab. It also works with the signal
+- **One station:** switch “Station paused” in the station window, “Options” tab. It also works with the signal
   “UTL: Station paused” on a settings combinator or in a blueprint.
 
 Pausing a network or everything is for admins, team leaders and members with the right (UTL Manager, tab
