@@ -162,6 +162,8 @@ colour, preview, train limit and priority on the left, next to it network, roles
 “Values”, “Options” and “Trains” (the trains heading here, with their next stop). The button with the arrow in the
 title bar still opens Factorio's own window. Other train stops keep Factorio's window.
 
+- **Rename** (pencil next to the name): opens a small window with the list of all stop names, as in Factorio.
+  Typing filters the list; Enter takes the typed name, a click takes one from the list.
 - **Circuit connection** (button in the title bar): Factorio's switches for the stop, plus the wire
   colours. **R** and **G** at the input say which wire UTL reads as stock; a colour that is not ticked
   doesn't count. At the output they say which wire gets the signals (for example the train contents).

@@ -164,6 +164,8 @@ Original: links Name, Farbe, Vorschau, Zuglimit und Priorität, daneben Netzwerk
 „Waren“, „Werte“, „Optionen“ und „Züge“ (die Züge auf dem Weg hierher, mit ihrem nächsten Halt). Der Knopf mit dem
 Pfeil in der Titelleiste öffnet weiter das Fenster von Factorio. Andere Haltestellen behalten Factorios Fenster.
 
+- **Name ändern** (Stift neben dem Namen): öffnet wie bei Factorio ein kleines Fenster mit der Liste aller
+  Haltestellennamen. Tippen filtert die Liste; Enter übernimmt den getippten Namen, ein Klick einen aus der Liste.
 - **Schaltungsnetz** (Knopf in der Titelleiste): die Schalter von Factorio für die Haltestelle und dazu die
   Kabelfarben. **R** und **G** am Eingang sagen, welches Kabel UTL als Bestand liest; eine Farbe ohne Haken
   zählt nicht. Am Ausgang sagen sie, auf welches Kabel die Signale gehen (zum Beispiel der Zuginhalt).
